@@ -82,7 +82,7 @@ class LUMP(enum.Enum):
 
 lump_header_address = {LUMP_ID: (8 + i * 16) for i, LUMP_ID in enumerate(LUMP)}
 
-# classes for each lump, in alphabetical order: [2 / 64] + shared.Entities & PakFile
+# classes for each lump, in alphabetical order: [1 / 64] + shared.Entities & PakFile
 class Area(base.Struct):  # LUMP 20
     num_area_portals: int   # number of AreaPortals after first_area_portal in this Area
     first_area_portal: int  # index of first AreaPortal
