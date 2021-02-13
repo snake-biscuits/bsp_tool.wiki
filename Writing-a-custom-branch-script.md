@@ -198,4 +198,4 @@ The only requirements for these functions is that the first argument be `bsp`, s
 
 ## Closing notes
 Uh, yeah, that's how you make your own branch script to interpret a `.bsp` file with python  
-Let me know if there's any changes I can make to explain this clearer (I'm sure there are), let me know **what** and I'll revisit this guide for you
+If there's any changes I can make to explain this clearer (I'm sure there are), let me know **what** and I'll revisit this guide for you
