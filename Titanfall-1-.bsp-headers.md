@@ -2,3348 +2,2024 @@
 <details>
   <summary>Click to expand</summary>
 
-| Lump | Header |
-| :--- | :----- |
-ENTITIES | ExternalLumpHeader(offset=12573900, length=759561, version=0, fourCC=0, filename='mp_airbase.bsp.0000.bsp_lump', filesize=759561)
-PLANES | ExternalLumpHeader(offset=20556, length=924304, version=1, fourCC=0, filename='mp_airbase.bsp.0001.bsp_lump', filesize=924304)
-TEXDATA | ExternalLumpHeader(offset=2064, length=8892, version=1, fourCC=0, filename='mp_airbase.bsp.0002.bsp_lump', filesize=8892)
-VERTICES | ExternalLumpHeader(offset=31902624, length=3873096, version=0, fourCC=0, filename='mp_airbase.bsp.0003.bsp_lump', filesize=3873096)
-VISIBILITY | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-NODES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TEXINFO  | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-FACES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_8 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_9 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_10 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_11 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_12 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_13 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-MODELS | ExternalLumpHeader(offset=8861484, length=2240, version=0, fourCC=0, filename='mp_airbase.bsp.000e.bsp_lump', filesize=2240)
-UNUSED_16 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_17 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_18 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_19 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_20 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_21 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_22 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_23 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-ENTITY_PARTITIONS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_airbase.bsp.0018.bsp_lump', filesize=28)
-UNKNOWN_25 | LumpHeader(offset=13333464, length=28, version=0, fourCC=0)
-UNKNOWN_26 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_27 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_28 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PHYS_COLLIDE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_airbase.bsp.001d.bsp_lump', filesize=9966529)
-VERTEX_NORMALS | ExternalLumpHeader(offset=13333492, length=9966529, version=0, fourCC=0, filename='mp_airbase.bsp.001e.bsp_lump', filesize=6035568)
-UNKNOWN_31 | LumpHeader(offset=110938776, length=6035568, version=0, fourCC=0)
-UNKNOWN_32 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_33 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_34 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-GAME_LUMP | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_airbase.bsp.0023.bsp_lump', filesize=1324288)
-LEAF_WATERDATA | LumpHeader(offset=120548100, length=1324288, version=0, fourCC=0)
-UNKNOWN_37 | LumpHeader(offset=120408584, length=0, version=1, fourCC=0)
-UNKNOWN_38 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_39 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PAKFILE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_airbase.bsp.0028.bsp_lump', filesize=631800)
-UNKNOWN_41 | LumpHeader(offset=121872388, length=631800, version=0, fourCC=0)
-CUBEMAPS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_airbase.bsp.002a.bsp_lump', filesize=16)
-TEXDATA_STRING_DATA | ExternalLumpHeader(offset=120408584, length=16, version=0, fourCC=0, filename='mp_airbase.bsp.002b.bsp_lump', filesize=8611)
-TEXDATA_STRING_TABLE | ExternalLumpHeader(offset=10956, length=8611, version=0, fourCC=0, filename='mp_airbase.bsp.002c.bsp_lump', filesize=988)
-UNKNOWN_45 | LumpHeader(offset=19568, length=988, version=0, fourCC=0)
-UNKNOWN_46 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_47 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_48 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_49 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_50 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_51 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_52 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_53 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-WORLDLIGHTS_HDR | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_airbase.bsp.0036.bsp_lump', filesize=139500)
-UNKNOWN_59 | LumpHeader(offset=120408600, length=139500, version=1, fourCC=0)
-PHYS_LEVEL | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_63 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_64 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_65 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_TRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_airbase.bsp.0042.bsp_lump', filesize=1173000)
-UNKNOWN_67 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_NODES | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_airbase.bsp.0044.bsp_lump', filesize=3129728)
-TRICOLL_HEADERS | ExternalLumpHeader(offset=23300024, length=0, version=16, fourCC=0, filename='mp_airbase.bsp.0045.bsp_lump', filesize=114664)
-PHYSTRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_airbase.bsp.0046.bsp_lump', filesize=942693)
-VERTS_UNLIT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_airbase.bsp.0047.bsp_lump', filesize=90180)
-VERTS_LIT_FLAT | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_LIT_BUMP | ExternalLumpHeader(offset=23300024, length=1173000, version=2, fourCC=0, filename='mp_airbase.bsp.0049.bsp_lump', filesize=21826068)
-VERTS_UNLIT_TS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_airbase.bsp.004a.bsp_lump', filesize=1288)
-VERTS_BLINN_PHONG | LumpHeader(offset=24473024, length=3129728, version=1, fourCC=0)
-VERTS_RESERVED_5 | LumpHeader(offset=27602752, length=114664, version=1, fourCC=0)
-VERTS_RESERVED_6 | LumpHeader(offset=29386516, length=942693, version=0, fourCC=0)
-VERTS_RESERVED_7 | LumpHeader(offset=35775720, length=90180, version=0, fourCC=0)
-MESH_INDICES | ExternalLumpHeader(offset=35865900, length=0, version=1, fourCC=0, filename='mp_airbase.bsp.004f.bsp_lump', filesize=2453016)
-MESHES | ExternalLumpHeader(offset=35865900, length=21826068, version=1, fourCC=0, filename='mp_airbase.bsp.0050.bsp_lump', filesize=212492)
-MESH_BOUNDS | ExternalLumpHeader(offset=57691968, length=1288, version=0, fourCC=0, filename='mp_airbase.bsp.0051.bsp_lump', filesize=242848)
-MATERIAL_SORT | ExternalLumpHeader(offset=57693256, length=0, version=0, fourCC=0, filename='mp_airbase.bsp.0052.bsp_lump', filesize=5484)
-LIGHTMAP_HEADERS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_airbase.bsp.0053.bsp_lump', filesize=32)
-LIGHTMAP_DATA_DXT5 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-CM_GRID | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_airbase.bsp.0055.bsp_lump', filesize=28)
-CM_GRIDCELLS | ExternalLumpHeader(offset=57693256, length=2453016, version=0, fourCC=0, filename='mp_airbase.bsp.0056.bsp_lump', filesize=56280)
-CM_GEO_SETS | ExternalLumpHeader(offset=60146272, length=212492, version=0, fourCC=0, filename='mp_airbase.bsp.0057.bsp_lump', filesize=438536)
-CM_GEO_SET_BOUNDS | ExternalLumpHeader(offset=60358764, length=242848, version=0, fourCC=0, filename='mp_airbase.bsp.0058.bsp_lump', filesize=877072)
-CM_PRIMS | ExternalLumpHeader(offset=60601612, length=5484, version=0, fourCC=0, filename='mp_airbase.bsp.0059.bsp_lump', filesize=40284)
-CM_PRIM_BOUNDS | ExternalLumpHeader(offset=60607096, length=32, version=1, fourCC=0, filename='mp_airbase.bsp.005a.bsp_lump', filesize=161136)
-CM_UNIQUE_CONTENTS | ExternalLumpHeader(offset=94161560, length=0, version=0, fourCC=0, filename='mp_airbase.bsp.005b.bsp_lump', filesize=76)
-CM_BRUSHES | ExternalLumpHeader(offset=30329212, length=28, version=0, fourCC=0, filename='mp_airbase.bsp.005c.bsp_lump', filesize=652672)
-CM_BRUSH_SIDE_PLANE_OFFSETS | ExternalLumpHeader(offset=30329316, length=56280, version=0, fourCC=0, filename='mp_airbase.bsp.005d.bsp_lump', filesize=172398)
-CM_BRUSH_SIDE_PROPS | ExternalLumpHeader(offset=31262668, length=438536, version=0, fourCC=0, filename='mp_airbase.bsp.005e.bsp_lump', filesize=417150)
-CM_BRUSH_TEX_VECS | ExternalLumpHeader(offset=30385596, length=877072, version=0, fourCC=0, filename='mp_airbase.bsp.005f.bsp_lump', filesize=6674400)
-TRICOLL_BEVEL_STARTS | ExternalLumpHeader(offset=31862340, length=40284, version=0, fourCC=0, filename='mp_airbase.bsp.0060.bsp_lump', filesize=586500)
-TRICOLL_BEVEL_INDICES | ExternalLumpHeader(offset=31701204, length=161136, version=0, fourCC=0, filename='mp_airbase.bsp.0061.bsp_lump', filesize=1082600)
-LIGHTMAP_DATA_SKY | ExternalLumpHeader(offset=30329240, length=76, version=0, fourCC=0, filename='mp_airbase.bsp.0062.bsp_lump', filesize=33554432)
-CSM_AABB_NODES | ExternalLumpHeader(offset=944860, length=652672, version=0, fourCC=0, filename='mp_airbase.bsp.0063.bsp_lump', filesize=121248)
-CSM_OBJ_REFS | ExternalLumpHeader(offset=1597532, length=172398, version=0, fourCC=0, filename='mp_airbase.bsp.0064.bsp_lump', filesize=8952)
-LIGHTPROBES | ExternalLumpHeader(offset=1769932, length=417150, version=0, fourCC=0, filename='mp_airbase.bsp.0065.bsp_lump', filesize=1925952)
-STATIC_PROP_LIGHTPROBE_INDEX | ExternalLumpHeader(offset=2187084, length=6674400, version=0, fourCC=0, filename='mp_airbase.bsp.0066.bsp_lump', filesize=59896)
-LIGHTPROBE_TREE | ExternalLumpHeader(offset=27717416, length=586500, version=0, fourCC=0, filename='mp_airbase.bsp.0067.bsp_lump', filesize=305592)
-LIGHTPROBE_REFS | ExternalLumpHeader(offset=28303916, length=1082600, version=0, fourCC=0, filename='mp_airbase.bsp.0068.bsp_lump', filesize=1142800)
-LIGHTMAP_DATA_REAL_TIME_LIGHTS | ExternalLumpHeader(offset=60607128, length=33554432, version=0, fourCC=0, filename='mp_airbase.bsp.0069.bsp_lump', filesize=16777216)
-CELL_BSP_NODES | ExternalLumpHeader(offset=12443700, length=121248, version=0, fourCC=0, filename='mp_airbase.bsp.006a.bsp_lump', filesize=3448)
-CELLS | ExternalLumpHeader(offset=12564948, length=8952, version=0, fourCC=0, filename='mp_airbase.bsp.006b.bsp_lump', filesize=1088)
-PORTALS | ExternalLumpHeader(offset=118422736, length=1925952, version=0, fourCC=0, filename='mp_airbase.bsp.006c.bsp_lump', filesize=16572)
-PORTAL_VERTS | ExternalLumpHeader(offset=120348688, length=59896, version=0, fourCC=0, filename='mp_airbase.bsp.006d.bsp_lump', filesize=14136)
-PORTAL_EDGES | ExternalLumpHeader(offset=116974344, length=305592, version=0, fourCC=0, filename='mp_airbase.bsp.006e.bsp_lump', filesize=3064)
-PORTAL_VERT_EDGES | ExternalLumpHeader(offset=117279936, length=1142800, version=0, fourCC=0, filename='mp_airbase.bsp.006f.bsp_lump', filesize=18848)
-PORTAL_VERT_REFS | ExternalLumpHeader(offset=94161560, length=16777216, version=0, fourCC=0, filename='mp_airbase.bsp.0070.bsp_lump', filesize=6262)
-PORTAL_EDGE_REFS | ExternalLumpHeader(offset=8863724, length=3448, version=0, fourCC=0, filename='mp_airbase.bsp.0071.bsp_lump', filesize=6262)
-PORTAL_EDGE_ISECT_EDGE | ExternalLumpHeader(offset=8867172, length=1088, version=0, fourCC=0, filename='mp_airbase.bsp.0072.bsp_lump', filesize=14704)
-PORTAL_EDGE_ISECT_AT_VERT | ExternalLumpHeader(offset=8868260, length=16572, version=0, fourCC=0, filename='mp_airbase.bsp.0073.bsp_lump', filesize=14704)
-PORTAL_EDGE_ISECT_HEADER | ExternalLumpHeader(offset=8884832, length=14136, version=0, fourCC=0, filename='mp_airbase.bsp.0074.bsp_lump', filesize=6128)
-OCCLUSION_MESH_VERTS | ExternalLumpHeader(offset=8898968, length=3064, version=0, fourCC=0, filename='mp_airbase.bsp.0075.bsp_lump', filesize=9252)
-OCCLUSION_MESH_INDICES | ExternalLumpHeader(offset=8902032, length=18848, version=0, fourCC=0, filename='mp_airbase.bsp.0076.bsp_lump', filesize=9048)
-CELL_AABB_NODES | ExternalLumpHeader(offset=8920880, length=6262, version=0, fourCC=0, filename='mp_airbase.bsp.0077.bsp_lump', filesize=747456)
-OBJ_REFS | ExternalLumpHeader(offset=8927144, length=6262, version=0, fourCC=0, filename='mp_airbase.bsp.0078.bsp_lump', filesize=53334)
-OBJ_REF_BOUNDS | ExternalLumpHeader(offset=8933408, length=14704, version=0, fourCC=0, filename='mp_airbase.bsp.0079.bsp_lump', filesize=853344)
-UNKNOWN_122 | LumpHeader(offset=8948112, length=14704, version=0, fourCC=0)
-LEVEL_INFO | ExternalLumpHeader(offset=8962816, length=6128, version=0, fourCC=0, filename='mp_airbase.bsp.007b.bsp_lump', filesize=28)
-SHADOW_MESH_OPAQUE_VERTS | ExternalLumpHeader(offset=8968944, length=9252, version=0, fourCC=0, filename='mp_airbase.bsp.007c.bsp_lump', filesize=1073076)
-SHADOW_MESH_ALPHA_VERTS | ExternalLumpHeader(offset=8978196, length=9048, version=0, fourCC=0, filename='mp_airbase.bsp.007d.bsp_lump', filesize=26020)
-SHADOW_MESH_INDICES | ExternalLumpHeader(offset=8987244, length=747456, version=0, fourCC=0, filename='mp_airbase.bsp.007e.bsp_lump', filesize=702978)
-SHADOW_MESH_MESHES | ExternalLumpHeader(offset=9734700, length=53334, version=0, fourCC=0, filename='mp_airbase.bsp.007f.bsp_lump', filesize=216)
-ENTITIES_env | ENTITIES01
-ENTITIES_fx | ENTITIES01
-ENTITIES_script | ENTITIES01
-ENTITIES_snd | ENTITIES01
-ENTITIES_spawn | ENTITIES01
+| Lump | External | Offset | Size | Version | FourCC |
+| :--- | :------- | :----- | :--- | :------ | :----- |
+ENTITIES | :heavy_check_mark: | 12573900 | 759561 | 0 | 0 |
+PLANES | :heavy_check_mark: | 20556 | 924304 | 1 | 0 |
+TEXDATA | :heavy_check_mark: | 2064 | 8892 | 1 | 0 |
+VERTICES | :heavy_check_mark: | 31902624 | 3873096 | 0 | 0 |
+MODELS | :heavy_check_mark: | 8861484 | 2240 | 0 | 0 |
+ENTITY_PARTITIONS | :heavy_check_mark: | 13333464 | 28 | 0 | 0 |
+PHYS_COLLIDE | :heavy_check_mark: | 13333492 | 9966529 | 0 | 0 |
+VERTEX_NORMALS | :heavy_check_mark: | 110938776 | 6035568 | 0 | 0 |
+GAME_LUMP | :heavy_check_mark: | 120548100 | 1324288 | 0 | 0 |
+LEAF_WATERDATA | :x: | 120408584 | 0 | 1 | 0 |
+PAKFILE | :heavy_check_mark: | 121872388 | 631800 | 0 | 0 |
+CUBEMAPS | :heavy_check_mark: | 120408584 | 16 | 0 | 0 |
+TEXDATA_STRING_DATA | :heavy_check_mark: | 10956 | 8611 | 0 | 0 |
+TEXDATA_STRING_TABLE | :heavy_check_mark: | 19568 | 988 | 0 | 0 |
+WORLDLIGHTS | :heavy_check_mark: | 120408600 | 139500 | 1 | 0 |
+PHYS_LEVEL | :x: | 23300024 | 0 | 16 | 0 |
+TRICOLL_TRIS | :heavy_check_mark: | 23300024 | 1173000 | 2 | 0 |
+TRICOLL_NODES | :heavy_check_mark: | 24473024 | 3129728 | 1 | 0 |
+TRICOLL_HEADERS | :heavy_check_mark: | 27602752 | 114664 | 1 | 0 |
+PHYSTRIS | :heavy_check_mark: | 29386516 | 942693 | 0 | 0 |
+VERTS_UNLIT | :heavy_check_mark: | 35775720 | 90180 | 0 | 0 |
+VERTS_LIT_FLAT | :x: | 35865900 | 0 | 1 | 0 |
+VERTS_LIT_BUMP | :heavy_check_mark: | 35865900 | 21826068 | 1 | 0 |
+VERTS_UNLIT_TS | :heavy_check_mark: | 57691968 | 1288 | 0 | 0 |
+VERTS_RESERVED_4 | :x: | 57693256 | 0 | 0 | 0 |
+MESH_INDICES | :heavy_check_mark: | 57693256 | 2453016 | 0 | 0 |
+MESHES | :heavy_check_mark: | 60146272 | 212492 | 0 | 0 |
+MESH_BOUNDS | :heavy_check_mark: | 60358764 | 242848 | 0 | 0 |
+MATERIAL_SORT | :heavy_check_mark: | 60601612 | 5484 | 0 | 0 |
+LIGHTMAP_HEADERS | :heavy_check_mark: | 60607096 | 32 | 1 | 0 |
+LIGHTMAP_DATA_DXT5 | :x: | 94161560 | 0 | 0 | 0 |
+CM_GRID | :heavy_check_mark: | 30329212 | 28 | 0 | 0 |
+CM_GRIDCELLS | :heavy_check_mark: | 30329316 | 56280 | 0 | 0 |
+CM_GEO_SETS | :heavy_check_mark: | 31262668 | 438536 | 0 | 0 |
+CM_GEO_SET_BOUNDS | :heavy_check_mark: | 30385596 | 877072 | 0 | 0 |
+CM_PRIMS | :heavy_check_mark: | 31862340 | 40284 | 0 | 0 |
+CM_PRIM_BOUNDS | :heavy_check_mark: | 31701204 | 161136 | 0 | 0 |
+CM_UNIQUE_CONTENTS | :heavy_check_mark: | 30329240 | 76 | 0 | 0 |
+CM_BRUSHES | :heavy_check_mark: | 944860 | 652672 | 0 | 0 |
+CM_BRUSH_SIDE_PLANE_OFFSETS | :heavy_check_mark: | 1597532 | 172398 | 0 | 0 |
+CM_BRUSH_SIDE_PROPS | :heavy_check_mark: | 1769932 | 417150 | 0 | 0 |
+CM_BRUSH_TEX_VECS | :heavy_check_mark: | 2187084 | 6674400 | 0 | 0 |
+TRICOLL_BEVEL_STARTS | :heavy_check_mark: | 27717416 | 586500 | 0 | 0 |
+TRICOLL_BEVEL_INDICES | :heavy_check_mark: | 28303916 | 1082600 | 0 | 0 |
+LIGHTMAP_DATA_SKY | :heavy_check_mark: | 60607128 | 33554432 | 0 | 0 |
+CSM_AABB_NODES | :heavy_check_mark: | 12443700 | 121248 | 0 | 0 |
+CSM_OBJ_REFS | :heavy_check_mark: | 12564948 | 8952 | 0 | 0 |
+LIGHTPROBES | :heavy_check_mark: | 118422736 | 1925952 | 0 | 0 |
+STATIC_PROP_LIGHTPROBE_INDEX | :heavy_check_mark: | 120348688 | 59896 | 0 | 0 |
+LIGHTPROBE_TREE | :heavy_check_mark: | 116974344 | 305592 | 0 | 0 |
+LIGHTPROBE_REFS | :heavy_check_mark: | 117279936 | 1142800 | 0 | 0 |
+LIGHTMAP_DATA_REAL_TIME_LIGHTS | :heavy_check_mark: | 94161560 | 16777216 | 0 | 0 |
+CELL_BSP_NODES | :heavy_check_mark: | 8863724 | 3448 | 0 | 0 |
+CELLS | :heavy_check_mark: | 8867172 | 1088 | 0 | 0 |
+PORTALS | :heavy_check_mark: | 8868260 | 16572 | 0 | 0 |
+PORTAL_VERTS | :heavy_check_mark: | 8884832 | 14136 | 0 | 0 |
+PORTAL_EDGES | :heavy_check_mark: | 8898968 | 3064 | 0 | 0 |
+PORTAL_VERT_EDGES | :heavy_check_mark: | 8902032 | 18848 | 0 | 0 |
+PORTAL_VERT_REFS | :heavy_check_mark: | 8920880 | 6262 | 0 | 0 |
+PORTAL_EDGE_REFS | :heavy_check_mark: | 8927144 | 6262 | 0 | 0 |
+PORTAL_EDGE_ISECT_EDGE | :heavy_check_mark: | 8933408 | 14704 | 0 | 0 |
+PORTAL_EDGE_ISECT_AT_VERT | :heavy_check_mark: | 8948112 | 14704 | 0 | 0 |
+PORTAL_EDGE_ISECT_HEADER | :heavy_check_mark: | 8962816 | 6128 | 0 | 0 |
+OCCLUSION_MESH_VERTS | :heavy_check_mark: | 8968944 | 9252 | 0 | 0 |
+OCCLUSION_MESH_INDICES | :heavy_check_mark: | 8978196 | 9048 | 0 | 0 |
+CELL_AABB_NODES | :heavy_check_mark: | 8987244 | 747456 | 0 | 0 |
+OBJ_REFS | :heavy_check_mark: | 9734700 | 53334 | 0 | 0 |
+OBJ_REF_BOUNDS | :heavy_check_mark: | 9788036 | 853344 | 0 | 0 |
+LEVEL_INFO | :heavy_check_mark: | 10641380 | 28 | 0 | 0 |
+SHADOW_MESH_OPAQUE_VERTS | :heavy_check_mark: | 10641408 | 1073076 | 0 | 0 |
+SHADOW_MESH_ALPHA_VERTS | :heavy_check_mark: | 11714484 | 26020 | 0 | 0 |
+SHADOW_MESH_INDICES | :heavy_check_mark: | 11740504 | 702978 | 0 | 0 |
+SHADOW_MESH_MESHES | :heavy_check_mark: | 12443484 | 216 | 0 | 0 |
 </details>
 
 ### ANGEL CITY
 <details>
   <summary>Click to expand</summary>
 
-| Lump | Header |
-| :--- | :----- |
-ENTITIES | ExternalLumpHeader(offset=15387756, length=389533, version=0, fourCC=0, filename='mp_angel_city.bsp.0000.bsp_lump', filesize=389533)
-PLANES | ExternalLumpHeader(offset=34700, length=791360, version=1, fourCC=0, filename='mp_angel_city.bsp.0001.bsp_lump', filesize=791360)
-TEXDATA | ExternalLumpHeader(offset=2064, length=15588, version=1, fourCC=0, filename='mp_angel_city.bsp.0002.bsp_lump', filesize=15588)
-VERTICES | ExternalLumpHeader(offset=40485104, length=7194156, version=0, fourCC=0, filename='mp_angel_city.bsp.0003.bsp_lump', filesize=7194156)
-VISIBILITY | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-NODES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TEXINFO | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-FACES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_8 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_9 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_10 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_11 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_12 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_13 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-MODELS | ExternalLumpHeader(offset=9342128, length=2336, version=0, fourCC=0, filename='mp_angel_city.bsp.000e.bsp_lump', filesize=2336)
-UNUSED_16 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_17 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_18 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_19 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_20 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_21 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_22 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_23 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-ENTITY_PARTITIONS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_angel_city.bsp.0018.bsp_lump', filesize=28)
-UNKNOWN_25 | LumpHeader(offset=15777292, length=28, version=0, fourCC=0)
-UNKNOWN_26 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_27 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_28 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PHYS_COLLIDE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_angel_city.bsp.001d.bsp_lump', filesize=8439741)
-VERTEX_NORMALS | ExternalLumpHeader(offset=15777320, length=8439741, version=0, fourCC=0, filename='mp_angel_city.bsp.001e.bsp_lump', filesize=8807040)
-UNKNOWN_31 | LumpHeader(offset=161130380, length=8807040, version=0, fourCC=0)
-UNKNOWN_32 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_33 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_34 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-GAME_LUMP | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_angel_city.bsp.0023.bsp_lump', filesize=1637720)
-LEAF_WATERDATA | ExternalLumpHeader(offset=173697352, length=1637720, version=0, fourCC=0, filename='mp_angel_city.bsp.0024.bsp_lump', filesize=12)
-UNKNOWN_37 | LumpHeader(offset=173629524, length=12, version=1, fourCC=0)
-UNKNOWN_38 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_39 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PAKFILE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_angel_city.bsp.0028.bsp_lump', filesize=759180)
-UNKNOWN_41 | LumpHeader(offset=175335072, length=759180, version=0, fourCC=0)
-CUBEMAPS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_angel_city.bsp.002a.bsp_lump', filesize=16)
-TEXDATA_STRING_DATA | ExternalLumpHeader(offset=173629536, length=16, version=0, fourCC=0, filename='mp_angel_city.bsp.002b.bsp_lump', filesize=15315)
-TEXDATA_STRING_TABLE | ExternalLumpHeader(offset=17652, length=15315, version=0, fourCC=0, filename='mp_angel_city.bsp.002c.bsp_lump', filesize=1732)
-UNKNOWN_45 | LumpHeader(offset=32968, length=1732, version=0, fourCC=0)
-UNKNOWN_46 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_47 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_48 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_49 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_50 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_51 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_52 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_53 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-WORLDLIGHTS_HDR | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_angel_city.bsp.0036.bsp_lump', filesize=67800)
-UNKNOWN_59 | LumpHeader(offset=173629552, length=67800, version=1, fourCC=0)
-PHYS_LEVEL | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_63 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_64 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_65 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_TRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_angel_city.bsp.0042.bsp_lump', filesize=2364576)
-UNKNOWN_67 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_NODES | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_angel_city.bsp.0044.bsp_lump', filesize=6318272)
-TRICOLL_HEADERS | ExternalLumpHeader(offset=24217064, length=0, version=16, fourCC=0, filename='mp_angel_city.bsp.0045.bsp_lump', filesize=255464)
-PHYSTRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_angel_city.bsp.0046.bsp_lump', filesize=1414872)
-VERTS_UNLIT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_angel_city.bsp.0047.bsp_lump', filesize=54200)
-VERTS_LIT_FLAT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_angel_city.bsp.0048.bsp_lump', filesize=396)
-VERTS_LIT_BUMP | ExternalLumpHeader(offset=24217064, length=2364576, version=2, fourCC=0, filename='mp_angel_city.bsp.0049.bsp_lump', filesize=49511176)
-VERTS_UNLIT_TS | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_BLINN_PHONG | LumpHeader(offset=26581640, length=6318272, version=1, fourCC=0)
-VERTS_RESERVED_5 | LumpHeader(offset=32899912, length=255464, version=1, fourCC=0)
-VERTS_RESERVED_6 | LumpHeader(offset=37385160, length=1414872, version=0, fourCC=0)
-VERTS_RESERVED_7 | LumpHeader(offset=47679260, length=54200, version=0, fourCC=0)
-MESH_INDICES | ExternalLumpHeader(offset=47733460, length=396, version=1, fourCC=0, filename='mp_angel_city.bsp.004f.bsp_lump', filesize=4903524)
-MESHES | ExternalLumpHeader(offset=47733856, length=49511176, version=1, fourCC=0, filename='mp_angel_city.bsp.0050.bsp_lump', filesize=362040)
-MESH_BOUNDS | ExternalLumpHeader(offset=97245032, length=0, version=0, fourCC=0, filename='mp_angel_city.bsp.0051.bsp_lump', filesize=413760)
-MATERIAL_SORT | ExternalLumpHeader(offset=97245032, length=0, version=0, fourCC=0, filename='mp_angel_city.bsp.0052.bsp_lump', filesize=10008)
-LIGHTMAP_HEADERS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_angel_city.bsp.0053.bsp_lump', filesize=48)
-LIGHTMAP_DATA_DXT5 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-CM_GRID | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_angel_city.bsp.0055.bsp_lump', filesize=28)
-CM_GRIDCELLS | ExternalLumpHeader(offset=97245032, length=4903524, version=0, fourCC=0, filename='mp_angel_city.bsp.0056.bsp_lump', filesize=64300)
-CM_GEO_SETS | ExternalLumpHeader(offset=102148556, length=362040, version=0, fourCC=0, filename='mp_angel_city.bsp.0057.bsp_lump', filesize=454512)
-CM_GEO_SET_BOUNDS | ExternalLumpHeader(offset=102510596, length=413760, version=0, fourCC=0, filename='mp_angel_city.bsp.0058.bsp_lump', filesize=909024)
-CM_PRIMS | ExternalLumpHeader(offset=102924356, length=10008, version=0, fourCC=0, filename='mp_angel_city.bsp.0059.bsp_lump', filesize=51424)
-CM_PRIM_BOUNDS | ExternalLumpHeader(offset=102934364, length=48, version=1, fourCC=0, filename='mp_angel_city.bsp.005a.bsp_lump', filesize=205696)
-CM_UNIQUE_CONTENTS | ExternalLumpHeader(offset=141731724, length=0, version=0, fourCC=0, filename='mp_angel_city.bsp.005b.bsp_lump', filesize=88)
-CM_BRUSHES | ExternalLumpHeader(offset=38800032, length=28, version=0, fourCC=0, filename='mp_angel_city.bsp.005c.bsp_lump', filesize=797088)
-CM_BRUSH_SIDE_PLANE_OFFSETS | ExternalLumpHeader(offset=38800148, length=64300, version=0, fourCC=0, filename='mp_angel_city.bsp.005d.bsp_lump', filesize=146530)
-CM_BRUSH_SIDE_PROPS | ExternalLumpHeader(offset=39773472, length=454512, version=0, fourCC=0, filename='mp_angel_city.bsp.005e.bsp_lump', filesize=445438)
-CM_BRUSH_TEX_VECS | ExternalLumpHeader(offset=38864448, length=909024, version=0, fourCC=0, filename='mp_angel_city.bsp.005f.bsp_lump', filesize=7127008)
-TRICOLL_BEVEL_STARTS | ExternalLumpHeader(offset=40433680, length=51424, version=0, fourCC=0, filename='mp_angel_city.bsp.0060.bsp_lump', filesize=1182288)
-TRICOLL_BEVEL_INDICES | ExternalLumpHeader(offset=40227984, length=205696, version=0, fourCC=0, filename='mp_angel_city.bsp.0061.bsp_lump', filesize=3047496)
-LIGHTMAP_DATA_SKY | ExternalLumpHeader(offset=38800060, length=88, version=0, fourCC=0, filename='mp_angel_city.bsp.0062.bsp_lump', filesize=38797312)
-CSM_AABB_NODES | ExternalLumpHeader(offset=826060, length=797088, version=0, fourCC=0, filename='mp_angel_city.bsp.0063.bsp_lump', filesize=180800)
-CSM_OBJ_REFS | ExternalLumpHeader(offset=1623148, length=146530, version=0, fourCC=0, filename='mp_angel_city.bsp.0064.bsp_lump', filesize=17578)
-LIGHTPROBES | ExternalLumpHeader(offset=1769680, length=445438, version=0, fourCC=0, filename='mp_angel_city.bsp.0065.bsp_lump', filesize=1939344)
-STATIC_PROP_LIGHTPROBE_INDEX | ExternalLumpHeader(offset=2215120, length=7127008, version=0, fourCC=0, filename='mp_angel_city.bsp.0066.bsp_lump', filesize=73456)
-LIGHTPROBE_TREE | ExternalLumpHeader(offset=33155376, length=1182288, version=0, fourCC=0, filename='mp_angel_city.bsp.0067.bsp_lump', filesize=357080)
-LIGHTPROBE_REFS | ExternalLumpHeader(offset=34337664, length=3047496, version=0, fourCC=0, filename='mp_angel_city.bsp.0068.bsp_lump', filesize=1322224)
-LIGHTMAP_DATA_REAL_TIME_LIGHTS | ExternalLumpHeader(offset=102934412, length=38797312, version=0, fourCC=0, filename='mp_angel_city.bsp.0069.bsp_lump', filesize=19398656)
-CELL_BSP_NODES | ExternalLumpHeader(offset=15189376, length=180800, version=0, fourCC=0, filename='mp_angel_city.bsp.006a.bsp_lump', filesize=24760)
-CELLS | ExternalLumpHeader(offset=15370176, length=17578, version=0, fourCC=0, filename='mp_angel_city.bsp.006b.bsp_lump', filesize=3824)
-PORTALS | ExternalLumpHeader(offset=171616724, length=1939344, version=0, fourCC=0, filename='mp_angel_city.bsp.006c.bsp_lump', filesize=47952)
-PORTAL_VERTS | ExternalLumpHeader(offset=173556068, length=73456, version=0, fourCC=0, filename='mp_angel_city.bsp.006d.bsp_lump', filesize=39168)
-PORTAL_EDGES | ExternalLumpHeader(offset=169937420, length=357080, version=0, fourCC=0, filename='mp_angel_city.bsp.006e.bsp_lump', filesize=8732)
-PORTAL_VERT_EDGES | ExternalLumpHeader(offset=170294500, length=1322224, version=0, fourCC=0, filename='mp_angel_city.bsp.006f.bsp_lump', filesize=52224)
-PORTAL_VERT_REFS | ExternalLumpHeader(offset=141731724, length=19398656, version=0, fourCC=0, filename='mp_angel_city.bsp.0070.bsp_lump', filesize=15990)
-PORTAL_EDGE_REFS | ExternalLumpHeader(offset=9344464, length=24760, version=0, fourCC=0, filename='mp_angel_city.bsp.0071.bsp_lump', filesize=15990)
-PORTAL_EDGE_ISECT_EDGE | ExternalLumpHeader(offset=9369224, length=3824, version=0, fourCC=0, filename='mp_angel_city.bsp.0072.bsp_lump', filesize=42704)
-PORTAL_EDGE_ISECT_AT_VERT | ExternalLumpHeader(offset=9373048, length=47952, version=0, fourCC=0, filename='mp_angel_city.bsp.0073.bsp_lump', filesize=42704)
-PORTAL_EDGE_ISECT_HEADER | ExternalLumpHeader(offset=9421000, length=39168, version=0, fourCC=0, filename='mp_angel_city.bsp.0074.bsp_lump', filesize=17464)
-OCCLUSION_MESH_VERTS | ExternalLumpHeader(offset=9460168, length=8732, version=0, fourCC=0, filename='mp_angel_city.bsp.0075.bsp_lump', filesize=29760)
-OCCLUSION_MESH_INDICES | ExternalLumpHeader(offset=9468900, length=52224, version=0, fourCC=0, filename='mp_angel_city.bsp.0076.bsp_lump', filesize=62184)
-CELL_AABB_NODES | ExternalLumpHeader(offset=9521124, length=15990, version=0, fourCC=0, filename='mp_angel_city.bsp.0077.bsp_lump', filesize=1133376)
-OBJ_REFS | ExternalLumpHeader(offset=9537116, length=15990, version=0, fourCC=0, filename='mp_angel_city.bsp.0078.bsp_lump', filesize=85242)
-OBJ_REF_BOUNDS | ExternalLumpHeader(offset=9553108, length=42704, version=0, fourCC=0, filename='mp_angel_city.bsp.0079.bsp_lump', filesize=1363872)
-UNKNOWN_122 | LumpHeader(offset=9595812, length=42704, version=0, fourCC=0)
-LEVEL_INFO | ExternalLumpHeader(offset=9638516, length=17464, version=0, fourCC=0, filename='mp_angel_city.bsp.007b.bsp_lump', filesize=28)
-SHADOW_MESH_OPAQUE_VERTS | ExternalLumpHeader(offset=9655980, length=29760, version=0, fourCC=0, filename='mp_angel_city.bsp.007c.bsp_lump', filesize=1801380)
-SHADOW_MESH_ALPHA_VERTS | ExternalLumpHeader(offset=9685740, length=62184, version=0, fourCC=0, filename='mp_angel_city.bsp.007d.bsp_lump', filesize=20780)
-SHADOW_MESH_INDICES | ExternalLumpHeader(offset=9747924, length=1133376, version=0, fourCC=0, filename='mp_angel_city.bsp.007e.bsp_lump', filesize=1036470)
-SHADOW_MESH_MESHES | ExternalLumpHeader(offset=10881300, length=85242, version=0, fourCC=0, filename='mp_angel_city.bsp.007f.bsp_lump', filesize=300)
-ENTITIES_env | ENTITIES01
-ENTITIES_fx | ENTITIES01
-ENTITIES_script | ENTITIES01
-ENTITIES_snd | ENTITIES01
-ENTITIES_spawn | ENTITIES01
+| Lump | External | Offset | Size | Version | FourCC |
+| :--- | :------- | :----- | :--- | :------ | :----- |
+ENTITIES | :heavy_check_mark: | 15387756 | 389533 | 0 | 0 |
+PLANES | :heavy_check_mark: | 34700 | 791360 | 1 | 0 |
+TEXDATA | :heavy_check_mark: | 2064 | 15588 | 1 | 0 |
+VERTICES | :heavy_check_mark: | 40485104 | 7194156 | 0 | 0 |
+MODELS | :heavy_check_mark: | 9342128 | 2336 | 0 | 0 |
+ENTITY_PARTITIONS | :heavy_check_mark: | 15777292 | 28 | 0 | 0 |
+PHYS_COLLIDE | :heavy_check_mark: | 15777320 | 8439741 | 0 | 0 |
+VERTEX_NORMALS | :heavy_check_mark: | 161130380 | 8807040 | 0 | 0 |
+GAME_LUMP | :heavy_check_mark: | 173697352 | 1637720 | 0 | 0 |
+LEAF_WATERDATA | :heavy_check_mark: | 173629524 | 12 | 1 | 0 |
+PAKFILE | :heavy_check_mark: | 175335072 | 759180 | 0 | 0 |
+CUBEMAPS | :heavy_check_mark: | 173629536 | 16 | 0 | 0 |
+TEXDATA_STRING_DATA | :heavy_check_mark: | 17652 | 15315 | 0 | 0 |
+TEXDATA_STRING_TABLE | :heavy_check_mark: | 32968 | 1732 | 0 | 0 |
+WORLDLIGHTS | :heavy_check_mark: | 173629552 | 67800 | 1 | 0 |
+PHYS_LEVEL | :x: | 24217064 | 0 | 16 | 0 |
+TRICOLL_TRIS | :heavy_check_mark: | 24217064 | 2364576 | 2 | 0 |
+TRICOLL_NODES | :heavy_check_mark: | 26581640 | 6318272 | 1 | 0 |
+TRICOLL_HEADERS | :heavy_check_mark: | 32899912 | 255464 | 1 | 0 |
+PHYSTRIS | :heavy_check_mark: | 37385160 | 1414872 | 0 | 0 |
+VERTS_UNLIT | :heavy_check_mark: | 47679260 | 54200 | 0 | 0 |
+VERTS_LIT_FLAT | :heavy_check_mark: | 47733460 | 396 | 1 | 0 |
+VERTS_LIT_BUMP | :heavy_check_mark: | 47733856 | 49511176 | 1 | 0 |
+VERTS_UNLIT_TS | :x: | 97245032 | 0 | 0 | 0 |
+VERTS_RESERVED_4 | :x: | 97245032 | 0 | 0 | 0 |
+MESH_INDICES | :heavy_check_mark: | 97245032 | 4903524 | 0 | 0 |
+MESHES | :heavy_check_mark: | 102148556 | 362040 | 0 | 0 |
+MESH_BOUNDS | :heavy_check_mark: | 102510596 | 413760 | 0 | 0 |
+MATERIAL_SORT | :heavy_check_mark: | 102924356 | 10008 | 0 | 0 |
+LIGHTMAP_HEADERS | :heavy_check_mark: | 102934364 | 48 | 1 | 0 |
+LIGHTMAP_DATA_DXT5 | :x: | 141731724 | 0 | 0 | 0 |
+CM_GRID | :heavy_check_mark: | 38800032 | 28 | 0 | 0 |
+CM_GRIDCELLS | :heavy_check_mark: | 38800148 | 64300 | 0 | 0 |
+CM_GEO_SETS | :heavy_check_mark: | 39773472 | 454512 | 0 | 0 |
+CM_GEO_SET_BOUNDS | :heavy_check_mark: | 38864448 | 909024 | 0 | 0 |
+CM_PRIMS | :heavy_check_mark: | 40433680 | 51424 | 0 | 0 |
+CM_PRIM_BOUNDS | :heavy_check_mark: | 40227984 | 205696 | 0 | 0 |
+CM_UNIQUE_CONTENTS | :heavy_check_mark: | 38800060 | 88 | 0 | 0 |
+CM_BRUSHES | :heavy_check_mark: | 826060 | 797088 | 0 | 0 |
+CM_BRUSH_SIDE_PLANE_OFFSETS | :heavy_check_mark: | 1623148 | 146530 | 0 | 0 |
+CM_BRUSH_SIDE_PROPS | :heavy_check_mark: | 1769680 | 445438 | 0 | 0 |
+CM_BRUSH_TEX_VECS | :heavy_check_mark: | 2215120 | 7127008 | 0 | 0 |
+TRICOLL_BEVEL_STARTS | :heavy_check_mark: | 33155376 | 1182288 | 0 | 0 |
+TRICOLL_BEVEL_INDICES | :heavy_check_mark: | 34337664 | 3047496 | 0 | 0 |
+LIGHTMAP_DATA_SKY | :heavy_check_mark: | 102934412 | 38797312 | 0 | 0 |
+CSM_AABB_NODES | :heavy_check_mark: | 15189376 | 180800 | 0 | 0 |
+CSM_OBJ_REFS | :heavy_check_mark: | 15370176 | 17578 | 0 | 0 |
+LIGHTPROBES | :heavy_check_mark: | 171616724 | 1939344 | 0 | 0 |
+STATIC_PROP_LIGHTPROBE_INDEX | :heavy_check_mark: | 173556068 | 73456 | 0 | 0 |
+LIGHTPROBE_TREE | :heavy_check_mark: | 169937420 | 357080 | 0 | 0 |
+LIGHTPROBE_REFS | :heavy_check_mark: | 170294500 | 1322224 | 0 | 0 |
+LIGHTMAP_DATA_REAL_TIME_LIGHTS | :heavy_check_mark: | 141731724 | 19398656 | 0 | 0 |
+CELL_BSP_NODES | :heavy_check_mark: | 9344464 | 24760 | 0 | 0 |
+CELLS | :heavy_check_mark: | 9369224 | 3824 | 0 | 0 |
+PORTALS | :heavy_check_mark: | 9373048 | 47952 | 0 | 0 |
+PORTAL_VERTS | :heavy_check_mark: | 9421000 | 39168 | 0 | 0 |
+PORTAL_EDGES | :heavy_check_mark: | 9460168 | 8732 | 0 | 0 |
+PORTAL_VERT_EDGES | :heavy_check_mark: | 9468900 | 52224 | 0 | 0 |
+PORTAL_VERT_REFS | :heavy_check_mark: | 9521124 | 15990 | 0 | 0 |
+PORTAL_EDGE_REFS | :heavy_check_mark: | 9537116 | 15990 | 0 | 0 |
+PORTAL_EDGE_ISECT_EDGE | :heavy_check_mark: | 9553108 | 42704 | 0 | 0 |
+PORTAL_EDGE_ISECT_AT_VERT | :heavy_check_mark: | 9595812 | 42704 | 0 | 0 |
+PORTAL_EDGE_ISECT_HEADER | :heavy_check_mark: | 9638516 | 17464 | 0 | 0 |
+OCCLUSION_MESH_VERTS | :heavy_check_mark: | 9655980 | 29760 | 0 | 0 |
+OCCLUSION_MESH_INDICES | :heavy_check_mark: | 9685740 | 62184 | 0 | 0 |
+CELL_AABB_NODES | :heavy_check_mark: | 9747924 | 1133376 | 0 | 0 |
+OBJ_REFS | :heavy_check_mark: | 10881300 | 85242 | 0 | 0 |
+OBJ_REF_BOUNDS | :heavy_check_mark: | 10966544 | 1363872 | 0 | 0 |
+LEVEL_INFO | :heavy_check_mark: | 12330416 | 28 | 0 | 0 |
+SHADOW_MESH_OPAQUE_VERTS | :heavy_check_mark: | 12330444 | 1801380 | 0 | 0 |
+SHADOW_MESH_ALPHA_VERTS | :heavy_check_mark: | 14131824 | 20780 | 0 | 0 |
+SHADOW_MESH_INDICES | :heavy_check_mark: | 14152604 | 1036470 | 0 | 0 |
+SHADOW_MESH_MESHES | :heavy_check_mark: | 15189076 | 300 | 0 | 0 |
 </details>
 
 ### BACKWATER
 <details>
   <summary>Click to expand</summary>
 
-| Lump | Header |
-| :--- | :----- |
-ENTITIES | ExternalLumpHeader(offset=7144576, length=154580, version=0, fourCC=0, filename='mp_backwater.bsp.0000.bsp_lump', filesize=154580)
-PLANES | ExternalLumpHeader(offset=17876, length=502768, version=1, fourCC=0, filename='mp_backwater.bsp.0001.bsp_lump', filesize=502768)
-TEXDATA | ExternalLumpHeader(offset=2064, length=7416, version=1, fourCC=0, filename='mp_backwater.bsp.0002.bsp_lump', filesize=7416)
-VERTICES | ExternalLumpHeader(offset=22171324, length=4107324, version=0, fourCC=0, filename='mp_backwater.bsp.0003.bsp_lump', filesize=4107324)
-VISIBILITY | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-NODES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TEXINFO | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-FACES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_8 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_9 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_10 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_11 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_12 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_13 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-MODELS | ExternalLumpHeader(offset=3986916, length=1984, version=0, fourCC=0, filename='mp_backwater.bsp.000e.bsp_lump', filesize=1984)
-UNUSED_16 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_17 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_18 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_19 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_20 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_21 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_22 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_23 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-ENTITY_PARTITIONS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_backwater.bsp.0018.bsp_lump', filesize=28)
-UNKNOWN_25 | LumpHeader(offset=7299156, length=28, version=0, fourCC=0)
-UNKNOWN_26 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_27 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_28 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PHYS_COLLIDE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_backwater.bsp.001d.bsp_lump', filesize=3214505)
-VERTEX_NORMALS | ExternalLumpHeader(offset=7299184, length=3214505, version=0, fourCC=0, filename='mp_backwater.bsp.001e.bsp_lump', filesize=8149536)
-UNKNOWN_31 | LumpHeader(offset=92790100, length=8149536, version=0, fourCC=0)
-UNKNOWN_32 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_33 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_34 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-GAME_LUMP | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_backwater.bsp.0023.bsp_lump', filesize=1328792)
-LEAF_WATERDATA | LumpHeader(offset=103430148, length=1328792, version=0, fourCC=0)
-UNKNOWN_37 | LumpHeader(offset=103390732, length=0, version=1, fourCC=0)
-UNKNOWN_38 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_39 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PAKFILE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_backwater.bsp.0028.bsp_lump', filesize=631549)
-UNKNOWN_41 | LumpHeader(offset=104758940, length=631549, version=0, fourCC=0)
-CUBEMAPS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_backwater.bsp.002a.bsp_lump', filesize=16)
-TEXDATA_STRING_DATA | ExternalLumpHeader(offset=103390732, length=16, version=0, fourCC=0, filename='mp_backwater.bsp.002b.bsp_lump', filesize=7569)
-TEXDATA_STRING_TABLE | ExternalLumpHeader(offset=9480, length=7569, version=0, fourCC=0, filename='mp_backwater.bsp.002c.bsp_lump', filesize=824)
-UNKNOWN_45 | LumpHeader(offset=17052, length=824, version=0, fourCC=0)
-UNKNOWN_46 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_47 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_48 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_49 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_50 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_51 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_52 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_53 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-WORLDLIGHTS_HDR | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_backwater.bsp.0036.bsp_lump', filesize=39400)
-UNKNOWN_59 | LumpHeader(offset=103390748, length=39400, version=1, fourCC=0)
-PHYS_LEVEL | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_63 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_64 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_65 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_TRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_backwater.bsp.0042.bsp_lump', filesize=1665264)
-UNKNOWN_67 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_NODES | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_backwater.bsp.0044.bsp_lump', filesize=4443392)
-TRICOLL_HEADERS | ExternalLumpHeader(offset=10513692, length=0, version=16, fourCC=0, filename='mp_backwater.bsp.0045.bsp_lump', filesize=239360)
-PHYSTRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_backwater.bsp.0046.bsp_lump', filesize=703952)
-VERTS_UNLIT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_backwater.bsp.0047.bsp_lump', filesize=60520)
-VERTS_LIT_FLAT | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_LIT_BUMP | ExternalLumpHeader(offset=10513692, length=1665264, version=2, fourCC=0, filename='mp_backwater.bsp.0049.bsp_lump', filesize=22656216)
-VERTS_UNLIT_TS | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_BLINN_PHONG | LumpHeader(offset=12178956, length=4443392, version=1, fourCC=0)
-VERTS_RESERVED_5 | LumpHeader(offset=16622348, length=239360, version=1, fourCC=0)
-VERTS_RESERVED_6 | LumpHeader(offset=19930964, length=703952, version=0, fourCC=0)
-VERTS_RESERVED_7 | LumpHeader(offset=26278648, length=60520, version=0, fourCC=0)
-MESH_INDICES | ExternalLumpHeader(offset=26339168, length=0, version=1, fourCC=0, filename='mp_backwater.bsp.004f.bsp_lump', filesize=2555784)
-MESHES | ExternalLumpHeader(offset=26339168, length=22656216, version=1, fourCC=0, filename='mp_backwater.bsp.0050.bsp_lump', filesize=158564)
-MESH_BOUNDS | ExternalLumpHeader(offset=48995384, length=0, version=0, fourCC=0, filename='mp_backwater.bsp.0051.bsp_lump', filesize=181216)
-MATERIAL_SORT | ExternalLumpHeader(offset=48995384, length=0, version=0, fourCC=0, filename='mp_backwater.bsp.0052.bsp_lump', filesize=4656)
-LIGHTMAP_HEADERS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_backwater.bsp.0053.bsp_lump', filesize=32)
-LIGHTMAP_DATA_DXT5 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-CM_GRID | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_backwater.bsp.0055.bsp_lump', filesize=28)
-CM_GRIDCELLS | ExternalLumpHeader(offset=48995384, length=2555784, version=0, fourCC=0, filename='mp_backwater.bsp.0056.bsp_lump', filesize=42872)
-CM_GEO_SETS | ExternalLumpHeader(offset=51551168, length=158564, version=0, fourCC=0, filename='mp_backwater.bsp.0057.bsp_lump', filesize=468512)
-CM_GEO_SET_BOUNDS | ExternalLumpHeader(offset=51709732, length=181216, version=0, fourCC=0, filename='mp_backwater.bsp.0058.bsp_lump', filesize=937024)
-CM_PRIMS | ExternalLumpHeader(offset=51890948, length=4656, version=0, fourCC=0, filename='mp_backwater.bsp.0059.bsp_lump', filesize=17576)
-CM_PRIM_BOUNDS | ExternalLumpHeader(offset=51895604, length=32, version=1, fourCC=0, filename='mp_backwater.bsp.005a.bsp_lump', filesize=70304)
-CM_UNIQUE_CONTENTS | ExternalLumpHeader(offset=79158612, length=0, version=0, fourCC=0, filename='mp_backwater.bsp.005b.bsp_lump', filesize=92)
-CM_BRUSHES | ExternalLumpHeader(offset=20634916, length=28, version=0, fourCC=0, filename='mp_backwater.bsp.005c.bsp_lump', filesize=227072)
-CM_BRUSH_SIDE_PLANE_OFFSETS | ExternalLumpHeader(offset=20635036, length=42872, version=0, fourCC=0, filename='mp_backwater.bsp.005d.bsp_lump', filesize=99534)
-CM_BRUSH_SIDE_PROPS | ExternalLumpHeader(offset=21614932, length=468512, version=0, fourCC=0, filename='mp_backwater.bsp.005e.bsp_lump', filesize=184686)
-CM_BRUSH_TEX_VECS | ExternalLumpHeader(offset=20677908, length=937024, version=0, fourCC=0, filename='mp_backwater.bsp.005f.bsp_lump', filesize=2954976)
-TRICOLL_BEVEL_STARTS | ExternalLumpHeader(offset=22153748, length=17576, version=0, fourCC=0, filename='mp_backwater.bsp.0060.bsp_lump', filesize=832632)
-TRICOLL_BEVEL_INDICES | ExternalLumpHeader(offset=22083444, length=70304, version=0, fourCC=0, filename='mp_backwater.bsp.0061.bsp_lump', filesize=2236624)
-LIGHTMAP_DATA_SKY | ExternalLumpHeader(offset=20634944, length=92, version=0, fourCC=0, filename='mp_backwater.bsp.0062.bsp_lump', filesize=27262976)
-CSM_AABB_NODES | ExternalLumpHeader(offset=520644, length=227072, version=0, fourCC=0, filename='mp_backwater.bsp.0063.bsp_lump', filesize=138560)
-CSM_OBJ_REFS | ExternalLumpHeader(offset=747716, length=99534, version=0, fourCC=0, filename='mp_backwater.bsp.0064.bsp_lump', filesize=13144)
-LIGHTPROBES | ExternalLumpHeader(offset=847252, length=184686, version=0, fourCC=0, filename='mp_backwater.bsp.0065.bsp_lump', filesize=1242240)
-STATIC_PROP_LIGHTPROBE_INDEX | ExternalLumpHeader(offset=1031940, length=2954976, version=0, fourCC=0, filename='mp_backwater.bsp.0066.bsp_lump', filesize=59184)
-LIGHTPROBE_TREE | ExternalLumpHeader(offset=16861708, length=832632, version=0, fourCC=0, filename='mp_backwater.bsp.0067.bsp_lump', filesize=244104)
-LIGHTPROBE_REFS | ExternalLumpHeader(offset=17694340, length=2236624, version=0, fourCC=0, filename='mp_backwater.bsp.0068.bsp_lump', filesize=905568)
-LIGHTMAP_DATA_REAL_TIME_LIGHTS | ExternalLumpHeader(offset=51895636, length=27262976, version=0, fourCC=0, filename='mp_backwater.bsp.0069.bsp_lump', filesize=13631488)
-CELL_BSP_NODES | ExternalLumpHeader(offset=6992872, length=138560, version=0, fourCC=0, filename='mp_backwater.bsp.006a.bsp_lump', filesize=1608)
-CELLS | ExternalLumpHeader(offset=7131432, length=13144, version=0, fourCC=0, filename='mp_backwater.bsp.006b.bsp_lump', filesize=496)
-PORTALS | ExternalLumpHeader(offset=102089308, length=1242240, version=0, fourCC=0, filename='mp_backwater.bsp.006c.bsp_lump', filesize=7704)
-PORTAL_VERTS | ExternalLumpHeader(offset=103331548, length=59184, version=0, fourCC=0, filename='mp_backwater.bsp.006d.bsp_lump', filesize=6804)
-PORTAL_EDGES | ExternalLumpHeader(offset=100939636, length=244104, version=0, fourCC=0, filename='mp_backwater.bsp.006e.bsp_lump', filesize=1572)
-PORTAL_VERT_EDGES | ExternalLumpHeader(offset=101183740, length=905568, version=0, fourCC=0, filename='mp_backwater.bsp.006f.bsp_lump', filesize=9072)
-PORTAL_VERT_REFS | ExternalLumpHeader(offset=79158612, length=13631488, version=0, fourCC=0, filename='mp_backwater.bsp.0070.bsp_lump', filesize=3002)
-PORTAL_EDGE_REFS | ExternalLumpHeader(offset=3988900, length=1608, version=0, fourCC=0, filename='mp_backwater.bsp.0071.bsp_lump', filesize=3002)
-PORTAL_EDGE_ISECT_EDGE | ExternalLumpHeader(offset=3990508, length=496, version=0, fourCC=0, filename='mp_backwater.bsp.0072.bsp_lump', filesize=7296)
-PORTAL_EDGE_ISECT_AT_VERT | ExternalLumpHeader(offset=3991004, length=7704, version=0, fourCC=0, filename='mp_backwater.bsp.0073.bsp_lump', filesize=7296)
-PORTAL_EDGE_ISECT_HEADER | ExternalLumpHeader(offset=3998708, length=6804, version=0, fourCC=0, filename='mp_backwater.bsp.0074.bsp_lump', filesize=3144)
-OCCLUSION_MESH_VERTS | ExternalLumpHeader(offset=4005512, length=1572, version=0, fourCC=0, filename='mp_backwater.bsp.0075.bsp_lump', filesize=4788)
-OCCLUSION_MESH_INDICES | ExternalLumpHeader(offset=4007084, length=9072, version=0, fourCC=0, filename='mp_backwater.bsp.0076.bsp_lump', filesize=4734)
-CELL_AABB_NODES | ExternalLumpHeader(offset=4016156, length=3002, version=0, fourCC=0, filename='mp_backwater.bsp.0077.bsp_lump', filesize=384672)
-OBJ_REFS | ExternalLumpHeader(offset=4019160, length=3002, version=0, fourCC=0, filename='mp_backwater.bsp.0078.bsp_lump', filesize=45786)
-OBJ_REF_BOUNDS | ExternalLumpHeader(offset=4022164, length=7296, version=0, fourCC=0, filename='mp_backwater.bsp.0079.bsp_lump', filesize=732576)
-UNKNOWN_122 | LumpHeader(offset=4029460, length=7296, version=0, fourCC=0)
-LEVEL_INFO | ExternalLumpHeader(offset=4036756, length=3144, version=0, fourCC=0, filename='mp_backwater.bsp.007b.bsp_lump', filesize=28)
-SHADOW_MESH_OPAQUE_VERTS | ExternalLumpHeader(offset=4039900, length=4788, version=0, fourCC=0, filename='mp_backwater.bsp.007c.bsp_lump', filesize=981924)
-SHADOW_MESH_ALPHA_VERTS | ExternalLumpHeader(offset=4044688, length=4734, version=0, fourCC=0, filename='mp_backwater.bsp.007d.bsp_lump', filesize=130400)
-SHADOW_MESH_INDICES | ExternalLumpHeader(offset=4049424, length=384672, version=0, fourCC=0, filename='mp_backwater.bsp.007e.bsp_lump', filesize=667794)
-SHADOW_MESH_MESHES | ExternalLumpHeader(offset=4434096, length=45786, version=0, fourCC=0, filename='mp_backwater.bsp.007f.bsp_lump', filesize=264)
-ENTITIES_env | ENTITIES01
-ENTITIES_fx | ENTITIES01
-ENTITIES_script | ENTITIES01
-ENTITIES_snd | ENTITIES01
-ENTITIES_spawn | ENTITIES01
+| Lump | External | Offset | Size | Version | FourCC |
+| :--- | :------- | :----- | :--- | :------ | :----- |
+ENTITIES | :heavy_check_mark: | 7144576 | 154580 | 0 | 0 |
+PLANES | :heavy_check_mark: | 17876 | 502768 | 1 | 0 |
+TEXDATA | :heavy_check_mark: | 2064 | 7416 | 1 | 0 |
+VERTICES | :heavy_check_mark: | 22171324 | 4107324 | 0 | 0 |
+MODELS | :heavy_check_mark: | 3986916 | 1984 | 0 | 0 |
+ENTITY_PARTITIONS | :heavy_check_mark: | 7299156 | 28 | 0 | 0 |
+PHYS_COLLIDE | :heavy_check_mark: | 7299184 | 3214505 | 0 | 0 |
+VERTEX_NORMALS | :heavy_check_mark: | 92790100 | 8149536 | 0 | 0 |
+GAME_LUMP | :heavy_check_mark: | 103430148 | 1328792 | 0 | 0 |
+LEAF_WATERDATA | :x: | 103390732 | 0 | 1 | 0 |
+PAKFILE | :heavy_check_mark: | 104758940 | 631549 | 0 | 0 |
+CUBEMAPS | :heavy_check_mark: | 103390732 | 16 | 0 | 0 |
+TEXDATA_STRING_DATA | :heavy_check_mark: | 9480 | 7569 | 0 | 0 |
+TEXDATA_STRING_TABLE | :heavy_check_mark: | 17052 | 824 | 0 | 0 |
+WORLDLIGHTS | :heavy_check_mark: | 103390748 | 39400 | 1 | 0 |
+PHYS_LEVEL | :x: | 10513692 | 0 | 16 | 0 |
+TRICOLL_TRIS | :heavy_check_mark: | 10513692 | 1665264 | 2 | 0 |
+TRICOLL_NODES | :heavy_check_mark: | 12178956 | 4443392 | 1 | 0 |
+TRICOLL_HEADERS | :heavy_check_mark: | 16622348 | 239360 | 1 | 0 |
+PHYSTRIS | :heavy_check_mark: | 19930964 | 703952 | 0 | 0 |
+VERTS_UNLIT | :heavy_check_mark: | 26278648 | 60520 | 0 | 0 |
+VERTS_LIT_FLAT | :x: | 26339168 | 0 | 1 | 0 |
+VERTS_LIT_BUMP | :heavy_check_mark: | 26339168 | 22656216 | 1 | 0 |
+VERTS_UNLIT_TS | :x: | 48995384 | 0 | 0 | 0 |
+VERTS_RESERVED_4 | :x: | 48995384 | 0 | 0 | 0 |
+MESH_INDICES | :heavy_check_mark: | 48995384 | 2555784 | 0 | 0 |
+MESHES | :heavy_check_mark: | 51551168 | 158564 | 0 | 0 |
+MESH_BOUNDS | :heavy_check_mark: | 51709732 | 181216 | 0 | 0 |
+MATERIAL_SORT | :heavy_check_mark: | 51890948 | 4656 | 0 | 0 |
+LIGHTMAP_HEADERS | :heavy_check_mark: | 51895604 | 32 | 1 | 0 |
+LIGHTMAP_DATA_DXT5 | :x: | 79158612 | 0 | 0 | 0 |
+CM_GRID | :heavy_check_mark: | 20634916 | 28 | 0 | 0 |
+CM_GRIDCELLS | :heavy_check_mark: | 20635036 | 42872 | 0 | 0 |
+CM_GEO_SETS | :heavy_check_mark: | 21614932 | 468512 | 0 | 0 |
+CM_GEO_SET_BOUNDS | :heavy_check_mark: | 20677908 | 937024 | 0 | 0 |
+CM_PRIMS | :heavy_check_mark: | 22153748 | 17576 | 0 | 0 |
+CM_PRIM_BOUNDS | :heavy_check_mark: | 22083444 | 70304 | 0 | 0 |
+CM_UNIQUE_CONTENTS | :heavy_check_mark: | 20634944 | 92 | 0 | 0 |
+CM_BRUSHES | :heavy_check_mark: | 520644 | 227072 | 0 | 0 |
+CM_BRUSH_SIDE_PLANE_OFFSETS | :heavy_check_mark: | 747716 | 99534 | 0 | 0 |
+CM_BRUSH_SIDE_PROPS | :heavy_check_mark: | 847252 | 184686 | 0 | 0 |
+CM_BRUSH_TEX_VECS | :heavy_check_mark: | 1031940 | 2954976 | 0 | 0 |
+TRICOLL_BEVEL_STARTS | :heavy_check_mark: | 16861708 | 832632 | 0 | 0 |
+TRICOLL_BEVEL_INDICES | :heavy_check_mark: | 17694340 | 2236624 | 0 | 0 |
+LIGHTMAP_DATA_SKY | :heavy_check_mark: | 51895636 | 27262976 | 0 | 0 |
+CSM_AABB_NODES | :heavy_check_mark: | 6992872 | 138560 | 0 | 0 |
+CSM_OBJ_REFS | :heavy_check_mark: | 7131432 | 13144 | 0 | 0 |
+LIGHTPROBES | :heavy_check_mark: | 102089308 | 1242240 | 0 | 0 |
+STATIC_PROP_LIGHTPROBE_INDEX | :heavy_check_mark: | 103331548 | 59184 | 0 | 0 |
+LIGHTPROBE_TREE | :heavy_check_mark: | 100939636 | 244104 | 0 | 0 |
+LIGHTPROBE_REFS | :heavy_check_mark: | 101183740 | 905568 | 0 | 0 |
+LIGHTMAP_DATA_REAL_TIME_LIGHTS | :heavy_check_mark: | 79158612 | 13631488 | 0 | 0 |
+CELL_BSP_NODES | :heavy_check_mark: | 3988900 | 1608 | 0 | 0 |
+CELLS | :heavy_check_mark: | 3990508 | 496 | 0 | 0 |
+PORTALS | :heavy_check_mark: | 3991004 | 7704 | 0 | 0 |
+PORTAL_VERTS | :heavy_check_mark: | 3998708 | 6804 | 0 | 0 |
+PORTAL_EDGES | :heavy_check_mark: | 4005512 | 1572 | 0 | 0 |
+PORTAL_VERT_EDGES | :heavy_check_mark: | 4007084 | 9072 | 0 | 0 |
+PORTAL_VERT_REFS | :heavy_check_mark: | 4016156 | 3002 | 0 | 0 |
+PORTAL_EDGE_REFS | :heavy_check_mark: | 4019160 | 3002 | 0 | 0 |
+PORTAL_EDGE_ISECT_EDGE | :heavy_check_mark: | 4022164 | 7296 | 0 | 0 |
+PORTAL_EDGE_ISECT_AT_VERT | :heavy_check_mark: | 4029460 | 7296 | 0 | 0 |
+PORTAL_EDGE_ISECT_HEADER | :heavy_check_mark: | 4036756 | 3144 | 0 | 0 |
+OCCLUSION_MESH_VERTS | :heavy_check_mark: | 4039900 | 4788 | 0 | 0 |
+OCCLUSION_MESH_INDICES | :heavy_check_mark: | 4044688 | 4734 | 0 | 0 |
+CELL_AABB_NODES | :heavy_check_mark: | 4049424 | 384672 | 0 | 0 |
+OBJ_REFS | :heavy_check_mark: | 4434096 | 45786 | 0 | 0 |
+OBJ_REF_BOUNDS | :heavy_check_mark: | 4479884 | 732576 | 0 | 0 |
+LEVEL_INFO | :heavy_check_mark: | 5212460 | 28 | 0 | 0 |
+SHADOW_MESH_OPAQUE_VERTS | :heavy_check_mark: | 5212488 | 981924 | 0 | 0 |
+SHADOW_MESH_ALPHA_VERTS | :heavy_check_mark: | 6194412 | 130400 | 0 | 0 |
+SHADOW_MESH_INDICES | :heavy_check_mark: | 6324812 | 667794 | 0 | 0 |
+SHADOW_MESH_MESHES | :heavy_check_mark: | 6992608 | 264 | 0 | 0 |
 </details>
 
 ### BONEYARD
 <details>
   <summary>Click to expand</summary>
 
-| Lump | Header |
-| :--- | :----- |
-ENTITIES | ExternalLumpHeader(offset=15547488, length=196050, version=0, fourCC=0, filename='mp_boneyard.bsp.0000.bsp_lump', filesize=196050)
-PLANES | ExternalLumpHeader(offset=16068, length=2167792, version=1, fourCC=0, filename='mp_boneyard.bsp.0001.bsp_lump', filesize=2167792)
-TEXDATA | ExternalLumpHeader(offset=2064, length=6768, version=1, fourCC=0, filename='mp_boneyard.bsp.0002.bsp_lump', filesize=6768)
-VERTICES | ExternalLumpHeader(offset=38229724, length=5467416, version=0, fourCC=0, filename='mp_boneyard.bsp.0003.bsp_lump', filesize=5467416)
-VISIBILITY | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-NODES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TEXINFO | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-FACES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_8 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_9 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_10 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_11 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_12 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_13 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-MODELS | ExternalLumpHeader(offset=11653108, length=2144, version=0, fourCC=0, filename='mp_boneyard.bsp.000e.bsp_lump', filesize=2144)
-UNUSED_16 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_17 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_18 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_19 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_20 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_21 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_22 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_23 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-ENTITY_PARTITIONS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_boneyard.bsp.0018.bsp_lump', filesize=28)
-UNKNOWN_25 | LumpHeader(offset=15743540, length=28, version=0, fourCC=0)
-UNKNOWN_26 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_27 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_28 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PHYS_COLLIDE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_boneyard.bsp.001d.bsp_lump', filesize=6246498)
-VERTEX_NORMALS | ExternalLumpHeader(offset=15743568, length=6246498, version=0, fourCC=0, filename='mp_boneyard.bsp.001e.bsp_lump', filesize=15324060)
-UNKNOWN_31 | LumpHeader(offset=132562084, length=15324060, version=0, fourCC=0)
-UNKNOWN_32 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_33 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_34 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-GAME_LUMP | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_boneyard.bsp.0023.bsp_lump', filesize=864464)
-LEAF_WATERDATA | LumpHeader(offset=150612204, length=864464, version=0, fourCC=0)
-UNKNOWN_37 | LumpHeader(offset=150577888, length=0, version=1, fourCC=0)
-UNKNOWN_38 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_39 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PAKFILE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_boneyard.bsp.0028.bsp_lump', filesize=610199)
-UNKNOWN_41 | LumpHeader(offset=151476668, length=610199, version=0, fourCC=0)
-CUBEMAPS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_boneyard.bsp.002a.bsp_lump', filesize=16)
-TEXDATA_STRING_DATA | ExternalLumpHeader(offset=150577888, length=16, version=0, fourCC=0, filename='mp_boneyard.bsp.002b.bsp_lump', filesize=6483)
-TEXDATA_STRING_TABLE | ExternalLumpHeader(offset=8832, length=6483, version=0, fourCC=0, filename='mp_boneyard.bsp.002c.bsp_lump', filesize=752)
-UNKNOWN_45 | LumpHeader(offset=15316, length=752, version=0, fourCC=0)
-UNKNOWN_46 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_47 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_48 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_49 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_50 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_51 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_52 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_53 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-WORLDLIGHTS_HDR | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_boneyard.bsp.0036.bsp_lump', filesize=34300)
-UNKNOWN_59 | LumpHeader(offset=150577904, length=34300, version=1, fourCC=0)
-PHYS_LEVEL | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_63 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_64 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_65 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_TRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_boneyard.bsp.0042.bsp_lump', filesize=2374192)
-UNKNOWN_67 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_NODES | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_boneyard.bsp.0044.bsp_lump', filesize=6329792)
-TRICOLL_HEADERS | ExternalLumpHeader(offset=21990068, length=0, version=16, fourCC=0, filename='mp_boneyard.bsp.0045.bsp_lump', filesize=99088)
-PHYSTRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_boneyard.bsp.0046.bsp_lump', filesize=962386)
-VERTS_UNLIT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_boneyard.bsp.0047.bsp_lump', filesize=136400)
-VERTS_LIT_FLAT | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_LIT_BUMP | ExternalLumpHeader(offset=21990068, length=2374192, version=2, fourCC=0, filename='mp_boneyard.bsp.0049.bsp_lump', filesize=30595092)
-VERTS_UNLIT_TS | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_BLINN_PHONG | LumpHeader(offset=24364260, length=6329792, version=1, fourCC=0)
-VERTS_RESERVED_5 | LumpHeader(offset=30694052, length=99088, version=1, fourCC=0)
-VERTS_RESERVED_6 | LumpHeader(offset=36078312, length=962386, version=0, fourCC=0)
-VERTS_RESERVED_7 | LumpHeader(offset=43697140, length=136400, version=0, fourCC=0)
-MESH_INDICES | ExternalLumpHeader(offset=43833540, length=0, version=1, fourCC=0, filename='mp_boneyard.bsp.004f.bsp_lump', filesize=4351824)
-MESHES | ExternalLumpHeader(offset=43833540, length=30595092, version=1, fourCC=0, filename='mp_boneyard.bsp.0050.bsp_lump', filesize=139972)
-MESH_BOUNDS | ExternalLumpHeader(offset=74428632, length=0, version=0, fourCC=0, filename='mp_boneyard.bsp.0051.bsp_lump', filesize=159968)
-MATERIAL_SORT | ExternalLumpHeader(offset=74428632, length=0, version=0, fourCC=0, filename='mp_boneyard.bsp.0052.bsp_lump', filesize=4272)
-LIGHTMAP_HEADERS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_boneyard.bsp.0053.bsp_lump', filesize=40)
-LIGHTMAP_DATA_DXT5 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-CM_GRID | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_boneyard.bsp.0055.bsp_lump', filesize=28)
-CM_GRIDCELLS | ExternalLumpHeader(offset=74428632, length=4351824, version=0, fourCC=0, filename='mp_boneyard.bsp.0056.bsp_lump', filesize=39788)
-CM_GEO_SETS | ExternalLumpHeader(offset=78780456, length=139972, version=0, fourCC=0, filename='mp_boneyard.bsp.0057.bsp_lump', filesize=318328)
-CM_GEO_SET_BOUNDS | ExternalLumpHeader(offset=78920428, length=159968, version=0, fourCC=0, filename='mp_boneyard.bsp.0058.bsp_lump', filesize=636656)
-CM_PRIMS | ExternalLumpHeader(offset=79080396, length=4272, version=0, fourCC=0, filename='mp_boneyard.bsp.0059.bsp_lump', filesize=38828)
-CM_PRIM_BOUNDS | ExternalLumpHeader(offset=79084668, length=40, version=1, fourCC=0, filename='mp_boneyard.bsp.005a.bsp_lump', filesize=155312)
-CM_UNIQUE_CONTENTS | ExternalLumpHeader(offset=114736292, length=0, version=0, fourCC=0, filename='mp_boneyard.bsp.005b.bsp_lump', filesize=84)
-CM_BRUSHES | ExternalLumpHeader(offset=37040700, length=28, version=0, fourCC=0, filename='mp_boneyard.bsp.005c.bsp_lump', filesize=455360)
-CM_BRUSH_SIDE_PLANE_OFFSETS | ExternalLumpHeader(offset=37040812, length=39788, version=0, fourCC=0, filename='mp_boneyard.bsp.005d.bsp_lump', filesize=339498)
-CM_BRUSH_SIDE_PROPS | ExternalLumpHeader(offset=37717256, length=318328, version=0, fourCC=0, filename='mp_boneyard.bsp.005e.bsp_lump', filesize=510258)
-CM_BRUSH_TEX_VECS | ExternalLumpHeader(offset=37080600, length=636656, version=0, fourCC=0, filename='mp_boneyard.bsp.005f.bsp_lump', filesize=8164128)
-TRICOLL_BEVEL_STARTS | ExternalLumpHeader(offset=38190896, length=38828, version=0, fourCC=0, filename='mp_boneyard.bsp.0060.bsp_lump', filesize=1187096)
-TRICOLL_BEVEL_INDICES | ExternalLumpHeader(offset=38035584, length=155312, version=0, fourCC=0, filename='mp_boneyard.bsp.0061.bsp_lump', filesize=4098076)
-LIGHTMAP_DATA_SKY | ExternalLumpHeader(offset=37040728, length=84, version=0, fourCC=0, filename='mp_boneyard.bsp.0062.bsp_lump', filesize=35651584)
-CSM_AABB_NODES | ExternalLumpHeader(offset=2183860, length=455360, version=0, fourCC=0, filename='mp_boneyard.bsp.0063.bsp_lump', filesize=50592)
-CSM_OBJ_REFS | ExternalLumpHeader(offset=2639220, length=339498, version=0, fourCC=0, filename='mp_boneyard.bsp.0064.bsp_lump', filesize=3892)
-LIGHTPROBES | ExternalLumpHeader(offset=2978720, length=510258, version=0, fourCC=0, filename='mp_boneyard.bsp.0065.bsp_lump', filesize=1315200)
-STATIC_PROP_LIGHTPROBE_INDEX | ExternalLumpHeader(offset=3488980, length=8164128, version=0, fourCC=0, filename='mp_boneyard.bsp.0066.bsp_lump', filesize=38024)
-LIGHTPROBE_TREE | ExternalLumpHeader(offset=30793140, length=1187096, version=0, fourCC=0, filename='mp_boneyard.bsp.0067.bsp_lump', filesize=272344)
-LIGHTPROBE_REFS | ExternalLumpHeader(offset=31980236, length=4098076, version=0, fourCC=0, filename='mp_boneyard.bsp.0068.bsp_lump', filesize=1066176)
-LIGHTMAP_DATA_REAL_TIME_LIGHTS | ExternalLumpHeader(offset=79084708, length=35651584, version=0, fourCC=0, filename='mp_boneyard.bsp.0069.bsp_lump', filesize=17825792)
-CELL_BSP_NODES | ExternalLumpHeader(offset=15493004, length=50592, version=0, fourCC=0, filename='mp_boneyard.bsp.006a.bsp_lump', filesize=7480)
-CELLS | ExternalLumpHeader(offset=15543596, length=3892, version=0, fourCC=0, filename='mp_boneyard.bsp.006b.bsp_lump', filesize=1904)
-PORTALS | ExternalLumpHeader(offset=149224664, length=1315200, version=0, fourCC=0, filename='mp_boneyard.bsp.006c.bsp_lump', filesize=26136)
-PORTAL_VERTS | ExternalLumpHeader(offset=150539864, length=38024, version=0, fourCC=0, filename='mp_boneyard.bsp.006d.bsp_lump', filesize=18360)
-PORTAL_EDGES | ExternalLumpHeader(offset=147886144, length=272344, version=0, fourCC=0, filename='mp_boneyard.bsp.006e.bsp_lump', filesize=4172)
-PORTAL_VERT_EDGES | ExternalLumpHeader(offset=148158488, length=1066176, version=0, fourCC=0, filename='mp_boneyard.bsp.006f.bsp_lump', filesize=24480)
-PORTAL_VERT_REFS | ExternalLumpHeader(offset=114736292, length=17825792, version=0, fourCC=0, filename='mp_boneyard.bsp.0070.bsp_lump', filesize=8732)
-PORTAL_EDGE_REFS | ExternalLumpHeader(offset=11655252, length=7480, version=0, fourCC=0, filename='mp_boneyard.bsp.0071.bsp_lump', filesize=8732)
-PORTAL_EDGE_ISECT_EDGE | ExternalLumpHeader(offset=11662732, length=1904, version=0, fourCC=0, filename='mp_boneyard.bsp.0072.bsp_lump', filesize=20720)
-PORTAL_EDGE_ISECT_AT_VERT | ExternalLumpHeader(offset=11664636, length=26136, version=0, fourCC=0, filename='mp_boneyard.bsp.0073.bsp_lump', filesize=20720)
-PORTAL_EDGE_ISECT_HEADER | ExternalLumpHeader(offset=11690772, length=18360, version=0, fourCC=0, filename='mp_boneyard.bsp.0074.bsp_lump', filesize=8344)
-OCCLUSION_MESH_VERTS | ExternalLumpHeader(offset=11709132, length=4172, version=0, fourCC=0, filename='mp_boneyard.bsp.0075.bsp_lump', filesize=6768)
-OCCLUSION_MESH_INDICES | ExternalLumpHeader(offset=11713304, length=24480, version=0, fourCC=0, filename='mp_boneyard.bsp.0076.bsp_lump', filesize=13704)
-CELL_AABB_NODES | ExternalLumpHeader(offset=11737784, length=8732, version=0, fourCC=0, filename='mp_boneyard.bsp.0077.bsp_lump', filesize=550592)
-OBJ_REFS | ExternalLumpHeader(offset=11746516, length=8732, version=0, fourCC=0, filename='mp_boneyard.bsp.0078.bsp_lump', filesize=35028)
-OBJ_REF_BOUNDS | ExternalLumpHeader(offset=11755248, length=20720, version=0, fourCC=0, filename='mp_boneyard.bsp.0079.bsp_lump', filesize=560448)
-UNKNOWN_122 | LumpHeader(offset=11775968, length=20720, version=0, fourCC=0)
-LEVEL_INFO | ExternalLumpHeader(offset=11796688, length=8344, version=0, fourCC=0, filename='mp_boneyard.bsp.007b.bsp_lump', filesize=28)
-SHADOW_MESH_OPAQUE_VERTS | ExternalLumpHeader(offset=11805032, length=6768, version=0, fourCC=0, filename='mp_boneyard.bsp.007c.bsp_lump', filesize=1477068)
-SHADOW_MESH_ALPHA_VERTS | ExternalLumpHeader(offset=11811800, length=13704, version=0, fourCC=0, filename='mp_boneyard.bsp.007d.bsp_lump', filesize=8580)
-SHADOW_MESH_INDICES | ExternalLumpHeader(offset=11825504, length=550592, version=0, fourCC=0, filename='mp_boneyard.bsp.007e.bsp_lump', filesize=1035564)
-SHADOW_MESH_MESHES | ExternalLumpHeader(offset=12376096, length=35028, version=0, fourCC=0, filename='mp_boneyard.bsp.007f.bsp_lump', filesize=192)
-ENTITIES_env | ENTITIES01
-ENTITIES_fx | ENTITIES01
-ENTITIES_script | ENTITIES01
-ENTITIES_snd | ENTITIES01
-ENTITIES_spawn | ENTITIES01
+| Lump | External | Offset | Size | Version | FourCC |
+| :--- | :------- | :----- | :--- | :------ | :----- |
+ENTITIES | :heavy_check_mark: | 15547488 | 196050 | 0 | 0 |
+PLANES | :heavy_check_mark: | 16068 | 2167792 | 1 | 0 |
+TEXDATA | :heavy_check_mark: | 2064 | 6768 | 1 | 0 |
+VERTICES | :heavy_check_mark: | 38229724 | 5467416 | 0 | 0 |
+MODELS | :heavy_check_mark: | 11653108 | 2144 | 0 | 0 |
+ENTITY_PARTITIONS | :heavy_check_mark: | 15743540 | 28 | 0 | 0 |
+PHYS_COLLIDE | :heavy_check_mark: | 15743568 | 6246498 | 0 | 0 |
+VERTEX_NORMALS | :heavy_check_mark: | 132562084 | 15324060 | 0 | 0 |
+GAME_LUMP | :heavy_check_mark: | 150612204 | 864464 | 0 | 0 |
+LEAF_WATERDATA | :x: | 150577888 | 0 | 1 | 0 |
+PAKFILE | :heavy_check_mark: | 151476668 | 610199 | 0 | 0 |
+CUBEMAPS | :heavy_check_mark: | 150577888 | 16 | 0 | 0 |
+TEXDATA_STRING_DATA | :heavy_check_mark: | 8832 | 6483 | 0 | 0 |
+TEXDATA_STRING_TABLE | :heavy_check_mark: | 15316 | 752 | 0 | 0 |
+WORLDLIGHTS | :heavy_check_mark: | 150577904 | 34300 | 1 | 0 |
+PHYS_LEVEL | :x: | 21990068 | 0 | 16 | 0 |
+TRICOLL_TRIS | :heavy_check_mark: | 21990068 | 2374192 | 2 | 0 |
+TRICOLL_NODES | :heavy_check_mark: | 24364260 | 6329792 | 1 | 0 |
+TRICOLL_HEADERS | :heavy_check_mark: | 30694052 | 99088 | 1 | 0 |
+PHYSTRIS | :heavy_check_mark: | 36078312 | 962386 | 0 | 0 |
+VERTS_UNLIT | :heavy_check_mark: | 43697140 | 136400 | 0 | 0 |
+VERTS_LIT_FLAT | :x: | 43833540 | 0 | 1 | 0 |
+VERTS_LIT_BUMP | :heavy_check_mark: | 43833540 | 30595092 | 1 | 0 |
+VERTS_UNLIT_TS | :x: | 74428632 | 0 | 0 | 0 |
+VERTS_RESERVED_4 | :x: | 74428632 | 0 | 0 | 0 |
+MESH_INDICES | :heavy_check_mark: | 74428632 | 4351824 | 0 | 0 |
+MESHES | :heavy_check_mark: | 78780456 | 139972 | 0 | 0 |
+MESH_BOUNDS | :heavy_check_mark: | 78920428 | 159968 | 0 | 0 |
+MATERIAL_SORT | :heavy_check_mark: | 79080396 | 4272 | 0 | 0 |
+LIGHTMAP_HEADERS | :heavy_check_mark: | 79084668 | 40 | 1 | 0 |
+LIGHTMAP_DATA_DXT5 | :x: | 114736292 | 0 | 0 | 0 |
+CM_GRID | :heavy_check_mark: | 37040700 | 28 | 0 | 0 |
+CM_GRIDCELLS | :heavy_check_mark: | 37040812 | 39788 | 0 | 0 |
+CM_GEO_SETS | :heavy_check_mark: | 37717256 | 318328 | 0 | 0 |
+CM_GEO_SET_BOUNDS | :heavy_check_mark: | 37080600 | 636656 | 0 | 0 |
+CM_PRIMS | :heavy_check_mark: | 38190896 | 38828 | 0 | 0 |
+CM_PRIM_BOUNDS | :heavy_check_mark: | 38035584 | 155312 | 0 | 0 |
+CM_UNIQUE_CONTENTS | :heavy_check_mark: | 37040728 | 84 | 0 | 0 |
+CM_BRUSHES | :heavy_check_mark: | 2183860 | 455360 | 0 | 0 |
+CM_BRUSH_SIDE_PLANE_OFFSETS | :heavy_check_mark: | 2639220 | 339498 | 0 | 0 |
+CM_BRUSH_SIDE_PROPS | :heavy_check_mark: | 2978720 | 510258 | 0 | 0 |
+CM_BRUSH_TEX_VECS | :heavy_check_mark: | 3488980 | 8164128 | 0 | 0 |
+TRICOLL_BEVEL_STARTS | :heavy_check_mark: | 30793140 | 1187096 | 0 | 0 |
+TRICOLL_BEVEL_INDICES | :heavy_check_mark: | 31980236 | 4098076 | 0 | 0 |
+LIGHTMAP_DATA_SKY | :heavy_check_mark: | 79084708 | 35651584 | 0 | 0 |
+CSM_AABB_NODES | :heavy_check_mark: | 15493004 | 50592 | 0 | 0 |
+CSM_OBJ_REFS | :heavy_check_mark: | 15543596 | 3892 | 0 | 0 |
+LIGHTPROBES | :heavy_check_mark: | 149224664 | 1315200 | 0 | 0 |
+STATIC_PROP_LIGHTPROBE_INDEX | :heavy_check_mark: | 150539864 | 38024 | 0 | 0 |
+LIGHTPROBE_TREE | :heavy_check_mark: | 147886144 | 272344 | 0 | 0 |
+LIGHTPROBE_REFS | :heavy_check_mark: | 148158488 | 1066176 | 0 | 0 |
+LIGHTMAP_DATA_REAL_TIME_LIGHTS | :heavy_check_mark: | 114736292 | 17825792 | 0 | 0 |
+CELL_BSP_NODES | :heavy_check_mark: | 11655252 | 7480 | 0 | 0 |
+CELLS | :heavy_check_mark: | 11662732 | 1904 | 0 | 0 |
+PORTALS | :heavy_check_mark: | 11664636 | 26136 | 0 | 0 |
+PORTAL_VERTS | :heavy_check_mark: | 11690772 | 18360 | 0 | 0 |
+PORTAL_EDGES | :heavy_check_mark: | 11709132 | 4172 | 0 | 0 |
+PORTAL_VERT_EDGES | :heavy_check_mark: | 11713304 | 24480 | 0 | 0 |
+PORTAL_VERT_REFS | :heavy_check_mark: | 11737784 | 8732 | 0 | 0 |
+PORTAL_EDGE_REFS | :heavy_check_mark: | 11746516 | 8732 | 0 | 0 |
+PORTAL_EDGE_ISECT_EDGE | :heavy_check_mark: | 11755248 | 20720 | 0 | 0 |
+PORTAL_EDGE_ISECT_AT_VERT | :heavy_check_mark: | 11775968 | 20720 | 0 | 0 |
+PORTAL_EDGE_ISECT_HEADER | :heavy_check_mark: | 11796688 | 8344 | 0 | 0 |
+OCCLUSION_MESH_VERTS | :heavy_check_mark: | 11805032 | 6768 | 0 | 0 |
+OCCLUSION_MESH_INDICES | :heavy_check_mark: | 11811800 | 13704 | 0 | 0 |
+CELL_AABB_NODES | :heavy_check_mark: | 11825504 | 550592 | 0 | 0 |
+OBJ_REFS | :heavy_check_mark: | 12376096 | 35028 | 0 | 0 |
+OBJ_REF_BOUNDS | :heavy_check_mark: | 12411124 | 560448 | 0 | 0 |
+LEVEL_INFO | :heavy_check_mark: | 12971572 | 28 | 0 | 0 |
+SHADOW_MESH_OPAQUE_VERTS | :heavy_check_mark: | 12971600 | 1477068 | 0 | 0 |
+SHADOW_MESH_ALPHA_VERTS | :heavy_check_mark: | 14448668 | 8580 | 0 | 0 |
+SHADOW_MESH_INDICES | :heavy_check_mark: | 14457248 | 1035564 | 0 | 0 |
+SHADOW_MESH_MESHES | :heavy_check_mark: | 15492812 | 192 | 0 | 0 |
 </details>
 
 ### COLONY
 <details>
   <summary>Click to expand</summary>
 
-| Lump | Header |
-| :--- | :----- |
-ENTITIES | ExternalLumpHeader(offset=8532924, length=181196, version=0, fourCC=0, filename='mp_colony.bsp.0000.bsp_lump', filesize=181196)
-PLANES | ExternalLumpHeader(offset=25348, length=619904, version=1, fourCC=0, filename='mp_colony.bsp.0001.bsp_lump', filesize=619904)
-TEXDATA | ExternalLumpHeader(offset=2064, length=11124, version=1, fourCC=0, filename='mp_colony.bsp.0002.bsp_lump', filesize=11124)
-VERTICES | ExternalLumpHeader(offset=16928716, length=1571364, version=0, fourCC=0, filename='mp_colony.bsp.0003.bsp_lump', filesize=1571364)
-VISIBILITY | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-NODES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TEXINFO | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-FACES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_8 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_9 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_10 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_11 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_12 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_13 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-MODELS | ExternalLumpHeader(offset=5880040, length=1312, version=0, fourCC=0, filename='mp_colony.bsp.000e.bsp_lump', filesize=1312)
-UNUSED_16 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_17 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_18 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_19 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_20 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_21 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_22 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_23 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-ENTITY_PARTITIONS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_colony.bsp.0018.bsp_lump', filesize=28)
-UNKNOWN_25 | LumpHeader(offset=8714120, length=28, version=0, fourCC=0)
-UNKNOWN_26 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_27 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_28 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PHYS_COLLIDE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_colony.bsp.001d.bsp_lump', filesize=4787806)
-VERTEX_NORMALS | ExternalLumpHeader(offset=8714148, length=4787806, version=0, fourCC=0, filename='mp_colony.bsp.001e.bsp_lump', filesize=2529912)
-UNKNOWN_31 | LumpHeader(offset=56470648, length=2529912, version=0, fourCC=0)
-UNKNOWN_32 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_33 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_34 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-GAME_LUMP | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_colony.bsp.0023.bsp_lump', filesize=1508868)
-LEAF_WATERDATA | LumpHeader(offset=61476252, length=1508868, version=0, fourCC=0)
-UNKNOWN_37 | LumpHeader(offset=61430836, length=0, version=1, fourCC=0)
-UNKNOWN_38 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_39 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PAKFILE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_colony.bsp.0028.bsp_lump', filesize=819533)
-UNKNOWN_41 | LumpHeader(offset=62985120, length=819533, version=0, fourCC=0)
-CUBEMAPS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_colony.bsp.002a.bsp_lump', filesize=16)
-TEXDATA_STRING_DATA | ExternalLumpHeader(offset=61430836, length=16, version=0, fourCC=0, filename='mp_colony.bsp.002b.bsp_lump', filesize=10921)
-TEXDATA_STRING_TABLE | ExternalLumpHeader(offset=13188, length=10921, version=0, fourCC=0, filename='mp_colony.bsp.002c.bsp_lump', filesize=1236)
-UNKNOWN_45 | LumpHeader(offset=24112, length=1236, version=0, fourCC=0)
-UNKNOWN_46 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_47 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_48 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_49 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_50 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_51 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_52 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_53 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-WORLDLIGHTS_HDR | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_colony.bsp.0036.bsp_lump', filesize=45400)
-UNKNOWN_59 | LumpHeader(offset=61430852, length=45400, version=1, fourCC=0)
-PHYS_LEVEL | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_63 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_64 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_65 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_TRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_colony.bsp.0042.bsp_lump', filesize=391748)
-UNKNOWN_67 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_NODES | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_colony.bsp.0044.bsp_lump', filesize=1043904)
-TRICOLL_HEADERS | ExternalLumpHeader(offset=13501956, length=0, version=16, fourCC=0, filename='mp_colony.bsp.0045.bsp_lump', filesize=28908)
-PHYSTRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_colony.bsp.0046.bsp_lump', filesize=208943)
-VERTS_UNLIT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_colony.bsp.0047.bsp_lump', filesize=51740)
-VERTS_LIT_FLAT | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_LIT_BUMP | ExternalLumpHeader(offset=13501956, length=391748, version=2, fourCC=0, filename='mp_colony.bsp.0049.bsp_lump', filesize=12132252)
-VERTS_UNLIT_TS | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_BLINN_PHONG | LumpHeader(offset=13893704, length=1043904, version=1, fourCC=0)
-VERTS_RESERVED_5 | LumpHeader(offset=14937608, length=28908, version=1, fourCC=0)
-VERTS_RESERVED_6 | LumpHeader(offset=15753836, length=208943, version=0, fourCC=0)
-VERTS_RESERVED_7 | LumpHeader(offset=18500080, length=51740, version=0, fourCC=0)
-MESH_INDICES | ExternalLumpHeader(offset=18551820, length=0, version=1, fourCC=0, filename='mp_colony.bsp.004f.bsp_lump', filesize=1130988)
-MESHES | ExternalLumpHeader(offset=18551820, length=12132252, version=1, fourCC=0, filename='mp_colony.bsp.0050.bsp_lump', filesize=125636)
-MESH_BOUNDS | ExternalLumpHeader(offset=30684072, length=0, version=0, fourCC=0, filename='mp_colony.bsp.0051.bsp_lump', filesize=143584)
-MATERIAL_SORT | ExternalLumpHeader(offset=30684072, length=0, version=0, fourCC=0, filename='mp_colony.bsp.0052.bsp_lump', filesize=6936)
-LIGHTMAP_HEADERS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_colony.bsp.0053.bsp_lump', filesize=40)
-LIGHTMAP_DATA_DXT5 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-CM_GRID | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_colony.bsp.0055.bsp_lump', filesize=28)
-CM_GRIDCELLS | ExternalLumpHeader(offset=30684072, length=1130988, version=0, fourCC=0, filename='mp_colony.bsp.0056.bsp_lump', filesize=61668)
-CM_GEO_SETS | ExternalLumpHeader(offset=31815060, length=125636, version=0, fourCC=0, filename='mp_colony.bsp.0057.bsp_lump', filesize=253968)
-CM_GEO_SET_BOUNDS | ExternalLumpHeader(offset=31940696, length=143584, version=0, fourCC=0, filename='mp_colony.bsp.0058.bsp_lump', filesize=507936)
-CM_PRIMS | ExternalLumpHeader(offset=32084280, length=6936, version=0, fourCC=0, filename='mp_colony.bsp.0059.bsp_lump', filesize=28448)
-CM_PRIM_BOUNDS | ExternalLumpHeader(offset=32091216, length=40, version=1, fourCC=0, filename='mp_colony.bsp.005a.bsp_lump', filesize=113792)
-CM_UNIQUE_CONTENTS | ExternalLumpHeader(offset=48344184, length=0, version=0, fourCC=0, filename='mp_colony.bsp.005b.bsp_lump', filesize=96)
-CM_BRUSHES | ExternalLumpHeader(offset=15962780, length=28, version=0, fourCC=0, filename='mp_colony.bsp.005c.bsp_lump', filesize=392352)
-CM_BRUSH_SIDE_PLANE_OFFSETS | ExternalLumpHeader(offset=15962904, length=61668, version=0, fourCC=0, filename='mp_colony.bsp.005d.bsp_lump', filesize=130066)
-CM_BRUSH_SIDE_PROPS | ExternalLumpHeader(offset=16532508, length=253968, version=0, fourCC=0, filename='mp_colony.bsp.005e.bsp_lump', filesize=277198)
-CM_BRUSH_TEX_VECS | ExternalLumpHeader(offset=16024572, length=507936, version=0, fourCC=0, filename='mp_colony.bsp.005f.bsp_lump', filesize=4435168)
-TRICOLL_BEVEL_STARTS | ExternalLumpHeader(offset=16900268, length=28448, version=0, fourCC=0, filename='mp_colony.bsp.0060.bsp_lump', filesize=195874)
-TRICOLL_BEVEL_INDICES | ExternalLumpHeader(offset=16786476, length=113792, version=0, fourCC=0, filename='mp_colony.bsp.0061.bsp_lump', filesize=591444)
-LIGHTMAP_DATA_SKY | ExternalLumpHeader(offset=15962808, length=96, version=0, fourCC=0, filename='mp_colony.bsp.0062.bsp_lump', filesize=16252928)
-CSM_AABB_NODES | ExternalLumpHeader(offset=645252, length=392352, version=0, fourCC=0, filename='mp_colony.bsp.0063.bsp_lump', filesize=125120)
-CSM_OBJ_REFS | ExternalLumpHeader(offset=1037604, length=130066, version=0, fourCC=0, filename='mp_colony.bsp.0064.bsp_lump', filesize=14492)
-LIGHTPROBES | ExternalLumpHeader(offset=1167672, length=277198, version=0, fourCC=0, filename='mp_colony.bsp.0065.bsp_lump', filesize=1254000)
-STATIC_PROP_LIGHTPROBE_INDEX | ExternalLumpHeader(offset=1444872, length=4435168, version=0, fourCC=0, filename='mp_colony.bsp.0066.bsp_lump', filesize=67564)
-LIGHTPROBE_TREE | ExternalLumpHeader(offset=14966516, length=195874, version=0, fourCC=0, filename='mp_colony.bsp.0067.bsp_lump', filesize=231992)
-LIGHTPROBE_REFS | ExternalLumpHeader(offset=15162392, length=591444, version=0, fourCC=0, filename='mp_colony.bsp.0068.bsp_lump', filesize=876720)
-LIGHTMAP_DATA_REAL_TIME_LIGHTS | ExternalLumpHeader(offset=32091256, length=16252928, version=0, fourCC=0, filename='mp_colony.bsp.0069.bsp_lump', filesize=8126464)
-CELL_BSP_NODES | ExternalLumpHeader(offset=8393312, length=125120, version=0, fourCC=0, filename='mp_colony.bsp.006a.bsp_lump', filesize=3288)
-CELLS | ExternalLumpHeader(offset=8518432, length=14492, version=0, fourCC=0, filename='mp_colony.bsp.006b.bsp_lump', filesize=1024)
-PORTALS | ExternalLumpHeader(offset=60109272, length=1254000, version=0, fourCC=0, filename='mp_colony.bsp.006c.bsp_lump', filesize=15432)
-PORTAL_VERTS | ExternalLumpHeader(offset=61363272, length=67564, version=0, fourCC=0, filename='mp_colony.bsp.006d.bsp_lump', filesize=13164)
-PORTAL_EDGES | ExternalLumpHeader(offset=59000560, length=231992, version=0, fourCC=0, filename='mp_colony.bsp.006e.bsp_lump', filesize=3168)
-PORTAL_VERT_EDGES | ExternalLumpHeader(offset=59232552, length=876720, version=0, fourCC=0, filename='mp_colony.bsp.006f.bsp_lump', filesize=17552)
-PORTAL_VERT_REFS | ExternalLumpHeader(offset=48344184, length=8126464, version=0, fourCC=0, filename='mp_colony.bsp.0070.bsp_lump', filesize=5296)
-PORTAL_EDGE_REFS | ExternalLumpHeader(offset=5881352, length=3288, version=0, fourCC=0, filename='mp_colony.bsp.0071.bsp_lump', filesize=5296)
-PORTAL_EDGE_ISECT_EDGE | ExternalLumpHeader(offset=5884640, length=1024, version=0, fourCC=0, filename='mp_colony.bsp.0072.bsp_lump', filesize=14448)
-PORTAL_EDGE_ISECT_AT_VERT | ExternalLumpHeader(offset=5885664, length=15432, version=0, fourCC=0, filename='mp_colony.bsp.0073.bsp_lump', filesize=14448)
-PORTAL_EDGE_ISECT_HEADER | ExternalLumpHeader(offset=5901096, length=13164, version=0, fourCC=0, filename='mp_colony.bsp.0074.bsp_lump', filesize=6336)
-OCCLUSION_MESH_VERTS | ExternalLumpHeader(offset=5914260, length=3168, version=0, fourCC=0, filename='mp_colony.bsp.0075.bsp_lump', filesize=12324)
-OCCLUSION_MESH_INDICES | ExternalLumpHeader(offset=5917428, length=17552, version=0, fourCC=0, filename='mp_colony.bsp.0076.bsp_lump', filesize=13134)
-CELL_AABB_NODES | ExternalLumpHeader(offset=5934980, length=5296, version=0, fourCC=0, filename='mp_colony.bsp.0077.bsp_lump', filesize=622528)
-OBJ_REFS | ExternalLumpHeader(offset=5940276, length=5296, version=0, fourCC=0, filename='mp_colony.bsp.0078.bsp_lump', filesize=53238)
-OBJ_REF_BOUNDS | ExternalLumpHeader(offset=5945572, length=14448, version=0, fourCC=0, filename='mp_colony.bsp.0079.bsp_lump', filesize=851808)
-UNKNOWN_122 | LumpHeader(offset=5960020, length=14448, version=0, fourCC=0)
-LEVEL_INFO | ExternalLumpHeader(offset=5974468, length=6336, version=0, fourCC=0, filename='mp_colony.bsp.007b.bsp_lump', filesize=28)
-SHADOW_MESH_OPAQUE_VERTS | ExternalLumpHeader(offset=5980804, length=12324, version=0, fourCC=0, filename='mp_colony.bsp.007c.bsp_lump', filesize=529932)
-SHADOW_MESH_ALPHA_VERTS | ExternalLumpHeader(offset=5993128, length=13134, version=0, fourCC=0, filename='mp_colony.bsp.007d.bsp_lump', filesize=8300)
-SHADOW_MESH_INDICES | ExternalLumpHeader(offset=6006264, length=622528, version=0, fourCC=0, filename='mp_colony.bsp.007e.bsp_lump', filesize=320982)
-SHADOW_MESH_MESHES | ExternalLumpHeader(offset=6628792, length=53238, version=0, fourCC=0, filename='mp_colony.bsp.007f.bsp_lump', filesize=228)
-ENTITIES_env | ENTITIES01
-ENTITIES_fx | ENTITIES01
-ENTITIES_script | ENTITIES01
-ENTITIES_snd | ENTITIES01
-ENTITIES_spawn | ENTITIES01
+| Lump | External | Offset | Size | Version | FourCC |
+| :--- | :------- | :----- | :--- | :------ | :----- |
+ENTITIES | :heavy_check_mark: | 8532924 | 181196 | 0 | 0 |
+PLANES | :heavy_check_mark: | 25348 | 619904 | 1 | 0 |
+TEXDATA | :heavy_check_mark: | 2064 | 11124 | 1 | 0 |
+VERTICES | :heavy_check_mark: | 16928716 | 1571364 | 0 | 0 |
+MODELS | :heavy_check_mark: | 5880040 | 1312 | 0 | 0 |
+ENTITY_PARTITIONS | :heavy_check_mark: | 8714120 | 28 | 0 | 0 |
+PHYS_COLLIDE | :heavy_check_mark: | 8714148 | 4787806 | 0 | 0 |
+VERTEX_NORMALS | :heavy_check_mark: | 56470648 | 2529912 | 0 | 0 |
+GAME_LUMP | :heavy_check_mark: | 61476252 | 1508868 | 0 | 0 |
+LEAF_WATERDATA | :x: | 61430836 | 0 | 1 | 0 |
+PAKFILE | :heavy_check_mark: | 62985120 | 819533 | 0 | 0 |
+CUBEMAPS | :heavy_check_mark: | 61430836 | 16 | 0 | 0 |
+TEXDATA_STRING_DATA | :heavy_check_mark: | 13188 | 10921 | 0 | 0 |
+TEXDATA_STRING_TABLE | :heavy_check_mark: | 24112 | 1236 | 0 | 0 |
+WORLDLIGHTS | :heavy_check_mark: | 61430852 | 45400 | 1 | 0 |
+PHYS_LEVEL | :x: | 13501956 | 0 | 16 | 0 |
+TRICOLL_TRIS | :heavy_check_mark: | 13501956 | 391748 | 2 | 0 |
+TRICOLL_NODES | :heavy_check_mark: | 13893704 | 1043904 | 1 | 0 |
+TRICOLL_HEADERS | :heavy_check_mark: | 14937608 | 28908 | 1 | 0 |
+PHYSTRIS | :heavy_check_mark: | 15753836 | 208943 | 0 | 0 |
+VERTS_UNLIT | :heavy_check_mark: | 18500080 | 51740 | 0 | 0 |
+VERTS_LIT_FLAT | :x: | 18551820 | 0 | 1 | 0 |
+VERTS_LIT_BUMP | :heavy_check_mark: | 18551820 | 12132252 | 1 | 0 |
+VERTS_UNLIT_TS | :x: | 30684072 | 0 | 0 | 0 |
+VERTS_RESERVED_4 | :x: | 30684072 | 0 | 0 | 0 |
+MESH_INDICES | :heavy_check_mark: | 30684072 | 1130988 | 0 | 0 |
+MESHES | :heavy_check_mark: | 31815060 | 125636 | 0 | 0 |
+MESH_BOUNDS | :heavy_check_mark: | 31940696 | 143584 | 0 | 0 |
+MATERIAL_SORT | :heavy_check_mark: | 32084280 | 6936 | 0 | 0 |
+LIGHTMAP_HEADERS | :heavy_check_mark: | 32091216 | 40 | 1 | 0 |
+LIGHTMAP_DATA_DXT5 | :x: | 48344184 | 0 | 0 | 0 |
+CM_GRID | :heavy_check_mark: | 15962780 | 28 | 0 | 0 |
+CM_GRIDCELLS | :heavy_check_mark: | 15962904 | 61668 | 0 | 0 |
+CM_GEO_SETS | :heavy_check_mark: | 16532508 | 253968 | 0 | 0 |
+CM_GEO_SET_BOUNDS | :heavy_check_mark: | 16024572 | 507936 | 0 | 0 |
+CM_PRIMS | :heavy_check_mark: | 16900268 | 28448 | 0 | 0 |
+CM_PRIM_BOUNDS | :heavy_check_mark: | 16786476 | 113792 | 0 | 0 |
+CM_UNIQUE_CONTENTS | :heavy_check_mark: | 15962808 | 96 | 0 | 0 |
+CM_BRUSHES | :heavy_check_mark: | 645252 | 392352 | 0 | 0 |
+CM_BRUSH_SIDE_PLANE_OFFSETS | :heavy_check_mark: | 1037604 | 130066 | 0 | 0 |
+CM_BRUSH_SIDE_PROPS | :heavy_check_mark: | 1167672 | 277198 | 0 | 0 |
+CM_BRUSH_TEX_VECS | :heavy_check_mark: | 1444872 | 4435168 | 0 | 0 |
+TRICOLL_BEVEL_STARTS | :heavy_check_mark: | 14966516 | 195874 | 0 | 0 |
+TRICOLL_BEVEL_INDICES | :heavy_check_mark: | 15162392 | 591444 | 0 | 0 |
+LIGHTMAP_DATA_SKY | :heavy_check_mark: | 32091256 | 16252928 | 0 | 0 |
+CSM_AABB_NODES | :heavy_check_mark: | 8393312 | 125120 | 0 | 0 |
+CSM_OBJ_REFS | :heavy_check_mark: | 8518432 | 14492 | 0 | 0 |
+LIGHTPROBES | :heavy_check_mark: | 60109272 | 1254000 | 0 | 0 |
+STATIC_PROP_LIGHTPROBE_INDEX | :heavy_check_mark: | 61363272 | 67564 | 0 | 0 |
+LIGHTPROBE_TREE | :heavy_check_mark: | 59000560 | 231992 | 0 | 0 |
+LIGHTPROBE_REFS | :heavy_check_mark: | 59232552 | 876720 | 0 | 0 |
+LIGHTMAP_DATA_REAL_TIME_LIGHTS | :heavy_check_mark: | 48344184 | 8126464 | 0 | 0 |
+CELL_BSP_NODES | :heavy_check_mark: | 5881352 | 3288 | 0 | 0 |
+CELLS | :heavy_check_mark: | 5884640 | 1024 | 0 | 0 |
+PORTALS | :heavy_check_mark: | 5885664 | 15432 | 0 | 0 |
+PORTAL_VERTS | :heavy_check_mark: | 5901096 | 13164 | 0 | 0 |
+PORTAL_EDGES | :heavy_check_mark: | 5914260 | 3168 | 0 | 0 |
+PORTAL_VERT_EDGES | :heavy_check_mark: | 5917428 | 17552 | 0 | 0 |
+PORTAL_VERT_REFS | :heavy_check_mark: | 5934980 | 5296 | 0 | 0 |
+PORTAL_EDGE_REFS | :heavy_check_mark: | 5940276 | 5296 | 0 | 0 |
+PORTAL_EDGE_ISECT_EDGE | :heavy_check_mark: | 5945572 | 14448 | 0 | 0 |
+PORTAL_EDGE_ISECT_AT_VERT | :heavy_check_mark: | 5960020 | 14448 | 0 | 0 |
+PORTAL_EDGE_ISECT_HEADER | :heavy_check_mark: | 5974468 | 6336 | 0 | 0 |
+OCCLUSION_MESH_VERTS | :heavy_check_mark: | 5980804 | 12324 | 0 | 0 |
+OCCLUSION_MESH_INDICES | :heavy_check_mark: | 5993128 | 13134 | 0 | 0 |
+CELL_AABB_NODES | :heavy_check_mark: | 6006264 | 622528 | 0 | 0 |
+OBJ_REFS | :heavy_check_mark: | 6628792 | 53238 | 0 | 0 |
+OBJ_REF_BOUNDS | :heavy_check_mark: | 6682032 | 851808 | 0 | 0 |
+LEVEL_INFO | :heavy_check_mark: | 7533840 | 28 | 0 | 0 |
+SHADOW_MESH_OPAQUE_VERTS | :heavy_check_mark: | 7533868 | 529932 | 0 | 0 |
+SHADOW_MESH_ALPHA_VERTS | :heavy_check_mark: | 8063800 | 8300 | 0 | 0 |
+SHADOW_MESH_INDICES | :heavy_check_mark: | 8072100 | 320982 | 0 | 0 |
+SHADOW_MESH_MESHES | :heavy_check_mark: | 8393084 | 228 | 0 | 0 |
 </details>
 
 ### CORPORATE
 <details>
   <summary>Click to expand</summary>
 
-| Lump | Header |
-| :--- | :----- |
-ENTITIES | ExternalLumpHeader(offset=8098356, length=686320, version=0, fourCC=0, filename='mp_corporate.bsp.0000.bsp_lump', filesize=686320)
-PLANES | ExternalLumpHeader(offset=20012, length=451728, version=1, fourCC=0, filename='mp_corporate.bsp.0001.bsp_lump', filesize=451728)
-TEXDATA | ExternalLumpHeader(offset=2064, length=8568, version=1, fourCC=0, filename='mp_corporate.bsp.0002.bsp_lump', filesize=8568)
-VERTICES | ExternalLumpHeader(offset=28294092, length=6130128, version=0, fourCC=0, filename='mp_corporate.bsp.0003.bsp_lump', filesize=6130128)
-VISIBILITY | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-NODES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TEXINFO | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-FACES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_8 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_9 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_10 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_11 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_12 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_13 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-MODELS | ExternalLumpHeader(offset=4281800, length=4480, version=0, fourCC=0, filename='mp_corporate.bsp.000e.bsp_lump', filesize=4480)
-UNUSED_16 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_17 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_18 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_19 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_20 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_21 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_22 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_23 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-ENTITY_PARTITIONS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_corporate.bsp.0018.bsp_lump', filesize=28)
-UNKNOWN_25 | LumpHeader(offset=8784676, length=28, version=0, fourCC=0)
-UNKNOWN_26 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_27 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_28 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PHYS_COLLIDE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_corporate.bsp.001d.bsp_lump', filesize=3970247)
-VERTEX_NORMALS | ExternalLumpHeader(offset=8784704, length=3970247, version=0, fourCC=0, filename='mp_corporate.bsp.001e.bsp_lump', filesize=11166672)
-UNKNOWN_31 | LumpHeader(offset=141614924, length=11166672, version=0, fourCC=0)
-UNKNOWN_32 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_33 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_34 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-GAME_LUMP | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_corporate.bsp.0023.bsp_lump', filesize=1487216)
-LEAF_WATERDATA | ExternalLumpHeader(offset=156995076, length=1487216, version=0, fourCC=0, filename='mp_corporate.bsp.0024.bsp_lump', filesize=12)
-UNKNOWN_37 | LumpHeader(offset=156869548, length=12, version=1, fourCC=0)
-UNKNOWN_38 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_39 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PAKFILE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_corporate.bsp.0028.bsp_lump', filesize=798978)
-UNKNOWN_41 | LumpHeader(offset=158482292, length=798978, version=0, fourCC=0)
-CUBEMAPS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_corporate.bsp.002a.bsp_lump', filesize=16)
-TEXDATA_STRING_DATA | ExternalLumpHeader(offset=156869560, length=16, version=0, fourCC=0, filename='mp_corporate.bsp.002b.bsp_lump', filesize=8427)
-TEXDATA_STRING_TABLE | ExternalLumpHeader(offset=10632, length=8427, version=0, fourCC=0, filename='mp_corporate.bsp.002c.bsp_lump', filesize=952)
-UNKNOWN_45 | LumpHeader(offset=19060, length=952, version=0, fourCC=0)
-UNKNOWN_46 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_47 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_48 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_49 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_50 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_51 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_52 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_53 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-WORLDLIGHTS_HDR | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_corporate.bsp.0036.bsp_lump', filesize=125500)
-UNKNOWN_59 | LumpHeader(offset=156869576, length=125500, version=1, fourCC=0)
-PHYS_LEVEL | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_63 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_64 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_65 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_TRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_corporate.bsp.0042.bsp_lump', filesize=2248688)
-UNKNOWN_67 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_NODES | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_corporate.bsp.0044.bsp_lump', filesize=6002176)
-TRICOLL_HEADERS | ExternalLumpHeader(offset=12754952, length=0, version=16, fourCC=0, filename='mp_corporate.bsp.0045.bsp_lump', filesize=171644)
-PHYSTRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_corporate.bsp.0046.bsp_lump', filesize=1685160)
-VERTS_UNLIT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_corporate.bsp.0047.bsp_lump', filesize=128500)
-VERTS_LIT_FLAT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_corporate.bsp.0048.bsp_lump', filesize=144)
-VERTS_LIT_BUMP | ExternalLumpHeader(offset=12754952, length=2248688, version=2, fourCC=0, filename='mp_corporate.bsp.0049.bsp_lump', filesize=33092312)
-VERTS_UNLIT_TS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_corporate.bsp.004a.bsp_lump', filesize=224)
-VERTS_BLINN_PHONG | LumpHeader(offset=15003640, length=6002176, version=1, fourCC=0)
-VERTS_RESERVED_5 | LumpHeader(offset=21005816, length=171644, version=1, fourCC=0)
-VERTS_RESERVED_6 | LumpHeader(offset=25279532, length=1685160, version=0, fourCC=0)
-VERTS_RESERVED_7 | LumpHeader(offset=34424220, length=128500, version=0, fourCC=0)
-MESH_INDICES | ExternalLumpHeader(offset=34552720, length=144, version=1, fourCC=0, filename='mp_corporate.bsp.004f.bsp_lump', filesize=4421508)
-MESHES | ExternalLumpHeader(offset=34552864, length=33092312, version=1, fourCC=0, filename='mp_corporate.bsp.0050.bsp_lump', filesize=157080)
-MESH_BOUNDS | ExternalLumpHeader(offset=67645176, length=224, version=0, fourCC=0, filename='mp_corporate.bsp.0051.bsp_lump', filesize=179520)
-MATERIAL_SORT | ExternalLumpHeader(offset=67645400, length=0, version=0, fourCC=0, filename='mp_corporate.bsp.0052.bsp_lump', filesize=5352)
-LIGHTMAP_HEADERS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_corporate.bsp.0053.bsp_lump', filesize=48)
-LIGHTMAP_DATA_DXT5 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-CM_GRID | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_corporate.bsp.0055.bsp_lump', filesize=28)
-CM_GRIDCELLS | ExternalLumpHeader(offset=67645400, length=4421508, version=0, fourCC=0, filename='mp_corporate.bsp.0056.bsp_lump', filesize=29948)
-CM_GEO_SETS | ExternalLumpHeader(offset=72066908, length=157080, version=0, fourCC=0, filename='mp_corporate.bsp.0057.bsp_lump', filesize=398128)
-CM_GEO_SET_BOUNDS | ExternalLumpHeader(offset=72223988, length=179520, version=0, fourCC=0, filename='mp_corporate.bsp.0058.bsp_lump', filesize=796256)
-CM_PRIMS | ExternalLumpHeader(offset=72403508, length=5352, version=0, fourCC=0, filename='mp_corporate.bsp.0059.bsp_lump', filesize=20988)
-CM_PRIM_BOUNDS | ExternalLumpHeader(offset=72408860, length=48, version=1, fourCC=0, filename='mp_corporate.bsp.005a.bsp_lump', filesize=83952)
-CM_UNIQUE_CONTENTS | ExternalLumpHeader(offset=118546252, length=0, version=0, fourCC=0, filename='mp_corporate.bsp.005b.bsp_lump', filesize=100)
-CM_BRUSHES | ExternalLumpHeader(offset=26964692, length=28, version=0, fourCC=0, filename='mp_corporate.bsp.005c.bsp_lump', filesize=344672)
-CM_BRUSH_SIDE_PLANE_OFFSETS | ExternalLumpHeader(offset=26964820, length=29948, version=0, fourCC=0, filename='mp_corporate.bsp.005d.bsp_lump', filesize=70450)
-CM_BRUSH_SIDE_PROPS | ExternalLumpHeader(offset=27791024, length=398128, version=0, fourCC=0, filename='mp_corporate.bsp.005e.bsp_lump', filesize=199702)
-CM_BRUSH_TEX_VECS | ExternalLumpHeader(offset=26994768, length=796256, version=0, fourCC=0, filename='mp_corporate.bsp.005f.bsp_lump', filesize=3195232)
-TRICOLL_BEVEL_STARTS | ExternalLumpHeader(offset=28273104, length=20988, version=0, fourCC=0, filename='mp_corporate.bsp.0060.bsp_lump', filesize=1124344)
-TRICOLL_BEVEL_INDICES | ExternalLumpHeader(offset=28189152, length=83952, version=0, fourCC=0, filename='mp_corporate.bsp.0061.bsp_lump', filesize=2977728)
-LIGHTMAP_DATA_SKY | ExternalLumpHeader(offset=26964720, length=100, version=0, fourCC=0, filename='mp_corporate.bsp.0062.bsp_lump', filesize=46137344)
-CSM_AABB_NODES | ExternalLumpHeader(offset=471740, length=344672, version=0, fourCC=0, filename='mp_corporate.bsp.0063.bsp_lump', filesize=77056)
-CSM_OBJ_REFS | ExternalLumpHeader(offset=816412, length=70450, version=0, fourCC=0, filename='mp_corporate.bsp.0064.bsp_lump', filesize=6784)
-LIGHTPROBES | ExternalLumpHeader(offset=886864, length=199702, version=0, fourCC=0, filename='mp_corporate.bsp.0065.bsp_lump', filesize=2124048)
-STATIC_PROP_LIGHTPROBE_INDEX | ExternalLumpHeader(offset=1086568, length=3195232, version=0, fourCC=0, filename='mp_corporate.bsp.0066.bsp_lump', filesize=67240)
-LIGHTPROBE_TREE | ExternalLumpHeader(offset=21177460, length=1124344, version=0, fourCC=0, filename='mp_corporate.bsp.0067.bsp_lump', filesize=387560)
-LIGHTPROBE_REFS | ExternalLumpHeader(offset=22301804, length=2977728, version=0, fourCC=0, filename='mp_corporate.bsp.0068.bsp_lump', filesize=1509104)
-LIGHTMAP_DATA_REAL_TIME_LIGHTS | ExternalLumpHeader(offset=72408908, length=46137344, version=0, fourCC=0, filename='mp_corporate.bsp.0069.bsp_lump', filesize=23068672)
-CELL_BSP_NODES | ExternalLumpHeader(offset=8014516, length=77056, version=0, fourCC=0, filename='mp_corporate.bsp.006a.bsp_lump', filesize=3064)
-CELLS | ExternalLumpHeader(offset=8091572, length=6784, version=0, fourCC=0, filename='mp_corporate.bsp.006b.bsp_lump', filesize=1024)
-PORTALS | ExternalLumpHeader(offset=154678260, length=2124048, version=0, fourCC=0, filename='mp_corporate.bsp.006c.bsp_lump', filesize=16116)
-PORTAL_VERTS | ExternalLumpHeader(offset=156802308, length=67240, version=0, fourCC=0, filename='mp_corporate.bsp.006d.bsp_lump', filesize=12540)
-PORTAL_EDGES | ExternalLumpHeader(offset=152781596, length=387560, version=0, fourCC=0, filename='mp_corporate.bsp.006e.bsp_lump', filesize=2932)
-PORTAL_VERT_EDGES | ExternalLumpHeader(offset=153169156, length=1509104, version=0, fourCC=0, filename='mp_corporate.bsp.006f.bsp_lump', filesize=16720)
-PORTAL_VERT_REFS | ExternalLumpHeader(offset=118546252, length=23068672, version=0, fourCC=0, filename='mp_corporate.bsp.0070.bsp_lump', filesize=5904)
-PORTAL_EDGE_REFS | ExternalLumpHeader(offset=4286280, length=3064, version=0, fourCC=0, filename='mp_corporate.bsp.0071.bsp_lump', filesize=5904)
-PORTAL_EDGE_ISECT_EDGE | ExternalLumpHeader(offset=4289344, length=1024, version=0, fourCC=0, filename='mp_corporate.bsp.0072.bsp_lump', filesize=13936)
-PORTAL_EDGE_ISECT_AT_VERT | ExternalLumpHeader(offset=4290368, length=16116, version=0, fourCC=0, filename='mp_corporate.bsp.0073.bsp_lump', filesize=13936)
-PORTAL_EDGE_ISECT_HEADER | ExternalLumpHeader(offset=4306484, length=12540, version=0, fourCC=0, filename='mp_corporate.bsp.0074.bsp_lump', filesize=5864)
-OCCLUSION_MESH_VERTS | ExternalLumpHeader(offset=4319024, length=2932, version=0, fourCC=0, filename='mp_corporate.bsp.0075.bsp_lump', filesize=8184)
-OCCLUSION_MESH_INDICES | ExternalLumpHeader(offset=4321956, length=16720, version=0, fourCC=0, filename='mp_corporate.bsp.0076.bsp_lump', filesize=8388)
-CELL_AABB_NODES | ExternalLumpHeader(offset=4338676, length=5904, version=0, fourCC=0, filename='mp_corporate.bsp.0077.bsp_lump', filesize=700320)
-OBJ_REFS | ExternalLumpHeader(offset=4344580, length=5904, version=0, fourCC=0, filename='mp_corporate.bsp.0078.bsp_lump', filesize=52040)
-OBJ_REF_BOUNDS | ExternalLumpHeader(offset=4350484, length=13936, version=0, fourCC=0, filename='mp_corporate.bsp.0079.bsp_lump', filesize=832640)
-UNKNOWN_122 | LumpHeader(offset=4364420, length=13936, version=0, fourCC=0)
-LEVEL_INFO | ExternalLumpHeader(offset=4378356, length=5864, version=0, fourCC=0, filename='mp_corporate.bsp.007b.bsp_lump', filesize=28)
-SHADOW_MESH_OPAQUE_VERTS | ExternalLumpHeader(offset=4384220, length=8184, version=0, fourCC=0, filename='mp_corporate.bsp.007c.bsp_lump', filesize=1179756)
-SHADOW_MESH_ALPHA_VERTS | ExternalLumpHeader(offset=4392404, length=8388, version=0, fourCC=0, filename='mp_corporate.bsp.007d.bsp_lump', filesize=39900)
-SHADOW_MESH_INDICES | ExternalLumpHeader(offset=4400792, length=700320, version=0, fourCC=0, filename='mp_corporate.bsp.007e.bsp_lump', filesize=808824)
-SHADOW_MESH_MESHES | ExternalLumpHeader(offset=5101112, length=52040, version=0, fourCC=0, filename='mp_corporate.bsp.007f.bsp_lump', filesize=216)
-ENTITIES_env | ENTITIES01
-ENTITIES_fx | ENTITIES01
-ENTITIES_script | ENTITIES01
-ENTITIES_snd | ENTITIES01
-ENTITIES_spawn | ENTITIES01
+| Lump | External | Offset | Size | Version | FourCC |
+| :--- | :------- | :----- | :--- | :------ | :----- |
+ENTITIES | :heavy_check_mark: | 8098356 | 686320 | 0 | 0 |
+PLANES | :heavy_check_mark: | 20012 | 451728 | 1 | 0 |
+TEXDATA | :heavy_check_mark: | 2064 | 8568 | 1 | 0 |
+VERTICES | :heavy_check_mark: | 28294092 | 6130128 | 0 | 0 |
+MODELS | :heavy_check_mark: | 4281800 | 4480 | 0 | 0 |
+ENTITY_PARTITIONS | :heavy_check_mark: | 8784676 | 28 | 0 | 0 |
+PHYS_COLLIDE | :heavy_check_mark: | 8784704 | 3970247 | 0 | 0 |
+VERTEX_NORMALS | :heavy_check_mark: | 141614924 | 11166672 | 0 | 0 |
+GAME_LUMP | :heavy_check_mark: | 156995076 | 1487216 | 0 | 0 |
+LEAF_WATERDATA | :heavy_check_mark: | 156869548 | 12 | 1 | 0 |
+PAKFILE | :heavy_check_mark: | 158482292 | 798978 | 0 | 0 |
+CUBEMAPS | :heavy_check_mark: | 156869560 | 16 | 0 | 0 |
+TEXDATA_STRING_DATA | :heavy_check_mark: | 10632 | 8427 | 0 | 0 |
+TEXDATA_STRING_TABLE | :heavy_check_mark: | 19060 | 952 | 0 | 0 |
+WORLDLIGHTS | :heavy_check_mark: | 156869576 | 125500 | 1 | 0 |
+PHYS_LEVEL | :x: | 12754952 | 0 | 16 | 0 |
+TRICOLL_TRIS | :heavy_check_mark: | 12754952 | 2248688 | 2 | 0 |
+TRICOLL_NODES | :heavy_check_mark: | 15003640 | 6002176 | 1 | 0 |
+TRICOLL_HEADERS | :heavy_check_mark: | 21005816 | 171644 | 1 | 0 |
+PHYSTRIS | :heavy_check_mark: | 25279532 | 1685160 | 0 | 0 |
+VERTS_UNLIT | :heavy_check_mark: | 34424220 | 128500 | 0 | 0 |
+VERTS_LIT_FLAT | :heavy_check_mark: | 34552720 | 144 | 1 | 0 |
+VERTS_LIT_BUMP | :heavy_check_mark: | 34552864 | 33092312 | 1 | 0 |
+VERTS_UNLIT_TS | :heavy_check_mark: | 67645176 | 224 | 0 | 0 |
+VERTS_RESERVED_4 | :x: | 67645400 | 0 | 0 | 0 |
+MESH_INDICES | :heavy_check_mark: | 67645400 | 4421508 | 0 | 0 |
+MESHES | :heavy_check_mark: | 72066908 | 157080 | 0 | 0 |
+MESH_BOUNDS | :heavy_check_mark: | 72223988 | 179520 | 0 | 0 |
+MATERIAL_SORT | :heavy_check_mark: | 72403508 | 5352 | 0 | 0 |
+LIGHTMAP_HEADERS | :heavy_check_mark: | 72408860 | 48 | 1 | 0 |
+LIGHTMAP_DATA_DXT5 | :x: | 118546252 | 0 | 0 | 0 |
+CM_GRID | :heavy_check_mark: | 26964692 | 28 | 0 | 0 |
+CM_GRIDCELLS | :heavy_check_mark: | 26964820 | 29948 | 0 | 0 |
+CM_GEO_SETS | :heavy_check_mark: | 27791024 | 398128 | 0 | 0 |
+CM_GEO_SET_BOUNDS | :heavy_check_mark: | 26994768 | 796256 | 0 | 0 |
+CM_PRIMS | :heavy_check_mark: | 28273104 | 20988 | 0 | 0 |
+CM_PRIM_BOUNDS | :heavy_check_mark: | 28189152 | 83952 | 0 | 0 |
+CM_UNIQUE_CONTENTS | :heavy_check_mark: | 26964720 | 100 | 0 | 0 |
+CM_BRUSHES | :heavy_check_mark: | 471740 | 344672 | 0 | 0 |
+CM_BRUSH_SIDE_PLANE_OFFSETS | :heavy_check_mark: | 816412 | 70450 | 0 | 0 |
+CM_BRUSH_SIDE_PROPS | :heavy_check_mark: | 886864 | 199702 | 0 | 0 |
+CM_BRUSH_TEX_VECS | :heavy_check_mark: | 1086568 | 3195232 | 0 | 0 |
+TRICOLL_BEVEL_STARTS | :heavy_check_mark: | 21177460 | 1124344 | 0 | 0 |
+TRICOLL_BEVEL_INDICES | :heavy_check_mark: | 22301804 | 2977728 | 0 | 0 |
+LIGHTMAP_DATA_SKY | :heavy_check_mark: | 72408908 | 46137344 | 0 | 0 |
+CSM_AABB_NODES | :heavy_check_mark: | 8014516 | 77056 | 0 | 0 |
+CSM_OBJ_REFS | :heavy_check_mark: | 8091572 | 6784 | 0 | 0 |
+LIGHTPROBES | :heavy_check_mark: | 154678260 | 2124048 | 0 | 0 |
+STATIC_PROP_LIGHTPROBE_INDEX | :heavy_check_mark: | 156802308 | 67240 | 0 | 0 |
+LIGHTPROBE_TREE | :heavy_check_mark: | 152781596 | 387560 | 0 | 0 |
+LIGHTPROBE_REFS | :heavy_check_mark: | 153169156 | 1509104 | 0 | 0 |
+LIGHTMAP_DATA_REAL_TIME_LIGHTS | :heavy_check_mark: | 118546252 | 23068672 | 0 | 0 |
+CELL_BSP_NODES | :heavy_check_mark: | 4286280 | 3064 | 0 | 0 |
+CELLS | :heavy_check_mark: | 4289344 | 1024 | 0 | 0 |
+PORTALS | :heavy_check_mark: | 4290368 | 16116 | 0 | 0 |
+PORTAL_VERTS | :heavy_check_mark: | 4306484 | 12540 | 0 | 0 |
+PORTAL_EDGES | :heavy_check_mark: | 4319024 | 2932 | 0 | 0 |
+PORTAL_VERT_EDGES | :heavy_check_mark: | 4321956 | 16720 | 0 | 0 |
+PORTAL_VERT_REFS | :heavy_check_mark: | 4338676 | 5904 | 0 | 0 |
+PORTAL_EDGE_REFS | :heavy_check_mark: | 4344580 | 5904 | 0 | 0 |
+PORTAL_EDGE_ISECT_EDGE | :heavy_check_mark: | 4350484 | 13936 | 0 | 0 |
+PORTAL_EDGE_ISECT_AT_VERT | :heavy_check_mark: | 4364420 | 13936 | 0 | 0 |
+PORTAL_EDGE_ISECT_HEADER | :heavy_check_mark: | 4378356 | 5864 | 0 | 0 |
+OCCLUSION_MESH_VERTS | :heavy_check_mark: | 4384220 | 8184 | 0 | 0 |
+OCCLUSION_MESH_INDICES | :heavy_check_mark: | 4392404 | 8388 | 0 | 0 |
+CELL_AABB_NODES | :heavy_check_mark: | 4400792 | 700320 | 0 | 0 |
+OBJ_REFS | :heavy_check_mark: | 5101112 | 52040 | 0 | 0 |
+OBJ_REF_BOUNDS | :heavy_check_mark: | 5153152 | 832640 | 0 | 0 |
+LEVEL_INFO | :heavy_check_mark: | 5985792 | 28 | 0 | 0 |
+SHADOW_MESH_OPAQUE_VERTS | :heavy_check_mark: | 5985820 | 1179756 | 0 | 0 |
+SHADOW_MESH_ALPHA_VERTS | :heavy_check_mark: | 7165576 | 39900 | 0 | 0 |
+SHADOW_MESH_INDICES | :heavy_check_mark: | 7205476 | 808824 | 0 | 0 |
+SHADOW_MESH_MESHES | :heavy_check_mark: | 8014300 | 216 | 0 | 0 |
 </details>
 
 ### FRACTURE
 <details>
   <summary>Click to expand</summary>
 
-| Lump | Header |
-| :--- | :----- |
-ENTITIES | ExternalLumpHeader(offset=8751596, length=322474, version=0, fourCC=0, filename='mp_fracture.bsp.0000.bsp_lump', filesize=322474)
-PLANES | ExternalLumpHeader(offset=20388, length=572976, version=1, fourCC=0, filename='mp_fracture.bsp.0001.bsp_lump', filesize=572976)
-TEXDATA | ExternalLumpHeader(offset=2064, length=8784, version=1, fourCC=0, filename='mp_fracture.bsp.0002.bsp_lump', filesize=8784)
-VERTICES | ExternalLumpHeader(offset=31074428, length=7335768, version=0, fourCC=0, filename='mp_fracture.bsp.0003.bsp_lump', filesize=7335768)
-VISIBILITY | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-NODES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TEXINFO | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-FACES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_8 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_9 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_10 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_11 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_12 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_13 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-MODELS | ExternalLumpHeader(offset=3870268, length=1856, version=0, fourCC=0, filename='mp_fracture.bsp.000e.bsp_lump', filesize=1856)
-UNUSED_16 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_17 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_18 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_19 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_20 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_21 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_22 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_23 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-ENTITY_PARTITIONS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_fracture.bsp.0018.bsp_lump', filesize=28)
-UNKNOWN_25 | LumpHeader(offset=9074072, length=28, version=0, fourCC=0)
-UNKNOWN_26 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_27 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_28 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PHYS_COLLIDE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_fracture.bsp.001d.bsp_lump', filesize=4312692)
-VERTEX_NORMALS | ExternalLumpHeader(offset=9074100, length=4312692, version=0, fourCC=0, filename='mp_fracture.bsp.001e.bsp_lump', filesize=23767980)
-UNKNOWN_31 | LumpHeader(offset=158127620, length=23767980, version=0, fourCC=0)
-UNKNOWN_32 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_33 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_34 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-GAME_LUMP | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_fracture.bsp.0023.bsp_lump', filesize=1988460)
-LEAF_WATERDATA | LumpHeader(offset=186127792, length=1988460, version=0, fourCC=0)
-UNKNOWN_37 | LumpHeader(offset=186095676, length=0, version=1, fourCC=0)
-UNKNOWN_38 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_39 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PAKFILE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_fracture.bsp.0028.bsp_lump', filesize=950423)
-UNKNOWN_41 | LumpHeader(offset=188116252, length=950423, version=0, fourCC=0)
-CUBEMAPS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_fracture.bsp.002a.bsp_lump', filesize=16)
-TEXDATA_STRING_DATA | ExternalLumpHeader(offset=186095676, length=16, version=0, fourCC=0, filename='mp_fracture.bsp.002b.bsp_lump', filesize=8563)
-TEXDATA_STRING_TABLE | ExternalLumpHeader(offset=10848, length=8563, version=0, fourCC=0, filename='mp_fracture.bsp.002c.bsp_lump', filesize=976)
-UNKNOWN_45 | LumpHeader(offset=19412, length=976, version=0, fourCC=0)
-UNKNOWN_46 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_47 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_48 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_49 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_50 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_51 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_52 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_53 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-WORLDLIGHTS_HDR | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_fracture.bsp.0036.bsp_lump', filesize=32100)
-UNKNOWN_59 | LumpHeader(offset=186095692, length=32100, version=1, fourCC=0)
-PHYS_LEVEL | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_63 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_64 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_65 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_TRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_fracture.bsp.0042.bsp_lump', filesize=2632964)
-UNKNOWN_67 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_NODES | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_fracture.bsp.0044.bsp_lump', filesize=7026880)
-TRICOLL_HEADERS | ExternalLumpHeader(offset=13386792, length=0, version=16, fourCC=0, filename='mp_fracture.bsp.0045.bsp_lump', filesize=211376)
-PHYSTRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_fracture.bsp.0046.bsp_lump', filesize=1173696)
-VERTS_UNLIT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_fracture.bsp.0047.bsp_lump', filesize=109120)
-VERTS_LIT_FLAT | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_LIT_BUMP | ExternalLumpHeader(offset=13386792, length=2632964, version=2, fourCC=0, filename='mp_fracture.bsp.0049.bsp_lump', filesize=45021680)
-VERTS_UNLIT_TS | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_BLINN_PHONG | LumpHeader(offset=16019756, length=7026880, version=1, fourCC=0)
-VERTS_RESERVED_5 | LumpHeader(offset=23046636, length=211376, version=1, fourCC=0)
-VERTS_RESERVED_6 | LumpHeader(offset=28337204, length=1173696, version=0, fourCC=0)
-VERTS_RESERVED_7 | LumpHeader(offset=38410196, length=109120, version=0, fourCC=0)
-MESH_INDICES | ExternalLumpHeader(offset=38519316, length=0, version=1, fourCC=0, filename='mp_fracture.bsp.004f.bsp_lump', filesize=4997412)
-MESHES | ExternalLumpHeader(offset=38519316, length=45021680, version=1, fourCC=0, filename='mp_fracture.bsp.0050.bsp_lump', filesize=176232)
-MESH_BOUNDS | ExternalLumpHeader(offset=83540996, length=0, version=0, fourCC=0, filename='mp_fracture.bsp.0051.bsp_lump', filesize=201408)
-MATERIAL_SORT | ExternalLumpHeader(offset=83540996, length=0, version=0, fourCC=0, filename='mp_fracture.bsp.0052.bsp_lump', filesize=5508)
-LIGHTMAP_HEADERS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_fracture.bsp.0053.bsp_lump', filesize=48)
-LIGHTMAP_DATA_DXT5 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-CM_GRID | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_fracture.bsp.0055.bsp_lump', filesize=28)
-CM_GRIDCELLS | ExternalLumpHeader(offset=83540996, length=4997412, version=0, fourCC=0, filename='mp_fracture.bsp.0056.bsp_lump', filesize=54792)
-CM_GEO_SETS | ExternalLumpHeader(offset=88538408, length=176232, version=0, fourCC=0, filename='mp_fracture.bsp.0057.bsp_lump', filesize=483344)
-CM_GEO_SET_BOUNDS | ExternalLumpHeader(offset=88714640, length=201408, version=0, fourCC=0, filename='mp_fracture.bsp.0058.bsp_lump', filesize=966688)
-CM_PRIMS | ExternalLumpHeader(offset=88916048, length=5508, version=0, fourCC=0, filename='mp_fracture.bsp.0059.bsp_lump', filesize=11716)
-CM_PRIM_BOUNDS | ExternalLumpHeader(offset=88921556, length=48, version=1, fourCC=0, filename='mp_fracture.bsp.005a.bsp_lump', filesize=46864)
-CM_UNIQUE_CONTENTS | ExternalLumpHeader(offset=135058948, length=0, version=0, fourCC=0, filename='mp_fracture.bsp.005b.bsp_lump', filesize=96)
-CM_BRUSHES | ExternalLumpHeader(offset=29510900, length=28, version=0, fourCC=0, filename='mp_fracture.bsp.005c.bsp_lump', filesize=213760)
-CM_BRUSH_SIDE_PLANE_OFFSETS | ExternalLumpHeader(offset=29511024, length=54792, version=0, fourCC=0, filename='mp_fracture.bsp.005d.bsp_lump', filesize=94468)
-CM_BRUSH_SIDE_PROPS | ExternalLumpHeader(offset=30532504, length=483344, version=0, fourCC=0, filename='mp_fracture.bsp.005e.bsp_lump', filesize=174628)
-CM_BRUSH_TEX_VECS | ExternalLumpHeader(offset=29565816, length=966688, version=0, fourCC=0, filename='mp_fracture.bsp.005f.bsp_lump', filesize=2794048)
-TRICOLL_BEVEL_STARTS | ExternalLumpHeader(offset=31062712, length=11716, version=0, fourCC=0, filename='mp_fracture.bsp.0060.bsp_lump', filesize=1316482)
-TRICOLL_BEVEL_INDICES | ExternalLumpHeader(offset=31015848, length=46864, version=0, fourCC=0, filename='mp_fracture.bsp.0061.bsp_lump', filesize=3762708)
-LIGHTMAP_DATA_SKY | ExternalLumpHeader(offset=29510928, length=96, version=0, fourCC=0, filename='mp_fracture.bsp.0062.bsp_lump', filesize=46137344)
-CSM_AABB_NODES | ExternalLumpHeader(offset=593364, length=213760, version=0, fourCC=0, filename='mp_fracture.bsp.0063.bsp_lump', filesize=157280)
-CSM_OBJ_REFS | ExternalLumpHeader(offset=807124, length=94468, version=0, fourCC=0, filename='mp_fracture.bsp.0064.bsp_lump', filesize=14952)
-LIGHTPROBES | ExternalLumpHeader(offset=901592, length=174628, version=0, fourCC=0, filename='mp_fracture.bsp.0065.bsp_lump', filesize=2183664)
-STATIC_PROP_LIGHTPROBE_INDEX | ExternalLumpHeader(offset=1076220, length=2794048, version=0, fourCC=0, filename='mp_fracture.bsp.0066.bsp_lump', filesize=90676)
-LIGHTPROBE_TREE | ExternalLumpHeader(offset=23258012, length=1316482, version=0, fourCC=0, filename='mp_fracture.bsp.0067.bsp_lump', filesize=390616)
-LIGHTPROBE_REFS | ExternalLumpHeader(offset=24574496, length=3762708, version=0, fourCC=0, filename='mp_fracture.bsp.0068.bsp_lump', filesize=1535120)
-LIGHTMAP_DATA_REAL_TIME_LIGHTS | ExternalLumpHeader(offset=88921604, length=46137344, version=0, fourCC=0, filename='mp_fracture.bsp.0069.bsp_lump', filesize=23068672)
-CELL_BSP_NODES | ExternalLumpHeader(offset=8579364, length=157280, version=0, fourCC=0, filename='mp_fracture.bsp.006a.bsp_lump', filesize=4648)
-CELLS | ExternalLumpHeader(offset=8736644, length=14952, version=0, fourCC=0, filename='mp_fracture.bsp.006b.bsp_lump', filesize=1584)
-PORTALS | ExternalLumpHeader(offset=183821336, length=2183664, version=0, fourCC=0, filename='mp_fracture.bsp.006c.bsp_lump', filesize=20760)
-PORTAL_VERTS | ExternalLumpHeader(offset=186005000, length=90676, version=0, fourCC=0, filename='mp_fracture.bsp.006d.bsp_lump', filesize=18756)
-PORTAL_EDGES | ExternalLumpHeader(offset=181895600, length=390616, version=0, fourCC=0, filename='mp_fracture.bsp.006e.bsp_lump', filesize=4620)
-PORTAL_VERT_EDGES | ExternalLumpHeader(offset=182286216, length=1535120, version=0, fourCC=0, filename='mp_fracture.bsp.006f.bsp_lump', filesize=25008)
-PORTAL_VERT_REFS | ExternalLumpHeader(offset=135058948, length=23068672, version=0, fourCC=0, filename='mp_fracture.bsp.0070.bsp_lump', filesize=7090)
-PORTAL_EDGE_REFS | ExternalLumpHeader(offset=3872124, length=4648, version=0, fourCC=0, filename='mp_fracture.bsp.0071.bsp_lump', filesize=7090)
-PORTAL_EDGE_ISECT_EDGE | ExternalLumpHeader(offset=3876772, length=1584, version=0, fourCC=0, filename='mp_fracture.bsp.0072.bsp_lump', filesize=20544)
-PORTAL_EDGE_ISECT_AT_VERT | ExternalLumpHeader(offset=3878356, length=20760, version=0, fourCC=0, filename='mp_fracture.bsp.0073.bsp_lump', filesize=20544)
-PORTAL_EDGE_ISECT_HEADER | ExternalLumpHeader(offset=3899116, length=18756, version=0, fourCC=0, filename='mp_fracture.bsp.0074.bsp_lump', filesize=9240)
-OCCLUSION_MESH_VERTS | ExternalLumpHeader(offset=3917872, length=4620, version=0, fourCC=0, filename='mp_fracture.bsp.0075.bsp_lump', filesize=16236)
-OCCLUSION_MESH_INDICES | ExternalLumpHeader(offset=3922492, length=25008, version=0, fourCC=0, filename='mp_fracture.bsp.0076.bsp_lump', filesize=16968)
-CELL_AABB_NODES | ExternalLumpHeader(offset=3947500, length=7090, version=0, fourCC=0, filename='mp_fracture.bsp.0077.bsp_lump', filesize=999392)
-OBJ_REFS | ExternalLumpHeader(offset=3954592, length=7090, version=0, fourCC=0, filename='mp_fracture.bsp.0078.bsp_lump', filesize=69154)
-OBJ_REF_BOUNDS | ExternalLumpHeader(offset=3961684, length=20544, version=0, fourCC=0, filename='mp_fracture.bsp.0079.bsp_lump', filesize=1106464)
-UNKNOWN_122 | LumpHeader(offset=3982228, length=20544, version=0, fourCC=0)
-LEVEL_INFO | ExternalLumpHeader(offset=4002772, length=9240, version=0, fourCC=0, filename='mp_fracture.bsp.007b.bsp_lump', filesize=28)
-SHADOW_MESH_OPAQUE_VERTS | ExternalLumpHeader(offset=4012012, length=16236, version=0, fourCC=0, filename='mp_fracture.bsp.007c.bsp_lump', filesize=1425708)
-SHADOW_MESH_ALPHA_VERTS | ExternalLumpHeader(offset=4028248, length=16968, version=0, fourCC=0, filename='mp_fracture.bsp.007d.bsp_lump', filesize=55600)
-SHADOW_MESH_INDICES | ExternalLumpHeader(offset=4045216, length=999392, version=0, fourCC=0, filename='mp_fracture.bsp.007e.bsp_lump', filesize=877572)
-SHADOW_MESH_MESHES | ExternalLumpHeader(offset=5044608, length=69154, version=0, fourCC=0, filename='mp_fracture.bsp.007f.bsp_lump', filesize=228)
-ENTITIES_env | ENTITIES01
-ENTITIES_fx | ENTITIES01
-ENTITIES_script | ENTITIES01
-ENTITIES_snd | ENTITIES01
-ENTITIES_spawn | ENTITIES01
+| Lump | External | Offset | Size | Version | FourCC |
+| :--- | :------- | :----- | :--- | :------ | :----- |
+ENTITIES | :heavy_check_mark: | 8751596 | 322474 | 0 | 0 |
+PLANES | :heavy_check_mark: | 20388 | 572976 | 1 | 0 |
+TEXDATA | :heavy_check_mark: | 2064 | 8784 | 1 | 0 |
+VERTICES | :heavy_check_mark: | 31074428 | 7335768 | 0 | 0 |
+MODELS | :heavy_check_mark: | 3870268 | 1856 | 0 | 0 |
+ENTITY_PARTITIONS | :heavy_check_mark: | 9074072 | 28 | 0 | 0 |
+PHYS_COLLIDE | :heavy_check_mark: | 9074100 | 4312692 | 0 | 0 |
+VERTEX_NORMALS | :heavy_check_mark: | 158127620 | 23767980 | 0 | 0 |
+GAME_LUMP | :heavy_check_mark: | 186127792 | 1988460 | 0 | 0 |
+LEAF_WATERDATA | :x: | 186095676 | 0 | 1 | 0 |
+PAKFILE | :heavy_check_mark: | 188116252 | 950423 | 0 | 0 |
+CUBEMAPS | :heavy_check_mark: | 186095676 | 16 | 0 | 0 |
+TEXDATA_STRING_DATA | :heavy_check_mark: | 10848 | 8563 | 0 | 0 |
+TEXDATA_STRING_TABLE | :heavy_check_mark: | 19412 | 976 | 0 | 0 |
+WORLDLIGHTS | :heavy_check_mark: | 186095692 | 32100 | 1 | 0 |
+PHYS_LEVEL | :x: | 13386792 | 0 | 16 | 0 |
+TRICOLL_TRIS | :heavy_check_mark: | 13386792 | 2632964 | 2 | 0 |
+TRICOLL_NODES | :heavy_check_mark: | 16019756 | 7026880 | 1 | 0 |
+TRICOLL_HEADERS | :heavy_check_mark: | 23046636 | 211376 | 1 | 0 |
+PHYSTRIS | :heavy_check_mark: | 28337204 | 1173696 | 0 | 0 |
+VERTS_UNLIT | :heavy_check_mark: | 38410196 | 109120 | 0 | 0 |
+VERTS_LIT_FLAT | :x: | 38519316 | 0 | 1 | 0 |
+VERTS_LIT_BUMP | :heavy_check_mark: | 38519316 | 45021680 | 1 | 0 |
+VERTS_UNLIT_TS | :x: | 83540996 | 0 | 0 | 0 |
+VERTS_RESERVED_4 | :x: | 83540996 | 0 | 0 | 0 |
+MESH_INDICES | :heavy_check_mark: | 83540996 | 4997412 | 0 | 0 |
+MESHES | :heavy_check_mark: | 88538408 | 176232 | 0 | 0 |
+MESH_BOUNDS | :heavy_check_mark: | 88714640 | 201408 | 0 | 0 |
+MATERIAL_SORT | :heavy_check_mark: | 88916048 | 5508 | 0 | 0 |
+LIGHTMAP_HEADERS | :heavy_check_mark: | 88921556 | 48 | 1 | 0 |
+LIGHTMAP_DATA_DXT5 | :x: | 135058948 | 0 | 0 | 0 |
+CM_GRID | :heavy_check_mark: | 29510900 | 28 | 0 | 0 |
+CM_GRIDCELLS | :heavy_check_mark: | 29511024 | 54792 | 0 | 0 |
+CM_GEO_SETS | :heavy_check_mark: | 30532504 | 483344 | 0 | 0 |
+CM_GEO_SET_BOUNDS | :heavy_check_mark: | 29565816 | 966688 | 0 | 0 |
+CM_PRIMS | :heavy_check_mark: | 31062712 | 11716 | 0 | 0 |
+CM_PRIM_BOUNDS | :heavy_check_mark: | 31015848 | 46864 | 0 | 0 |
+CM_UNIQUE_CONTENTS | :heavy_check_mark: | 29510928 | 96 | 0 | 0 |
+CM_BRUSHES | :heavy_check_mark: | 593364 | 213760 | 0 | 0 |
+CM_BRUSH_SIDE_PLANE_OFFSETS | :heavy_check_mark: | 807124 | 94468 | 0 | 0 |
+CM_BRUSH_SIDE_PROPS | :heavy_check_mark: | 901592 | 174628 | 0 | 0 |
+CM_BRUSH_TEX_VECS | :heavy_check_mark: | 1076220 | 2794048 | 0 | 0 |
+TRICOLL_BEVEL_STARTS | :heavy_check_mark: | 23258012 | 1316482 | 0 | 0 |
+TRICOLL_BEVEL_INDICES | :heavy_check_mark: | 24574496 | 3762708 | 0 | 0 |
+LIGHTMAP_DATA_SKY | :heavy_check_mark: | 88921604 | 46137344 | 0 | 0 |
+CSM_AABB_NODES | :heavy_check_mark: | 8579364 | 157280 | 0 | 0 |
+CSM_OBJ_REFS | :heavy_check_mark: | 8736644 | 14952 | 0 | 0 |
+LIGHTPROBES | :heavy_check_mark: | 183821336 | 2183664 | 0 | 0 |
+STATIC_PROP_LIGHTPROBE_INDEX | :heavy_check_mark: | 186005000 | 90676 | 0 | 0 |
+LIGHTPROBE_TREE | :heavy_check_mark: | 181895600 | 390616 | 0 | 0 |
+LIGHTPROBE_REFS | :heavy_check_mark: | 182286216 | 1535120 | 0 | 0 |
+LIGHTMAP_DATA_REAL_TIME_LIGHTS | :heavy_check_mark: | 135058948 | 23068672 | 0 | 0 |
+CELL_BSP_NODES | :heavy_check_mark: | 3872124 | 4648 | 0 | 0 |
+CELLS | :heavy_check_mark: | 3876772 | 1584 | 0 | 0 |
+PORTALS | :heavy_check_mark: | 3878356 | 20760 | 0 | 0 |
+PORTAL_VERTS | :heavy_check_mark: | 3899116 | 18756 | 0 | 0 |
+PORTAL_EDGES | :heavy_check_mark: | 3917872 | 4620 | 0 | 0 |
+PORTAL_VERT_EDGES | :heavy_check_mark: | 3922492 | 25008 | 0 | 0 |
+PORTAL_VERT_REFS | :heavy_check_mark: | 3947500 | 7090 | 0 | 0 |
+PORTAL_EDGE_REFS | :heavy_check_mark: | 3954592 | 7090 | 0 | 0 |
+PORTAL_EDGE_ISECT_EDGE | :heavy_check_mark: | 3961684 | 20544 | 0 | 0 |
+PORTAL_EDGE_ISECT_AT_VERT | :heavy_check_mark: | 3982228 | 20544 | 0 | 0 |
+PORTAL_EDGE_ISECT_HEADER | :heavy_check_mark: | 4002772 | 9240 | 0 | 0 |
+OCCLUSION_MESH_VERTS | :heavy_check_mark: | 4012012 | 16236 | 0 | 0 |
+OCCLUSION_MESH_INDICES | :heavy_check_mark: | 4028248 | 16968 | 0 | 0 |
+CELL_AABB_NODES | :heavy_check_mark: | 4045216 | 999392 | 0 | 0 |
+OBJ_REFS | :heavy_check_mark: | 5044608 | 69154 | 0 | 0 |
+OBJ_REF_BOUNDS | :heavy_check_mark: | 5113764 | 1106464 | 0 | 0 |
+LEVEL_INFO | :heavy_check_mark: | 6220228 | 28 | 0 | 0 |
+SHADOW_MESH_OPAQUE_VERTS | :heavy_check_mark: | 6220256 | 1425708 | 0 | 0 |
+SHADOW_MESH_ALPHA_VERTS | :heavy_check_mark: | 7645964 | 55600 | 0 | 0 |
+SHADOW_MESH_INDICES | :heavy_check_mark: | 7701564 | 877572 | 0 | 0 |
+SHADOW_MESH_MESHES | :heavy_check_mark: | 8579136 | 228 | 0 | 0 |
 </details>
 
 ### HARMONY MINES
 <details>
   <summary>Click to expand</summary>
 
-| Lump | Header |
-| :--- | :----- |
-ENTITIES | ExternalLumpHeader(offset=12943576, length=374254, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0000.bsp_lump', filesize=374254)
-PLANES | ExternalLumpHeader(offset=24036, length=886576, version=1, fourCC=0, filename='mp_harmony_mines.bsp.0001.bsp_lump', filesize=886576)
-TEXDATA | ExternalLumpHeader(offset=2064, length=10152, version=1, fourCC=0, filename='mp_harmony_mines.bsp.0002.bsp_lump', filesize=10152)
-VERTICES | ExternalLumpHeader(offset=35663352, length=4738020, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0003.bsp_lump', filesize=4738020)
-VISIBILITY | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-NODES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TEXINFO | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-FACES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_8 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_9 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_10 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_11 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_12 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_13 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-MODELS | ExternalLumpHeader(offset=10535664, length=1504, version=0, fourCC=0, filename='mp_harmony_mines.bsp.000e.bsp_lump', filesize=1504)
-UNUSED_16 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_17 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_18 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_19 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_20 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_21 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_22 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_23 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-ENTITY_PARTITIONS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0018.bsp_lump', filesize=28)
-UNKNOWN_25 | LumpHeader(offset=13317832, length=28, version=0, fourCC=0)
-UNKNOWN_26 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_27 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_28 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PHYS_COLLIDE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_harmony_mines.bsp.001d.bsp_lump', filesize=10490241)
-VERTEX_NORMALS | ExternalLumpHeader(offset=13317860, length=10490241, version=0, fourCC=0, filename='mp_harmony_mines.bsp.001e.bsp_lump', filesize=8867484)
-UNKNOWN_31 | LumpHeader(offset=118102916, length=8867484, version=0, fourCC=0)
-UNKNOWN_32 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_33 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_34 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-GAME_LUMP | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0023.bsp_lump', filesize=908316)
-LEAF_WATERDATA | ExternalLumpHeader(offset=130436592, length=908316, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0024.bsp_lump', filesize=12)
-UNKNOWN_37 | LumpHeader(offset=130323164, length=12, version=1, fourCC=0)
-UNKNOWN_38 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_39 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PAKFILE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0028.bsp_lump', filesize=538252)
-UNKNOWN_41 | LumpHeader(offset=131344908, length=538252, version=0, fourCC=0)
-CUBEMAPS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_harmony_mines.bsp.002a.bsp_lump', filesize=16)
-TEXDATA_STRING_DATA | ExternalLumpHeader(offset=130323176, length=16, version=0, fourCC=0, filename='mp_harmony_mines.bsp.002b.bsp_lump', filesize=10691)
-TEXDATA_STRING_TABLE | ExternalLumpHeader(offset=12216, length=10691, version=0, fourCC=0, filename='mp_harmony_mines.bsp.002c.bsp_lump', filesize=1128)
-UNKNOWN_45 | LumpHeader(offset=22908, length=1128, version=0, fourCC=0)
-UNKNOWN_46 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_47 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_48 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_49 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_50 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_51 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_52 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_53 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-WORLDLIGHTS_HDR | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0036.bsp_lump', filesize=113400)
-UNKNOWN_59 | LumpHeader(offset=130323192, length=113400, version=1, fourCC=0)
-PHYS_LEVEL | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_63 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_64 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_65 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_TRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0042.bsp_lump', filesize=1606604)
-UNKNOWN_67 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_NODES | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0044.bsp_lump', filesize=4287616)
-TRICOLL_HEADERS | ExternalLumpHeader(offset=23808104, length=0, version=16, fourCC=0, filename='mp_harmony_mines.bsp.0045.bsp_lump', filesize=100584)
-PHYSTRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0046.bsp_lump', filesize=812652)
-VERTS_UNLIT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0047.bsp_lump', filesize=202260)
-VERTS_LIT_FLAT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0048.bsp_lump', filesize=144)
-VERTS_LIT_BUMP | ExternalLumpHeader(offset=23808104, length=1606604, version=2, fourCC=0, filename='mp_harmony_mines.bsp.0049.bsp_lump', filesize=29452632)
-VERTS_UNLIT_TS | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_BLINN_PHONG | LumpHeader(offset=25414708, length=4287616, version=1, fourCC=0)
-VERTS_RESERVED_5 | LumpHeader(offset=29702324, length=100584, version=1, fourCC=0)
-VERTS_RESERVED_6 | LumpHeader(offset=32911864, length=812652, version=0, fourCC=0)
-VERTS_RESERVED_7 | LumpHeader(offset=40401372, length=202260, version=0, fourCC=0)
-MESH_INDICES | ExternalLumpHeader(offset=40603632, length=144, version=1, fourCC=0, filename='mp_harmony_mines.bsp.004f.bsp_lump', filesize=3524460)
-MESHES | ExternalLumpHeader(offset=40603776, length=29452632, version=1, fourCC=0, filename='mp_harmony_mines.bsp.0050.bsp_lump', filesize=221844)
-MESH_BOUNDS | ExternalLumpHeader(offset=70056408, length=0, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0051.bsp_lump', filesize=253536)
-MATERIAL_SORT | ExternalLumpHeader(offset=70056408, length=0, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0052.bsp_lump', filesize=6444)
-LIGHTMAP_HEADERS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0053.bsp_lump', filesize=32)
-LIGHTMAP_DATA_DXT5 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-CM_GRID | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0055.bsp_lump', filesize=28)
-CM_GRIDCELLS | ExternalLumpHeader(offset=70056408, length=3524460, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0056.bsp_lump', filesize=55364)
-CM_GEO_SETS | ExternalLumpHeader(offset=73580868, length=221844, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0057.bsp_lump', filesize=523432)
-CM_GEO_SET_BOUNDS | ExternalLumpHeader(offset=73802712, length=253536, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0058.bsp_lump', filesize=1046864)
-CM_PRIMS | ExternalLumpHeader(offset=74056248, length=6444, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0059.bsp_lump', filesize=62612)
-CM_PRIM_BOUNDS | ExternalLumpHeader(offset=74062692, length=32, version=1, fourCC=0, filename='mp_harmony_mines.bsp.005a.bsp_lump', filesize=250448)
-CM_UNIQUE_CONTENTS | ExternalLumpHeader(offset=103422852, length=0, version=0, fourCC=0, filename='mp_harmony_mines.bsp.005b.bsp_lump', filesize=88)
-CM_BRUSHES | ExternalLumpHeader(offset=33724516, length=28, version=0, fourCC=0, filename='mp_harmony_mines.bsp.005c.bsp_lump', filesize=832352)
-CM_BRUSH_SIDE_PLANE_OFFSETS | ExternalLumpHeader(offset=33724632, length=55364, version=0, fourCC=0, filename='mp_harmony_mines.bsp.005d.bsp_lump', filesize=193692)
-CM_BRUSH_SIDE_PROPS | ExternalLumpHeader(offset=34826860, length=523432, version=0, fourCC=0, filename='mp_harmony_mines.bsp.005e.bsp_lump', filesize=505824)
-CM_BRUSH_TEX_VECS | ExternalLumpHeader(offset=33779996, length=1046864, version=0, fourCC=0, filename='mp_harmony_mines.bsp.005f.bsp_lump', filesize=8093184)
-TRICOLL_BEVEL_STARTS | ExternalLumpHeader(offset=35600740, length=62612, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0060.bsp_lump', filesize=803302)
-TRICOLL_BEVEL_INDICES | ExternalLumpHeader(offset=35350292, length=250448, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0061.bsp_lump', filesize=2305652)
-LIGHTMAP_DATA_SKY | ExternalLumpHeader(offset=33724544, length=88, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0062.bsp_lump', filesize=29360128)
-CSM_AABB_NODES | ExternalLumpHeader(offset=910612, length=832352, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0063.bsp_lump', filesize=35680)
-CSM_OBJ_REFS | ExternalLumpHeader(offset=1742964, length=193692, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0064.bsp_lump', filesize=3068)
-LIGHTPROBES | ExternalLumpHeader(offset=1936656, length=505824, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0065.bsp_lump', filesize=1715664)
-STATIC_PROP_LIGHTPROBE_INDEX | ExternalLumpHeader(offset=2442480, length=8093184, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0066.bsp_lump', filesize=40612)
-LIGHTPROBE_TREE | ExternalLumpHeader(offset=29802908, length=803302, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0067.bsp_lump', filesize=342728)
-LIGHTPROBE_REFS | ExternalLumpHeader(offset=30606212, length=2305652, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0068.bsp_lump', filesize=1253760)
-LIGHTMAP_DATA_REAL_TIME_LIGHTS | ExternalLumpHeader(offset=74062724, length=29360128, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0069.bsp_lump', filesize=14680064)
-CELL_BSP_NODES | ExternalLumpHeader(offset=12904828, length=35680, version=0, fourCC=0, filename='mp_harmony_mines.bsp.006a.bsp_lump', filesize=824)
-CELLS | ExternalLumpHeader(offset=12940508, length=3068, version=0, fourCC=0, filename='mp_harmony_mines.bsp.006b.bsp_lump', filesize=328)
-PORTALS | ExternalLumpHeader(offset=128566888, length=1715664, version=0, fourCC=0, filename='mp_harmony_mines.bsp.006c.bsp_lump', filesize=4992)
-PORTAL_VERTS | ExternalLumpHeader(offset=130282552, length=40612, version=0, fourCC=0, filename='mp_harmony_mines.bsp.006d.bsp_lump', filesize=4788)
-PORTAL_EDGES | ExternalLumpHeader(offset=126970400, length=342728, version=0, fourCC=0, filename='mp_harmony_mines.bsp.006e.bsp_lump', filesize=1220)
-PORTAL_VERT_EDGES | ExternalLumpHeader(offset=127313128, length=1253760, version=0, fourCC=0, filename='mp_harmony_mines.bsp.006f.bsp_lump', filesize=6384)
-PORTAL_VERT_REFS | ExternalLumpHeader(offset=103422852, length=14680064, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0070.bsp_lump', filesize=1800)
-PORTAL_EDGE_REFS | ExternalLumpHeader(offset=10537168, length=824, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0071.bsp_lump', filesize=1800)
-PORTAL_EDGE_ISECT_EDGE | ExternalLumpHeader(offset=10537992, length=328, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0072.bsp_lump', filesize=5344)
-PORTAL_EDGE_ISECT_AT_VERT | ExternalLumpHeader(offset=10538320, length=4992, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0073.bsp_lump', filesize=5344)
-PORTAL_EDGE_ISECT_HEADER | ExternalLumpHeader(offset=10543312, length=4788, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0074.bsp_lump', filesize=2440)
-OCCLUSION_MESH_VERTS | ExternalLumpHeader(offset=10548100, length=1220, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0075.bsp_lump', filesize=4188)
-OCCLUSION_MESH_INDICES | ExternalLumpHeader(offset=10549320, length=6384, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0076.bsp_lump', filesize=4500)
-CELL_AABB_NODES | ExternalLumpHeader(offset=10555704, length=1800, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0077.bsp_lump', filesize=393952)
-OBJ_REFS | ExternalLumpHeader(offset=10557504, length=1800, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0078.bsp_lump', filesize=37284)
-OBJ_REF_BOUNDS | ExternalLumpHeader(offset=10559304, length=5344, version=0, fourCC=0, filename='mp_harmony_mines.bsp.0079.bsp_lump', filesize=596544)
-UNKNOWN_122 | LumpHeader(offset=10564648, length=5344, version=0, fourCC=0)
-LEVEL_INFO | ExternalLumpHeader(offset=10569992, length=2440, version=0, fourCC=0, filename='mp_harmony_mines.bsp.007b.bsp_lump', filesize=28)
-SHADOW_MESH_OPAQUE_VERTS | ExternalLumpHeader(offset=10572432, length=4188, version=0, fourCC=0, filename='mp_harmony_mines.bsp.007c.bsp_lump', filesize=752160)
-SHADOW_MESH_ALPHA_VERTS | ExternalLumpHeader(offset=10576620, length=4500, version=0, fourCC=0, filename='mp_harmony_mines.bsp.007d.bsp_lump', filesize=18620)
-SHADOW_MESH_INDICES | ExternalLumpHeader(offset=10581120, length=393952, version=0, fourCC=0, filename='mp_harmony_mines.bsp.007e.bsp_lump', filesize=524976)
-SHADOW_MESH_MESHES | ExternalLumpHeader(offset=10975072, length=37284, version=0, fourCC=0, filename='mp_harmony_mines.bsp.007f.bsp_lump', filesize=144)
-ENTITIES_env | ENTITIES01
-ENTITIES_fx | ENTITIES01
-ENTITIES_script | ENTITIES01
-ENTITIES_snd | ENTITIES01
-ENTITIES_spawn | ENTITIES01
+| Lump | External | Offset | Size | Version | FourCC |
+| :--- | :------- | :----- | :--- | :------ | :----- |
+ENTITIES | :heavy_check_mark: | 12943576 | 374254 | 0 | 0 |
+PLANES | :heavy_check_mark: | 24036 | 886576 | 1 | 0 |
+TEXDATA | :heavy_check_mark: | 2064 | 10152 | 1 | 0 |
+VERTICES | :heavy_check_mark: | 35663352 | 4738020 | 0 | 0 |
+MODELS | :heavy_check_mark: | 10535664 | 1504 | 0 | 0 |
+ENTITY_PARTITIONS | :heavy_check_mark: | 13317832 | 28 | 0 | 0 |
+PHYS_COLLIDE | :heavy_check_mark: | 13317860 | 10490241 | 0 | 0 |
+VERTEX_NORMALS | :heavy_check_mark: | 118102916 | 8867484 | 0 | 0 |
+GAME_LUMP | :heavy_check_mark: | 130436592 | 908316 | 0 | 0 |
+LEAF_WATERDATA | :heavy_check_mark: | 130323164 | 12 | 1 | 0 |
+PAKFILE | :heavy_check_mark: | 131344908 | 538252 | 0 | 0 |
+CUBEMAPS | :heavy_check_mark: | 130323176 | 16 | 0 | 0 |
+TEXDATA_STRING_DATA | :heavy_check_mark: | 12216 | 10691 | 0 | 0 |
+TEXDATA_STRING_TABLE | :heavy_check_mark: | 22908 | 1128 | 0 | 0 |
+WORLDLIGHTS | :heavy_check_mark: | 130323192 | 113400 | 1 | 0 |
+PHYS_LEVEL | :x: | 23808104 | 0 | 16 | 0 |
+TRICOLL_TRIS | :heavy_check_mark: | 23808104 | 1606604 | 2 | 0 |
+TRICOLL_NODES | :heavy_check_mark: | 25414708 | 4287616 | 1 | 0 |
+TRICOLL_HEADERS | :heavy_check_mark: | 29702324 | 100584 | 1 | 0 |
+PHYSTRIS | :heavy_check_mark: | 32911864 | 812652 | 0 | 0 |
+VERTS_UNLIT | :heavy_check_mark: | 40401372 | 202260 | 0 | 0 |
+VERTS_LIT_FLAT | :heavy_check_mark: | 40603632 | 144 | 1 | 0 |
+VERTS_LIT_BUMP | :heavy_check_mark: | 40603776 | 29452632 | 1 | 0 |
+VERTS_UNLIT_TS | :x: | 70056408 | 0 | 0 | 0 |
+VERTS_RESERVED_4 | :x: | 70056408 | 0 | 0 | 0 |
+MESH_INDICES | :heavy_check_mark: | 70056408 | 3524460 | 0 | 0 |
+MESHES | :heavy_check_mark: | 73580868 | 221844 | 0 | 0 |
+MESH_BOUNDS | :heavy_check_mark: | 73802712 | 253536 | 0 | 0 |
+MATERIAL_SORT | :heavy_check_mark: | 74056248 | 6444 | 0 | 0 |
+LIGHTMAP_HEADERS | :heavy_check_mark: | 74062692 | 32 | 1 | 0 |
+LIGHTMAP_DATA_DXT5 | :x: | 103422852 | 0 | 0 | 0 |
+CM_GRID | :heavy_check_mark: | 33724516 | 28 | 0 | 0 |
+CM_GRIDCELLS | :heavy_check_mark: | 33724632 | 55364 | 0 | 0 |
+CM_GEO_SETS | :heavy_check_mark: | 34826860 | 523432 | 0 | 0 |
+CM_GEO_SET_BOUNDS | :heavy_check_mark: | 33779996 | 1046864 | 0 | 0 |
+CM_PRIMS | :heavy_check_mark: | 35600740 | 62612 | 0 | 0 |
+CM_PRIM_BOUNDS | :heavy_check_mark: | 35350292 | 250448 | 0 | 0 |
+CM_UNIQUE_CONTENTS | :heavy_check_mark: | 33724544 | 88 | 0 | 0 |
+CM_BRUSHES | :heavy_check_mark: | 910612 | 832352 | 0 | 0 |
+CM_BRUSH_SIDE_PLANE_OFFSETS | :heavy_check_mark: | 1742964 | 193692 | 0 | 0 |
+CM_BRUSH_SIDE_PROPS | :heavy_check_mark: | 1936656 | 505824 | 0 | 0 |
+CM_BRUSH_TEX_VECS | :heavy_check_mark: | 2442480 | 8093184 | 0 | 0 |
+TRICOLL_BEVEL_STARTS | :heavy_check_mark: | 29802908 | 803302 | 0 | 0 |
+TRICOLL_BEVEL_INDICES | :heavy_check_mark: | 30606212 | 2305652 | 0 | 0 |
+LIGHTMAP_DATA_SKY | :heavy_check_mark: | 74062724 | 29360128 | 0 | 0 |
+CSM_AABB_NODES | :heavy_check_mark: | 12904828 | 35680 | 0 | 0 |
+CSM_OBJ_REFS | :heavy_check_mark: | 12940508 | 3068 | 0 | 0 |
+LIGHTPROBES | :heavy_check_mark: | 128566888 | 1715664 | 0 | 0 |
+STATIC_PROP_LIGHTPROBE_INDEX | :heavy_check_mark: | 130282552 | 40612 | 0 | 0 |
+LIGHTPROBE_TREE | :heavy_check_mark: | 126970400 | 342728 | 0 | 0 |
+LIGHTPROBE_REFS | :heavy_check_mark: | 127313128 | 1253760 | 0 | 0 |
+LIGHTMAP_DATA_REAL_TIME_LIGHTS | :heavy_check_mark: | 103422852 | 14680064 | 0 | 0 |
+CELL_BSP_NODES | :heavy_check_mark: | 10537168 | 824 | 0 | 0 |
+CELLS | :heavy_check_mark: | 10537992 | 328 | 0 | 0 |
+PORTALS | :heavy_check_mark: | 10538320 | 4992 | 0 | 0 |
+PORTAL_VERTS | :heavy_check_mark: | 10543312 | 4788 | 0 | 0 |
+PORTAL_EDGES | :heavy_check_mark: | 10548100 | 1220 | 0 | 0 |
+PORTAL_VERT_EDGES | :heavy_check_mark: | 10549320 | 6384 | 0 | 0 |
+PORTAL_VERT_REFS | :heavy_check_mark: | 10555704 | 1800 | 0 | 0 |
+PORTAL_EDGE_REFS | :heavy_check_mark: | 10557504 | 1800 | 0 | 0 |
+PORTAL_EDGE_ISECT_EDGE | :heavy_check_mark: | 10559304 | 5344 | 0 | 0 |
+PORTAL_EDGE_ISECT_AT_VERT | :heavy_check_mark: | 10564648 | 5344 | 0 | 0 |
+PORTAL_EDGE_ISECT_HEADER | :heavy_check_mark: | 10569992 | 2440 | 0 | 0 |
+OCCLUSION_MESH_VERTS | :heavy_check_mark: | 10572432 | 4188 | 0 | 0 |
+OCCLUSION_MESH_INDICES | :heavy_check_mark: | 10576620 | 4500 | 0 | 0 |
+CELL_AABB_NODES | :heavy_check_mark: | 10581120 | 393952 | 0 | 0 |
+OBJ_REFS | :heavy_check_mark: | 10975072 | 37284 | 0 | 0 |
+OBJ_REF_BOUNDS | :heavy_check_mark: | 11012356 | 596544 | 0 | 0 |
+LEVEL_INFO | :heavy_check_mark: | 11608900 | 28 | 0 | 0 |
+SHADOW_MESH_OPAQUE_VERTS | :heavy_check_mark: | 11608928 | 752160 | 0 | 0 |
+SHADOW_MESH_ALPHA_VERTS | :heavy_check_mark: | 12361088 | 18620 | 0 | 0 |
+SHADOW_MESH_INDICES | :heavy_check_mark: | 12379708 | 524976 | 0 | 0 |
+SHADOW_MESH_MESHES | :heavy_check_mark: | 12904684 | 144 | 0 | 0 |
 </details>
 
 ### HAVEN
 <details>
   <summary>Click to expand</summary>
 
-| Lump | Header |
-| :--- | :----- |
-ENTITIES | ExternalLumpHeader(offset=5564392, length=276956, version=0, fourCC=0, filename='mp_haven.bsp.0000.bsp_lump', filesize=276956)
-PLANES | ExternalLumpHeader(offset=20780, length=208144, version=1, fourCC=0, filename='mp_haven.bsp.0001.bsp_lump', filesize=208144)
-TEXDATA | ExternalLumpHeader(offset=2064, length=8640, version=1, fourCC=0, filename='mp_haven.bsp.0002.bsp_lump', filesize=8640)
-VERTICES | ExternalLumpHeader(offset=24439084, length=6923820, version=0, fourCC=0, filename='mp_haven.bsp.0003.bsp_lump', filesize=6923820)
-VISIBILITY | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-NODES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TEXINFO | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-FACES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_8 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_9 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_10 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_11 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_12 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_13 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-MODELS | ExternalLumpHeader(offset=2312276, length=864, version=0, fourCC=0, filename='mp_haven.bsp.000e.bsp_lump', filesize=864)
-UNUSED_16 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_17 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_18 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_19 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_20 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_21 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_22 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_23 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-ENTITY_PARTITIONS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_haven.bsp.0018.bsp_lump', filesize=28)
-UNKNOWN_25 | LumpHeader(offset=5841348, length=28, version=0, fourCC=0)
-UNKNOWN_26 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_27 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_28 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PHYS_COLLIDE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_haven.bsp.001d.bsp_lump', filesize=2680633)
-VERTEX_NORMALS | ExternalLumpHeader(offset=5841376, length=2680633, version=0, fourCC=0, filename='mp_haven.bsp.001e.bsp_lump', filesize=19397844)
-UNKNOWN_31 | LumpHeader(offset=132798220, length=19397844, version=0, fourCC=0)
-UNKNOWN_32 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_33 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_34 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-GAME_LUMP | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_haven.bsp.0023.bsp_lump', filesize=1246360)
-LEAF_WATERDATA | ExternalLumpHeader(offset=156066656, length=1246360, version=0, fourCC=0, filename='mp_haven.bsp.0024.bsp_lump', filesize=12)
-UNKNOWN_37 | LumpHeader(offset=155988328, length=12, version=1, fourCC=0)
-UNKNOWN_38 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_39 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PAKFILE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_haven.bsp.0028.bsp_lump', filesize=617367)
-UNKNOWN_41 | LumpHeader(offset=157313016, length=617367, version=0, fourCC=0)
-CUBEMAPS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_haven.bsp.002a.bsp_lump', filesize=16)
-TEXDATA_STRING_DATA | ExternalLumpHeader(offset=155988340, length=16, version=0, fourCC=0, filename='mp_haven.bsp.002b.bsp_lump', filesize=9114)
-TEXDATA_STRING_TABLE | ExternalLumpHeader(offset=10704, length=9114, version=0, fourCC=0, filename='mp_haven.bsp.002c.bsp_lump', filesize=960)
-UNKNOWN_45 | LumpHeader(offset=19820, length=960, version=0, fourCC=0)
-UNKNOWN_46 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_47 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_48 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_49 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_50 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_51 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_52 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_53 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-WORLDLIGHTS_HDR | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_haven.bsp.0036.bsp_lump', filesize=78300)
-UNKNOWN_59 | LumpHeader(offset=155988356, length=78300, version=1, fourCC=0)
-PHYS_LEVEL | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_63 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_64 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_65 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_TRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_haven.bsp.0042.bsp_lump', filesize=2486272)
-UNKNOWN_67 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_NODES | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_haven.bsp.0044.bsp_lump', filesize=6633216)
-TRICOLL_HEADERS | ExternalLumpHeader(offset=8522012, length=0, version=16, fourCC=0, filename='mp_haven.bsp.0045.bsp_lump', filesize=230604)
-PHYSTRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_haven.bsp.0046.bsp_lump', filesize=1197950)
-VERTS_UNLIT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_haven.bsp.0047.bsp_lump', filesize=833520)
-VERTS_LIT_FLAT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_haven.bsp.0048.bsp_lump', filesize=288)
-VERTS_LIT_BUMP | ExternalLumpHeader(offset=8522012, length=2486272, version=2, fourCC=0, filename='mp_haven.bsp.0049.bsp_lump', filesize=38638028)
-VERTS_UNLIT_TS | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_BLINN_PHONG | LumpHeader(offset=11008284, length=6633216, version=1, fourCC=0)
-VERTS_RESERVED_5 | LumpHeader(offset=17641500, length=230604, version=1, fourCC=0)
-VERTS_RESERVED_6 | LumpHeader(offset=21671004, length=1197950, version=0, fourCC=0)
-VERTS_RESERVED_7 | LumpHeader(offset=31362904, length=833520, version=0, fourCC=0)
-MESH_INDICES | ExternalLumpHeader(offset=32196424, length=288, version=1, fourCC=0, filename='mp_haven.bsp.004f.bsp_lump', filesize=4817244)
-MESHES | ExternalLumpHeader(offset=32196712, length=38638028, version=1, fourCC=0, filename='mp_haven.bsp.0050.bsp_lump', filesize=241584)
-MESH_BOUNDS | ExternalLumpHeader(offset=70834740, length=0, version=0, fourCC=0, filename='mp_haven.bsp.0051.bsp_lump', filesize=276096)
-MATERIAL_SORT | ExternalLumpHeader(offset=70834740, length=0, version=0, fourCC=0, filename='mp_haven.bsp.0052.bsp_lump', filesize=5412)
-LIGHTMAP_HEADERS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_haven.bsp.0053.bsp_lump', filesize=40)
-LIGHTMAP_DATA_DXT5 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-CM_GRID | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_haven.bsp.0055.bsp_lump', filesize=28)
-CM_GRIDCELLS | ExternalLumpHeader(offset=70834740, length=4817244, version=0, fourCC=0, filename='mp_haven.bsp.0056.bsp_lump', filesize=42700)
-CM_GEO_SETS | ExternalLumpHeader(offset=75651984, length=241584, version=0, fourCC=0, filename='mp_haven.bsp.0057.bsp_lump', filesize=492064)
-CM_GEO_SET_BOUNDS | ExternalLumpHeader(offset=75893568, length=276096, version=0, fourCC=0, filename='mp_haven.bsp.0058.bsp_lump', filesize=984128)
-CM_PRIMS | ExternalLumpHeader(offset=76169664, length=5412, version=0, fourCC=0, filename='mp_haven.bsp.0059.bsp_lump', filesize=10224)
-CM_PRIM_BOUNDS | ExternalLumpHeader(offset=76175076, length=40, version=1, fourCC=0, filename='mp_haven.bsp.005a.bsp_lump', filesize=40896)
-CM_UNIQUE_CONTENTS | ExternalLumpHeader(offset=113923852, length=0, version=0, fourCC=0, filename='mp_haven.bsp.005b.bsp_lump', filesize=88)
-CM_BRUSHES | ExternalLumpHeader(offset=22868956, length=28, version=0, fourCC=0, filename='mp_haven.bsp.005c.bsp_lump', filesize=178496)
-CM_BRUSH_SIDE_PLANE_OFFSETS | ExternalLumpHeader(offset=22869072, length=42700, version=0, fourCC=0, filename='mp_haven.bsp.005d.bsp_lump', filesize=42608)
-CM_BRUSH_SIDE_PROPS | ExternalLumpHeader(offset=23895900, length=492064, version=0, fourCC=0, filename='mp_haven.bsp.005e.bsp_lump', filesize=109544)
-CM_BRUSH_TEX_VECS | ExternalLumpHeader(offset=22911772, length=984128, version=0, fourCC=0, filename='mp_haven.bsp.005f.bsp_lump', filesize=1752704)
-TRICOLL_BEVEL_STARTS | ExternalLumpHeader(offset=24428860, length=10224, version=0, fourCC=0, filename='mp_haven.bsp.0060.bsp_lump', filesize=1243136)
-TRICOLL_BEVEL_INDICES | ExternalLumpHeader(offset=24387964, length=40896, version=0, fourCC=0, filename='mp_haven.bsp.0061.bsp_lump', filesize=2555764)
-LIGHTMAP_DATA_SKY | ExternalLumpHeader(offset=22868984, length=88, version=0, fourCC=0, filename='mp_haven.bsp.0062.bsp_lump', filesize=37748736)
-CSM_AABB_NODES | ExternalLumpHeader(offset=228924, length=178496, version=0, fourCC=0, filename='mp_haven.bsp.0063.bsp_lump', filesize=92320)
-CSM_OBJ_REFS | ExternalLumpHeader(offset=407420, length=42608, version=0, fourCC=0, filename='mp_haven.bsp.0064.bsp_lump', filesize=7810)
-LIGHTPROBES | ExternalLumpHeader(offset=450028, length=109544, version=0, fourCC=0, filename='mp_haven.bsp.0065.bsp_lump', filesize=2125200)
-STATIC_PROP_LIGHTPROBE_INDEX | ExternalLumpHeader(offset=559572, length=1752704, version=0, fourCC=0, filename='mp_haven.bsp.0066.bsp_lump', filesize=55728)
-LIGHTPROBE_TREE | ExternalLumpHeader(offset=17872104, length=1243136, version=0, fourCC=0, filename='mp_haven.bsp.0067.bsp_lump', filesize=345464)
-LIGHTPROBE_REFS | ExternalLumpHeader(offset=19115240, length=2555764, version=0, fourCC=0, filename='mp_haven.bsp.0068.bsp_lump', filesize=1265872)
-LIGHTMAP_DATA_REAL_TIME_LIGHTS | ExternalLumpHeader(offset=76175116, length=37748736, version=0, fourCC=0, filename='mp_haven.bsp.0069.bsp_lump', filesize=18874368)
-CELL_BSP_NODES | ExternalLumpHeader(offset=5464260, length=92320, version=0, fourCC=0, filename='mp_haven.bsp.006a.bsp_lump', filesize=1608)
-CELLS | ExternalLumpHeader(offset=5556580, length=7810, version=0, fourCC=0, filename='mp_haven.bsp.006b.bsp_lump', filesize=608)
-PORTALS | ExternalLumpHeader(offset=153807400, length=2125200, version=0, fourCC=0, filename='mp_haven.bsp.006c.bsp_lump', filesize=9972)
-PORTAL_VERTS | ExternalLumpHeader(offset=155932600, length=55728, version=0, fourCC=0, filename='mp_haven.bsp.006d.bsp_lump', filesize=8256)
-PORTAL_EDGES | ExternalLumpHeader(offset=152196064, length=345464, version=0, fourCC=0, filename='mp_haven.bsp.006e.bsp_lump', filesize=1848)
-PORTAL_VERT_EDGES | ExternalLumpHeader(offset=152541528, length=1265872, version=0, fourCC=0, filename='mp_haven.bsp.006f.bsp_lump', filesize=11008)
-PORTAL_VERT_REFS | ExternalLumpHeader(offset=113923852, length=18874368, version=0, fourCC=0, filename='mp_haven.bsp.0070.bsp_lump', filesize=3490)
-PORTAL_EDGE_REFS | ExternalLumpHeader(offset=2313140, length=1608, version=0, fourCC=0, filename='mp_haven.bsp.0071.bsp_lump', filesize=3490)
-PORTAL_EDGE_ISECT_EDGE | ExternalLumpHeader(offset=2314748, length=608, version=0, fourCC=0, filename='mp_haven.bsp.0072.bsp_lump', filesize=8656)
-PORTAL_EDGE_ISECT_AT_VERT | ExternalLumpHeader(offset=2315356, length=9972, version=0, fourCC=0, filename='mp_haven.bsp.0073.bsp_lump', filesize=8656)
-PORTAL_EDGE_ISECT_HEADER | ExternalLumpHeader(offset=2325328, length=8256, version=0, fourCC=0, filename='mp_haven.bsp.0074.bsp_lump', filesize=3696)
-OCCLUSION_MESH_VERTS | ExternalLumpHeader(offset=2333584, length=1848, version=0, fourCC=0, filename='mp_haven.bsp.0075.bsp_lump', filesize=5736)
-OCCLUSION_MESH_INDICES | ExternalLumpHeader(offset=2335432, length=11008, version=0, fourCC=0, filename='mp_haven.bsp.0076.bsp_lump', filesize=5814)
-CELL_AABB_NODES | ExternalLumpHeader(offset=2346440, length=3490, version=0, fourCC=0, filename='mp_haven.bsp.0077.bsp_lump', filesize=604224)
-OBJ_REFS | ExternalLumpHeader(offset=2349932, length=3490, version=0, fourCC=0, filename='mp_haven.bsp.0078.bsp_lump', filesize=51226)
-OBJ_REF_BOUNDS | ExternalLumpHeader(offset=2353424, length=8656, version=0, fourCC=0, filename='mp_haven.bsp.0079.bsp_lump', filesize=819616)
-UNKNOWN_122 | LumpHeader(offset=2362080, length=8656, version=0, fourCC=0)
-LEVEL_INFO | ExternalLumpHeader(offset=2370736, length=3696, version=0, fourCC=0, filename='mp_haven.bsp.007b.bsp_lump', filesize=28)
-SHADOW_MESH_OPAQUE_VERTS | ExternalLumpHeader(offset=2374432, length=5736, version=0, fourCC=0, filename='mp_haven.bsp.007c.bsp_lump', filesize=968160)
-SHADOW_MESH_ALPHA_VERTS | ExternalLumpHeader(offset=2380168, length=5814, version=0, fourCC=0, filename='mp_haven.bsp.007d.bsp_lump', filesize=1100)
-SHADOW_MESH_INDICES | ExternalLumpHeader(offset=2385984, length=604224, version=0, fourCC=0, filename='mp_haven.bsp.007e.bsp_lump', filesize=633726)
-SHADOW_MESH_MESHES | ExternalLumpHeader(offset=2990208, length=51226, version=0, fourCC=0, filename='mp_haven.bsp.007f.bsp_lump', filesize=192)
-ENTITIES_env | ENTITIES01
-ENTITIES_fx | ENTITIES01
-ENTITIES_script | ENTITIES01
-ENTITIES_snd | ENTITIES01
-ENTITIES_spawn | ENTITIES01
+| Lump | External | Offset | Size | Version | FourCC |
+| :--- | :------- | :----- | :--- | :------ | :----- |
+ENTITIES | :heavy_check_mark: | 5564392 | 276956 | 0 | 0 |
+PLANES | :heavy_check_mark: | 20780 | 208144 | 1 | 0 |
+TEXDATA | :heavy_check_mark: | 2064 | 8640 | 1 | 0 |
+VERTICES | :heavy_check_mark: | 24439084 | 6923820 | 0 | 0 |
+MODELS | :heavy_check_mark: | 2312276 | 864 | 0 | 0 |
+ENTITY_PARTITIONS | :heavy_check_mark: | 5841348 | 28 | 0 | 0 |
+PHYS_COLLIDE | :heavy_check_mark: | 5841376 | 2680633 | 0 | 0 |
+VERTEX_NORMALS | :heavy_check_mark: | 132798220 | 19397844 | 0 | 0 |
+GAME_LUMP | :heavy_check_mark: | 156066656 | 1246360 | 0 | 0 |
+LEAF_WATERDATA | :heavy_check_mark: | 155988328 | 12 | 1 | 0 |
+PAKFILE | :heavy_check_mark: | 157313016 | 617367 | 0 | 0 |
+CUBEMAPS | :heavy_check_mark: | 155988340 | 16 | 0 | 0 |
+TEXDATA_STRING_DATA | :heavy_check_mark: | 10704 | 9114 | 0 | 0 |
+TEXDATA_STRING_TABLE | :heavy_check_mark: | 19820 | 960 | 0 | 0 |
+WORLDLIGHTS | :heavy_check_mark: | 155988356 | 78300 | 1 | 0 |
+PHYS_LEVEL | :x: | 8522012 | 0 | 16 | 0 |
+TRICOLL_TRIS | :heavy_check_mark: | 8522012 | 2486272 | 2 | 0 |
+TRICOLL_NODES | :heavy_check_mark: | 11008284 | 6633216 | 1 | 0 |
+TRICOLL_HEADERS | :heavy_check_mark: | 17641500 | 230604 | 1 | 0 |
+PHYSTRIS | :heavy_check_mark: | 21671004 | 1197950 | 0 | 0 |
+VERTS_UNLIT | :heavy_check_mark: | 31362904 | 833520 | 0 | 0 |
+VERTS_LIT_FLAT | :heavy_check_mark: | 32196424 | 288 | 1 | 0 |
+VERTS_LIT_BUMP | :heavy_check_mark: | 32196712 | 38638028 | 1 | 0 |
+VERTS_UNLIT_TS | :x: | 70834740 | 0 | 0 | 0 |
+VERTS_RESERVED_4 | :x: | 70834740 | 0 | 0 | 0 |
+MESH_INDICES | :heavy_check_mark: | 70834740 | 4817244 | 0 | 0 |
+MESHES | :heavy_check_mark: | 75651984 | 241584 | 0 | 0 |
+MESH_BOUNDS | :heavy_check_mark: | 75893568 | 276096 | 0 | 0 |
+MATERIAL_SORT | :heavy_check_mark: | 76169664 | 5412 | 0 | 0 |
+LIGHTMAP_HEADERS | :heavy_check_mark: | 76175076 | 40 | 1 | 0 |
+LIGHTMAP_DATA_DXT5 | :x: | 113923852 | 0 | 0 | 0 |
+CM_GRID | :heavy_check_mark: | 22868956 | 28 | 0 | 0 |
+CM_GRIDCELLS | :heavy_check_mark: | 22869072 | 42700 | 0 | 0 |
+CM_GEO_SETS | :heavy_check_mark: | 23895900 | 492064 | 0 | 0 |
+CM_GEO_SET_BOUNDS | :heavy_check_mark: | 22911772 | 984128 | 0 | 0 |
+CM_PRIMS | :heavy_check_mark: | 24428860 | 10224 | 0 | 0 |
+CM_PRIM_BOUNDS | :heavy_check_mark: | 24387964 | 40896 | 0 | 0 |
+CM_UNIQUE_CONTENTS | :heavy_check_mark: | 22868984 | 88 | 0 | 0 |
+CM_BRUSHES | :heavy_check_mark: | 228924 | 178496 | 0 | 0 |
+CM_BRUSH_SIDE_PLANE_OFFSETS | :heavy_check_mark: | 407420 | 42608 | 0 | 0 |
+CM_BRUSH_SIDE_PROPS | :heavy_check_mark: | 450028 | 109544 | 0 | 0 |
+CM_BRUSH_TEX_VECS | :heavy_check_mark: | 559572 | 1752704 | 0 | 0 |
+TRICOLL_BEVEL_STARTS | :heavy_check_mark: | 17872104 | 1243136 | 0 | 0 |
+TRICOLL_BEVEL_INDICES | :heavy_check_mark: | 19115240 | 2555764 | 0 | 0 |
+LIGHTMAP_DATA_SKY | :heavy_check_mark: | 76175116 | 37748736 | 0 | 0 |
+CSM_AABB_NODES | :heavy_check_mark: | 5464260 | 92320 | 0 | 0 |
+CSM_OBJ_REFS | :heavy_check_mark: | 5556580 | 7810 | 0 | 0 |
+LIGHTPROBES | :heavy_check_mark: | 153807400 | 2125200 | 0 | 0 |
+STATIC_PROP_LIGHTPROBE_INDEX | :heavy_check_mark: | 155932600 | 55728 | 0 | 0 |
+LIGHTPROBE_TREE | :heavy_check_mark: | 152196064 | 345464 | 0 | 0 |
+LIGHTPROBE_REFS | :heavy_check_mark: | 152541528 | 1265872 | 0 | 0 |
+LIGHTMAP_DATA_REAL_TIME_LIGHTS | :heavy_check_mark: | 113923852 | 18874368 | 0 | 0 |
+CELL_BSP_NODES | :heavy_check_mark: | 2313140 | 1608 | 0 | 0 |
+CELLS | :heavy_check_mark: | 2314748 | 608 | 0 | 0 |
+PORTALS | :heavy_check_mark: | 2315356 | 9972 | 0 | 0 |
+PORTAL_VERTS | :heavy_check_mark: | 2325328 | 8256 | 0 | 0 |
+PORTAL_EDGES | :heavy_check_mark: | 2333584 | 1848 | 0 | 0 |
+PORTAL_VERT_EDGES | :heavy_check_mark: | 2335432 | 11008 | 0 | 0 |
+PORTAL_VERT_REFS | :heavy_check_mark: | 2346440 | 3490 | 0 | 0 |
+PORTAL_EDGE_REFS | :heavy_check_mark: | 2349932 | 3490 | 0 | 0 |
+PORTAL_EDGE_ISECT_EDGE | :heavy_check_mark: | 2353424 | 8656 | 0 | 0 |
+PORTAL_EDGE_ISECT_AT_VERT | :heavy_check_mark: | 2362080 | 8656 | 0 | 0 |
+PORTAL_EDGE_ISECT_HEADER | :heavy_check_mark: | 2370736 | 3696 | 0 | 0 |
+OCCLUSION_MESH_VERTS | :heavy_check_mark: | 2374432 | 5736 | 0 | 0 |
+OCCLUSION_MESH_INDICES | :heavy_check_mark: | 2380168 | 5814 | 0 | 0 |
+CELL_AABB_NODES | :heavy_check_mark: | 2385984 | 604224 | 0 | 0 |
+OBJ_REFS | :heavy_check_mark: | 2990208 | 51226 | 0 | 0 |
+OBJ_REF_BOUNDS | :heavy_check_mark: | 3041436 | 819616 | 0 | 0 |
+LEVEL_INFO | :heavy_check_mark: | 3861052 | 28 | 0 | 0 |
+SHADOW_MESH_OPAQUE_VERTS | :heavy_check_mark: | 3861080 | 968160 | 0 | 0 |
+SHADOW_MESH_ALPHA_VERTS | :heavy_check_mark: | 4829240 | 1100 | 0 | 0 |
+SHADOW_MESH_INDICES | :heavy_check_mark: | 4830340 | 633726 | 0 | 0 |
+SHADOW_MESH_MESHES | :heavy_check_mark: | 5464068 | 192 | 0 | 0 |
 </details>
 
 ### LAGOON
 <details>
   <summary>Click to expand</summary>
 
-| Lump | Header |
-| :--- | :----- |
-ENTITIES | ExternalLumpHeader(offset=8656036, length=395306, version=0, fourCC=0, filename='mp_lagoon.bsp.0000.bsp_lump', filesize=395306)
-PLANES | ExternalLumpHeader(offset=17472, length=780864, version=1, fourCC=0, filename='mp_lagoon.bsp.0001.bsp_lump', filesize=780864)
-TEXDATA | ExternalLumpHeader(offset=2064, length=7524, version=1, fourCC=0, filename='mp_lagoon.bsp.0002.bsp_lump', filesize=7524)
-VERTICES | ExternalLumpHeader(offset=29962684, length=6672792, version=0, fourCC=0, filename='mp_lagoon.bsp.0003.bsp_lump', filesize=6672792)
-VISIBILITY | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-NODES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TEXINFO | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-FACES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_8 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_9 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_10 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_11 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_12 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_13 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-MODELS | ExternalLumpHeader(offset=4909564, length=896, version=0, fourCC=0, filename='mp_lagoon.bsp.000e.bsp_lump', filesize=896)
-UNUSED_16 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_17 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_18 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_19 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_20 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_21 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_22 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_23 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-ENTITY_PARTITIONS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_lagoon.bsp.0018.bsp_lump', filesize=28)
-UNKNOWN_25 | LumpHeader(offset=9051344, length=28, version=0, fourCC=0)
-UNKNOWN_26 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_27 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_28 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PHYS_COLLIDE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_lagoon.bsp.001d.bsp_lump', filesize=4180041)
-VERTEX_NORMALS | ExternalLumpHeader(offset=9051372, length=4180041, version=0, fourCC=0, filename='mp_lagoon.bsp.001e.bsp_lump', filesize=21005268)
-UNKNOWN_31 | LumpHeader(offset=155944760, length=21005268, version=0, fourCC=0)
-UNKNOWN_32 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_33 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_34 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-GAME_LUMP | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_lagoon.bsp.0023.bsp_lump', filesize=1789096)
-LEAF_WATERDATA | ExternalLumpHeader(offset=182637864, length=1789096, version=0, fourCC=0, filename='mp_lagoon.bsp.0024.bsp_lump', filesize=12)
-UNKNOWN_37 | LumpHeader(offset=182582436, length=12, version=1, fourCC=0)
-UNKNOWN_38 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_39 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PAKFILE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_lagoon.bsp.0028.bsp_lump', filesize=860476)
-UNKNOWN_41 | LumpHeader(offset=184426960, length=860476, version=0, fourCC=0)
-CUBEMAPS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_lagoon.bsp.002a.bsp_lump', filesize=16)
-TEXDATA_STRING_DATA | ExternalLumpHeader(offset=182582448, length=16, version=0, fourCC=0, filename='mp_lagoon.bsp.002b.bsp_lump', filesize=7045)
-TEXDATA_STRING_TABLE | ExternalLumpHeader(offset=9588, length=7045, version=0, fourCC=0, filename='mp_lagoon.bsp.002c.bsp_lump', filesize=836)
-UNKNOWN_45 | LumpHeader(offset=16636, length=836, version=0, fourCC=0)
-UNKNOWN_46 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_47 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_48 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_49 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_50 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_51 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_52 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_53 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-WORLDLIGHTS_HDR | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_lagoon.bsp.0036.bsp_lump', filesize=55400)
-UNKNOWN_59 | LumpHeader(offset=182582464, length=55400, version=1, fourCC=0)
-PHYS_LEVEL | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_63 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_64 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_65 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_TRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_lagoon.bsp.0042.bsp_lump', filesize=2531624)
-UNKNOWN_67 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_NODES | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_lagoon.bsp.0044.bsp_lump', filesize=6744960)
-TRICOLL_HEADERS | ExternalLumpHeader(offset=13231416, length=0, version=16, fourCC=0, filename='mp_lagoon.bsp.0045.bsp_lump', filesize=187308)
-PHYSTRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_lagoon.bsp.0046.bsp_lump', filesize=875051)
-VERTS_UNLIT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_lagoon.bsp.0047.bsp_lump', filesize=45720)
-VERTS_LIT_FLAT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_lagoon.bsp.0048.bsp_lump', filesize=1440)
-VERTS_LIT_BUMP | ExternalLumpHeader(offset=13231416, length=2531624, version=2, fourCC=0, filename='mp_lagoon.bsp.0049.bsp_lump', filesize=40434504)
-VERTS_UNLIT_TS | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_BLINN_PHONG | LumpHeader(offset=15763040, length=6744960, version=1, fourCC=0)
-VERTS_RESERVED_5 | LumpHeader(offset=22508000, length=187308, version=1, fourCC=0)
-VERTS_RESERVED_6 | LumpHeader(offset=27558864, length=875051, version=0, fourCC=0)
-VERTS_RESERVED_7 | LumpHeader(offset=36635476, length=45720, version=0, fourCC=0)
-MESH_INDICES | ExternalLumpHeader(offset=36681196, length=1440, version=1, fourCC=0, filename='mp_lagoon.bsp.004f.bsp_lump', filesize=5342652)
-MESHES | ExternalLumpHeader(offset=36682636, length=40434504, version=1, fourCC=0, filename='mp_lagoon.bsp.0050.bsp_lump', filesize=159572)
-MESH_BOUNDS | ExternalLumpHeader(offset=77117140, length=0, version=0, fourCC=0, filename='mp_lagoon.bsp.0051.bsp_lump', filesize=182368)
-MATERIAL_SORT | ExternalLumpHeader(offset=77117140, length=0, version=0, fourCC=0, filename='mp_lagoon.bsp.0052.bsp_lump', filesize=4788)
-LIGHTMAP_HEADERS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_lagoon.bsp.0053.bsp_lump', filesize=64)
-LIGHTMAP_DATA_DXT5 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-CM_GRID | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_lagoon.bsp.0055.bsp_lump', filesize=28)
-CM_GRIDCELLS | ExternalLumpHeader(offset=77117140, length=5342652, version=0, fourCC=0, filename='mp_lagoon.bsp.0056.bsp_lump', filesize=55744)
-CM_GEO_SETS | ExternalLumpHeader(offset=82459792, length=159572, version=0, fourCC=0, filename='mp_lagoon.bsp.0057.bsp_lump', filesize=467208)
-CM_GEO_SET_BOUNDS | ExternalLumpHeader(offset=82619364, length=182368, version=0, fourCC=0, filename='mp_lagoon.bsp.0058.bsp_lump', filesize=934416)
-CM_PRIMS | ExternalLumpHeader(offset=82801732, length=4788, version=0, fourCC=0, filename='mp_lagoon.bsp.0059.bsp_lump', filesize=14256)
-CM_PRIM_BOUNDS | ExternalLumpHeader(offset=82806520, length=64, version=1, fourCC=0, filename='mp_lagoon.bsp.005a.bsp_lump', filesize=57024)
-CM_UNIQUE_CONTENTS | ExternalLumpHeader(offset=131565368, length=0, version=0, fourCC=0, filename='mp_lagoon.bsp.005b.bsp_lump', filesize=92)
-CM_BRUSHES | ExternalLumpHeader(offset=28433916, length=28, version=0, fourCC=0, filename='mp_lagoon.bsp.005c.bsp_lump', filesize=262240)
-CM_BRUSH_SIDE_PLANE_OFFSETS | ExternalLumpHeader(offset=28434036, length=55744, version=0, fourCC=0, filename='mp_lagoon.bsp.005d.bsp_lump', filesize=120956)
-CM_BRUSH_SIDE_PROPS | ExternalLumpHeader(offset=29424196, length=467208, version=0, fourCC=0, filename='mp_lagoon.bsp.005e.bsp_lump', filesize=219296)
-CM_BRUSH_TEX_VECS | ExternalLumpHeader(offset=28489780, length=934416, version=0, fourCC=0, filename='mp_lagoon.bsp.005f.bsp_lump', filesize=3508736)
-TRICOLL_BEVEL_STARTS | ExternalLumpHeader(offset=29948428, length=14256, version=0, fourCC=0, filename='mp_lagoon.bsp.0060.bsp_lump', filesize=1265812)
-TRICOLL_BEVEL_INDICES | ExternalLumpHeader(offset=29891404, length=57024, version=0, fourCC=0, filename='mp_lagoon.bsp.0061.bsp_lump', filesize=3597744)
-LIGHTMAP_DATA_SKY | ExternalLumpHeader(offset=28433944, length=92, version=0, fourCC=0, filename='mp_lagoon.bsp.0062.bsp_lump', filesize=48758784)
-CSM_AABB_NODES | ExternalLumpHeader(offset=798336, length=262240, version=0, fourCC=0, filename='mp_lagoon.bsp.0063.bsp_lump', filesize=162112)
-CSM_OBJ_REFS | ExternalLumpHeader(offset=1060576, length=120956, version=0, fourCC=0, filename='mp_lagoon.bsp.0064.bsp_lump', filesize=13186)
-LIGHTPROBES | ExternalLumpHeader(offset=1181532, length=219296, version=0, fourCC=0, filename='mp_lagoon.bsp.0065.bsp_lump', filesize=2933568)
-STATIC_PROP_LIGHTPROBE_INDEX | ExternalLumpHeader(offset=1400828, length=3508736, version=0, fourCC=0, filename='mp_lagoon.bsp.0066.bsp_lump', filesize=80256)
-LIGHTPROBE_TREE | ExternalLumpHeader(offset=22695308, length=1265812, version=0, fourCC=0, filename='mp_lagoon.bsp.0067.bsp_lump', filesize=538536)
-LIGHTPROBE_REFS | ExternalLumpHeader(offset=23961120, length=3597744, version=0, fourCC=0, filename='mp_lagoon.bsp.0068.bsp_lump', filesize=2080048)
-LIGHTMAP_DATA_REAL_TIME_LIGHTS | ExternalLumpHeader(offset=82806584, length=48758784, version=0, fourCC=0, filename='mp_lagoon.bsp.0069.bsp_lump', filesize=24379392)
-CELL_BSP_NODES | ExternalLumpHeader(offset=8480736, length=162112, version=0, fourCC=0, filename='mp_lagoon.bsp.006a.bsp_lump', filesize=952)
-CELLS | ExternalLumpHeader(offset=8642848, length=13186, version=0, fourCC=0, filename='mp_lagoon.bsp.006b.bsp_lump', filesize=448)
-PORTALS | ExternalLumpHeader(offset=179568612, length=2933568, version=0, fourCC=0, filename='mp_lagoon.bsp.006c.bsp_lump', filesize=5292)
-PORTAL_VERTS | ExternalLumpHeader(offset=182502180, length=80256, version=0, fourCC=0, filename='mp_lagoon.bsp.006d.bsp_lump', filesize=3960)
-PORTAL_EDGES | ExternalLumpHeader(offset=176950028, length=538536, version=0, fourCC=0, filename='mp_lagoon.bsp.006e.bsp_lump', filesize=900)
-PORTAL_VERT_EDGES | ExternalLumpHeader(offset=177488564, length=2080048, version=0, fourCC=0, filename='mp_lagoon.bsp.006f.bsp_lump', filesize=5280)
-PORTAL_VERT_REFS | ExternalLumpHeader(offset=131565368, length=24379392, version=0, fourCC=0, filename='mp_lagoon.bsp.0070.bsp_lump', filesize=2152)
-PORTAL_EDGE_REFS | ExternalLumpHeader(offset=4910460, length=952, version=0, fourCC=0, filename='mp_lagoon.bsp.0071.bsp_lump', filesize=2152)
-PORTAL_EDGE_ISECT_EDGE | ExternalLumpHeader(offset=4911412, length=448, version=0, fourCC=0, filename='mp_lagoon.bsp.0072.bsp_lump', filesize=4400)
-PORTAL_EDGE_ISECT_AT_VERT | ExternalLumpHeader(offset=4911860, length=5292, version=0, fourCC=0, filename='mp_lagoon.bsp.0073.bsp_lump', filesize=4400)
-PORTAL_EDGE_ISECT_HEADER | ExternalLumpHeader(offset=4917152, length=3960, version=0, fourCC=0, filename='mp_lagoon.bsp.0074.bsp_lump', filesize=1800)
-OCCLUSION_MESH_VERTS | ExternalLumpHeader(offset=4921112, length=900, version=0, fourCC=0, filename='mp_lagoon.bsp.0075.bsp_lump', filesize=1284)
-OCCLUSION_MESH_INDICES | ExternalLumpHeader(offset=4922012, length=5280, version=0, fourCC=0, filename='mp_lagoon.bsp.0076.bsp_lump', filesize=972)
-CELL_AABB_NODES | ExternalLumpHeader(offset=4927292, length=2152, version=0, fourCC=0, filename='mp_lagoon.bsp.0077.bsp_lump', filesize=334560)
-OBJ_REFS | ExternalLumpHeader(offset=4929444, length=2152, version=0, fourCC=0, filename='mp_lagoon.bsp.0078.bsp_lump', filesize=59882)
-OBJ_REF_BOUNDS | ExternalLumpHeader(offset=4931596, length=4400, version=0, fourCC=0, filename='mp_lagoon.bsp.0079.bsp_lump', filesize=958112)
-UNKNOWN_122 | LumpHeader(offset=4935996, length=4400, version=0, fourCC=0)
-LEVEL_INFO | ExternalLumpHeader(offset=4940396, length=1800, version=0, fourCC=0, filename='mp_lagoon.bsp.007b.bsp_lump', filesize=28)
-SHADOW_MESH_OPAQUE_VERTS | ExternalLumpHeader(offset=4942196, length=1284, version=0, fourCC=0, filename='mp_lagoon.bsp.007c.bsp_lump', filesize=1356684)
-SHADOW_MESH_ALPHA_VERTS | ExternalLumpHeader(offset=4943480, length=972, version=0, fourCC=0, filename='mp_lagoon.bsp.007d.bsp_lump', filesize=29380)
-SHADOW_MESH_INDICES | ExternalLumpHeader(offset=4944452, length=334560, version=0, fourCC=0, filename='mp_lagoon.bsp.007e.bsp_lump', filesize=797394)
-SHADOW_MESH_MESHES | ExternalLumpHeader(offset=5279012, length=59882, version=0, fourCC=0, filename='mp_lagoon.bsp.007f.bsp_lump', filesize=240)
-ENTITIES_env | ENTITIES01
-ENTITIES_fx | ENTITIES01
-ENTITIES_script | ENTITIES01
-ENTITIES_snd | ENTITIES01
-ENTITIES_spawn | ENTITIES01
+| Lump | External | Offset | Size | Version | FourCC |
+| :--- | :------- | :----- | :--- | :------ | :----- |
+ENTITIES | :heavy_check_mark: | 8656036 | 395306 | 0 | 0 |
+PLANES | :heavy_check_mark: | 17472 | 780864 | 1 | 0 |
+TEXDATA | :heavy_check_mark: | 2064 | 7524 | 1 | 0 |
+VERTICES | :heavy_check_mark: | 29962684 | 6672792 | 0 | 0 |
+MODELS | :heavy_check_mark: | 4909564 | 896 | 0 | 0 |
+ENTITY_PARTITIONS | :heavy_check_mark: | 9051344 | 28 | 0 | 0 |
+PHYS_COLLIDE | :heavy_check_mark: | 9051372 | 4180041 | 0 | 0 |
+VERTEX_NORMALS | :heavy_check_mark: | 155944760 | 21005268 | 0 | 0 |
+GAME_LUMP | :heavy_check_mark: | 182637864 | 1789096 | 0 | 0 |
+LEAF_WATERDATA | :heavy_check_mark: | 182582436 | 12 | 1 | 0 |
+PAKFILE | :heavy_check_mark: | 184426960 | 860476 | 0 | 0 |
+CUBEMAPS | :heavy_check_mark: | 182582448 | 16 | 0 | 0 |
+TEXDATA_STRING_DATA | :heavy_check_mark: | 9588 | 7045 | 0 | 0 |
+TEXDATA_STRING_TABLE | :heavy_check_mark: | 16636 | 836 | 0 | 0 |
+WORLDLIGHTS | :heavy_check_mark: | 182582464 | 55400 | 1 | 0 |
+PHYS_LEVEL | :x: | 13231416 | 0 | 16 | 0 |
+TRICOLL_TRIS | :heavy_check_mark: | 13231416 | 2531624 | 2 | 0 |
+TRICOLL_NODES | :heavy_check_mark: | 15763040 | 6744960 | 1 | 0 |
+TRICOLL_HEADERS | :heavy_check_mark: | 22508000 | 187308 | 1 | 0 |
+PHYSTRIS | :heavy_check_mark: | 27558864 | 875051 | 0 | 0 |
+VERTS_UNLIT | :heavy_check_mark: | 36635476 | 45720 | 0 | 0 |
+VERTS_LIT_FLAT | :heavy_check_mark: | 36681196 | 1440 | 1 | 0 |
+VERTS_LIT_BUMP | :heavy_check_mark: | 36682636 | 40434504 | 1 | 0 |
+VERTS_UNLIT_TS | :x: | 77117140 | 0 | 0 | 0 |
+VERTS_RESERVED_4 | :x: | 77117140 | 0 | 0 | 0 |
+MESH_INDICES | :heavy_check_mark: | 77117140 | 5342652 | 0 | 0 |
+MESHES | :heavy_check_mark: | 82459792 | 159572 | 0 | 0 |
+MESH_BOUNDS | :heavy_check_mark: | 82619364 | 182368 | 0 | 0 |
+MATERIAL_SORT | :heavy_check_mark: | 82801732 | 4788 | 0 | 0 |
+LIGHTMAP_HEADERS | :heavy_check_mark: | 82806520 | 64 | 1 | 0 |
+LIGHTMAP_DATA_DXT5 | :x: | 131565368 | 0 | 0 | 0 |
+CM_GRID | :heavy_check_mark: | 28433916 | 28 | 0 | 0 |
+CM_GRIDCELLS | :heavy_check_mark: | 28434036 | 55744 | 0 | 0 |
+CM_GEO_SETS | :heavy_check_mark: | 29424196 | 467208 | 0 | 0 |
+CM_GEO_SET_BOUNDS | :heavy_check_mark: | 28489780 | 934416 | 0 | 0 |
+CM_PRIMS | :heavy_check_mark: | 29948428 | 14256 | 0 | 0 |
+CM_PRIM_BOUNDS | :heavy_check_mark: | 29891404 | 57024 | 0 | 0 |
+CM_UNIQUE_CONTENTS | :heavy_check_mark: | 28433944 | 92 | 0 | 0 |
+CM_BRUSHES | :heavy_check_mark: | 798336 | 262240 | 0 | 0 |
+CM_BRUSH_SIDE_PLANE_OFFSETS | :heavy_check_mark: | 1060576 | 120956 | 0 | 0 |
+CM_BRUSH_SIDE_PROPS | :heavy_check_mark: | 1181532 | 219296 | 0 | 0 |
+CM_BRUSH_TEX_VECS | :heavy_check_mark: | 1400828 | 3508736 | 0 | 0 |
+TRICOLL_BEVEL_STARTS | :heavy_check_mark: | 22695308 | 1265812 | 0 | 0 |
+TRICOLL_BEVEL_INDICES | :heavy_check_mark: | 23961120 | 3597744 | 0 | 0 |
+LIGHTMAP_DATA_SKY | :heavy_check_mark: | 82806584 | 48758784 | 0 | 0 |
+CSM_AABB_NODES | :heavy_check_mark: | 8480736 | 162112 | 0 | 0 |
+CSM_OBJ_REFS | :heavy_check_mark: | 8642848 | 13186 | 0 | 0 |
+LIGHTPROBES | :heavy_check_mark: | 179568612 | 2933568 | 0 | 0 |
+STATIC_PROP_LIGHTPROBE_INDEX | :heavy_check_mark: | 182502180 | 80256 | 0 | 0 |
+LIGHTPROBE_TREE | :heavy_check_mark: | 176950028 | 538536 | 0 | 0 |
+LIGHTPROBE_REFS | :heavy_check_mark: | 177488564 | 2080048 | 0 | 0 |
+LIGHTMAP_DATA_REAL_TIME_LIGHTS | :heavy_check_mark: | 131565368 | 24379392 | 0 | 0 |
+CELL_BSP_NODES | :heavy_check_mark: | 4910460 | 952 | 0 | 0 |
+CELLS | :heavy_check_mark: | 4911412 | 448 | 0 | 0 |
+PORTALS | :heavy_check_mark: | 4911860 | 5292 | 0 | 0 |
+PORTAL_VERTS | :heavy_check_mark: | 4917152 | 3960 | 0 | 0 |
+PORTAL_EDGES | :heavy_check_mark: | 4921112 | 900 | 0 | 0 |
+PORTAL_VERT_EDGES | :heavy_check_mark: | 4922012 | 5280 | 0 | 0 |
+PORTAL_VERT_REFS | :heavy_check_mark: | 4927292 | 2152 | 0 | 0 |
+PORTAL_EDGE_REFS | :heavy_check_mark: | 4929444 | 2152 | 0 | 0 |
+PORTAL_EDGE_ISECT_EDGE | :heavy_check_mark: | 4931596 | 4400 | 0 | 0 |
+PORTAL_EDGE_ISECT_AT_VERT | :heavy_check_mark: | 4935996 | 4400 | 0 | 0 |
+PORTAL_EDGE_ISECT_HEADER | :heavy_check_mark: | 4940396 | 1800 | 0 | 0 |
+OCCLUSION_MESH_VERTS | :heavy_check_mark: | 4942196 | 1284 | 0 | 0 |
+OCCLUSION_MESH_INDICES | :heavy_check_mark: | 4943480 | 972 | 0 | 0 |
+CELL_AABB_NODES | :heavy_check_mark: | 4944452 | 334560 | 0 | 0 |
+OBJ_REFS | :heavy_check_mark: | 5279012 | 59882 | 0 | 0 |
+OBJ_REF_BOUNDS | :heavy_check_mark: | 5338896 | 958112 | 0 | 0 |
+LEVEL_INFO | :heavy_check_mark: | 6297008 | 28 | 0 | 0 |
+SHADOW_MESH_OPAQUE_VERTS | :heavy_check_mark: | 6297036 | 1356684 | 0 | 0 |
+SHADOW_MESH_ALPHA_VERTS | :heavy_check_mark: | 7653720 | 29380 | 0 | 0 |
+SHADOW_MESH_INDICES | :heavy_check_mark: | 7683100 | 797394 | 0 | 0 |
+SHADOW_MESH_MESHES | :heavy_check_mark: | 8480496 | 240 | 0 | 0 |
 </details>
 
 ### NEXUS
 <details>
   <summary>Click to expand</summary>
 
-| Lump | Header |
-| :--- | :----- |
-ENTITIES | ExternalLumpHeader(offset=15567404, length=255745, version=0, fourCC=0, filename='mp_nexus.bsp.0000.bsp_lump', filesize=255745)
-PLANES | ExternalLumpHeader(offset=32556, length=525840, version=1, fourCC=0, filename='mp_nexus.bsp.0001.bsp_lump', filesize=525840)
-TEXDATA | ExternalLumpHeader(offset=2064, length=14688, version=1, fourCC=0, filename='mp_nexus.bsp.0002.bsp_lump', filesize=14688)
-VERTICES | ExternalLumpHeader(offset=36453620, length=4846908, version=0, fourCC=0, filename='mp_nexus.bsp.0003.bsp_lump', filesize=4846908)
-VISIBILITY | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-NODES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TEXINFO | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-FACES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_8 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_9 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_10 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_11 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_12 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_13 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-MODELS | ExternalLumpHeader(offset=9276792, length=1504, version=0, fourCC=0, filename='mp_nexus.bsp.000e.bsp_lump', filesize=1504)
-UNUSED_16 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_17 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_18 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_19 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_20 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_21 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_22 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_23 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-ENTITY_PARTITIONS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_nexus.bsp.0018.bsp_lump', filesize=28)
-UNKNOWN_25 | LumpHeader(offset=15823152, length=28, version=0, fourCC=0)
-UNKNOWN_26 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_27 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_28 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PHYS_COLLIDE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_nexus.bsp.001d.bsp_lump', filesize=10299472)
-VERTEX_NORMALS | ExternalLumpHeader(offset=15823180, length=10299472, version=0, fourCC=0, filename='mp_nexus.bsp.001e.bsp_lump', filesize=8376768)
-UNKNOWN_31 | LumpHeader(offset=129516880, length=8376768, version=0, fourCC=0)
-UNKNOWN_32 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_33 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_34 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-GAME_LUMP | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_nexus.bsp.0023.bsp_lump', filesize=3094764)
-LEAF_WATERDATA | LumpHeader(offset=141806176, length=3094764, version=0, fourCC=0)
-UNKNOWN_37 | LumpHeader(offset=141753260, length=0, version=1, fourCC=0)
-UNKNOWN_38 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_39 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PAKFILE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_nexus.bsp.0028.bsp_lump', filesize=1281438)
-UNKNOWN_41 | LumpHeader(offset=144900940, length=1281438, version=0, fourCC=0)
-CUBEMAPS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_nexus.bsp.002a.bsp_lump', filesize=16)
-TEXDATA_STRING_DATA | ExternalLumpHeader(offset=141753260, length=16, version=0, fourCC=0, filename='mp_nexus.bsp.002b.bsp_lump', filesize=14169)
-TEXDATA_STRING_TABLE | ExternalLumpHeader(offset=16752, length=14169, version=0, fourCC=0, filename='mp_nexus.bsp.002c.bsp_lump', filesize=1632)
-UNKNOWN_45 | LumpHeader(offset=30924, length=1632, version=0, fourCC=0)
-UNKNOWN_46 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_47 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_48 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_49 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_50 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_51 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_52 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_53 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-WORLDLIGHTS_HDR | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_nexus.bsp.0036.bsp_lump', filesize=52900)
-UNKNOWN_59 | LumpHeader(offset=141753276, length=52900, version=1, fourCC=0)
-PHYS_LEVEL | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_63 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_64 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_65 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_TRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_nexus.bsp.0042.bsp_lump', filesize=1434052)
-UNKNOWN_67 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_NODES | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_nexus.bsp.0044.bsp_lump', filesize=3823744)
-TRICOLL_HEADERS | ExternalLumpHeader(offset=26122652, length=0, version=16, fourCC=0, filename='mp_nexus.bsp.0045.bsp_lump', filesize=98824)
-PHYSTRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_nexus.bsp.0046.bsp_lump', filesize=811106)
-VERTS_UNLIT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_nexus.bsp.0047.bsp_lump', filesize=34280)
-VERTS_LIT_FLAT | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_LIT_BUMP | ExternalLumpHeader(offset=26122652, length=1434052, version=2, fourCC=0, filename='mp_nexus.bsp.0049.bsp_lump', filesize=34431892)
-VERTS_UNLIT_TS | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_BLINN_PHONG | LumpHeader(offset=27556704, length=3823744, version=1, fourCC=0)
-VERTS_RESERVED_5 | LumpHeader(offset=31380448, length=98824, version=1, fourCC=0)
-VERTS_RESERVED_6 | LumpHeader(offset=34154748, length=811106, version=0, fourCC=0)
-VERTS_RESERVED_7 | LumpHeader(offset=41300528, length=34280, version=0, fourCC=0)
-MESH_INDICES | ExternalLumpHeader(offset=41334808, length=0, version=1, fourCC=0, filename='mp_nexus.bsp.004f.bsp_lump', filesize=3664512)
-MESHES | ExternalLumpHeader(offset=41334808, length=34431892, version=1, fourCC=0, filename='mp_nexus.bsp.0050.bsp_lump', filesize=247744)
-MESH_BOUNDS | ExternalLumpHeader(offset=75766700, length=0, version=0, fourCC=0, filename='mp_nexus.bsp.0051.bsp_lump', filesize=283136)
-MATERIAL_SORT | ExternalLumpHeader(offset=75766700, length=0, version=0, fourCC=0, filename='mp_nexus.bsp.0052.bsp_lump', filesize=9516)
-LIGHTMAP_HEADERS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_nexus.bsp.0053.bsp_lump', filesize=56)
-LIGHTMAP_DATA_DXT5 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-CM_GRID | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_nexus.bsp.0055.bsp_lump', filesize=28)
-CM_GRIDCELLS | ExternalLumpHeader(offset=75766700, length=3664512, version=0, fourCC=0, filename='mp_nexus.bsp.0056.bsp_lump', filesize=32392)
-CM_GEO_SETS | ExternalLumpHeader(offset=79431212, length=247744, version=0, fourCC=0, filename='mp_nexus.bsp.0057.bsp_lump', filesize=403624)
-CM_GEO_SET_BOUNDS | ExternalLumpHeader(offset=79678956, length=283136, version=0, fourCC=0, filename='mp_nexus.bsp.0058.bsp_lump', filesize=807248)
-CM_PRIMS | ExternalLumpHeader(offset=79962092, length=9516, version=0, fourCC=0, filename='mp_nexus.bsp.0059.bsp_lump', filesize=48880)
-CM_PRIM_BOUNDS | ExternalLumpHeader(offset=79971608, length=56, version=1, fourCC=0, filename='mp_nexus.bsp.005a.bsp_lump', filesize=195520)
-CM_UNIQUE_CONTENTS | ExternalLumpHeader(offset=113001808, length=0, version=0, fourCC=0, filename='mp_nexus.bsp.005b.bsp_lump', filesize=72)
-CM_BRUSHES | ExternalLumpHeader(offset=34965856, length=28, version=0, fourCC=0, filename='mp_nexus.bsp.005c.bsp_lump', filesize=866336)
-CM_BRUSH_SIDE_PLANE_OFFSETS | ExternalLumpHeader(offset=34965956, length=32392, version=0, fourCC=0, filename='mp_nexus.bsp.005d.bsp_lump', filesize=129398)
-CM_BRUSH_SIDE_PROPS | ExternalLumpHeader(offset=35805596, length=403624, version=0, fourCC=0, filename='mp_nexus.bsp.005e.bsp_lump', filesize=454274)
-CM_BRUSH_TEX_VECS | ExternalLumpHeader(offset=34998348, length=807248, version=0, fourCC=0, filename='mp_nexus.bsp.005f.bsp_lump', filesize=7268384)
-TRICOLL_BEVEL_STARTS | ExternalLumpHeader(offset=36404740, length=48880, version=0, fourCC=0, filename='mp_nexus.bsp.0060.bsp_lump', filesize=717026)
-TRICOLL_BEVEL_INDICES | ExternalLumpHeader(offset=36209220, length=195520, version=0, fourCC=0, filename='mp_nexus.bsp.0061.bsp_lump', filesize=1958448)
-LIGHTMAP_DATA_SKY | ExternalLumpHeader(offset=34965884, length=72, version=0, fourCC=0, filename='mp_nexus.bsp.0062.bsp_lump', filesize=33030144)
-CSM_AABB_NODES | ExternalLumpHeader(offset=558396, length=866336, version=0, fourCC=0, filename='mp_nexus.bsp.0063.bsp_lump', filesize=271264)
-CSM_OBJ_REFS | ExternalLumpHeader(offset=1424732, length=129398, version=0, fourCC=0, filename='mp_nexus.bsp.0064.bsp_lump', filesize=25274)
-LIGHTPROBES | ExternalLumpHeader(offset=1554132, length=454274, version=0, fourCC=0, filename='mp_nexus.bsp.0065.bsp_lump', filesize=2597136)
-STATIC_PROP_LIGHTPROBE_INDEX | ExternalLumpHeader(offset=2008408, length=7268384, version=0, fourCC=0, filename='mp_nexus.bsp.0066.bsp_lump', filesize=142388)
-LIGHTPROBE_TREE | ExternalLumpHeader(offset=31479272, length=717026, version=0, fourCC=0, filename='mp_nexus.bsp.0067.bsp_lump', filesize=237832)
-LIGHTPROBE_REFS | ExternalLumpHeader(offset=32196300, length=1958448, version=0, fourCC=0, filename='mp_nexus.bsp.0068.bsp_lump', filesize=882256)
-LIGHTMAP_DATA_REAL_TIME_LIGHTS | ExternalLumpHeader(offset=79971664, length=33030144, version=0, fourCC=0, filename='mp_nexus.bsp.0069.bsp_lump', filesize=16515072)
-CELL_BSP_NODES | ExternalLumpHeader(offset=15270864, length=271264, version=0, fourCC=0, filename='mp_nexus.bsp.006a.bsp_lump', filesize=11000)
-CELLS | ExternalLumpHeader(offset=15542128, length=25274, version=0, fourCC=0, filename='mp_nexus.bsp.006b.bsp_lump', filesize=2568)
-PORTALS | ExternalLumpHeader(offset=139013736, length=2597136, version=0, fourCC=0, filename='mp_nexus.bsp.006c.bsp_lump', filesize=31248)
-PORTAL_VERTS | ExternalLumpHeader(offset=141610872, length=142388, version=0, fourCC=0, filename='mp_nexus.bsp.006d.bsp_lump', filesize=25140)
-PORTAL_EDGES | ExternalLumpHeader(offset=137893648, length=237832, version=0, fourCC=0, filename='mp_nexus.bsp.006e.bsp_lump', filesize=5876)
-PORTAL_VERT_EDGES | ExternalLumpHeader(offset=138131480, length=882256, version=0, fourCC=0, filename='mp_nexus.bsp.006f.bsp_lump', filesize=33520)
-PORTAL_VERT_REFS | ExternalLumpHeader(offset=113001808, length=16515072, version=0, fourCC=0, filename='mp_nexus.bsp.0070.bsp_lump', filesize=10718)
-PORTAL_EDGE_REFS | ExternalLumpHeader(offset=9278296, length=11000, version=0, fourCC=0, filename='mp_nexus.bsp.0071.bsp_lump', filesize=10718)
-PORTAL_EDGE_ISECT_EDGE | ExternalLumpHeader(offset=9289296, length=2568, version=0, fourCC=0, filename='mp_nexus.bsp.0072.bsp_lump', filesize=27952)
-PORTAL_EDGE_ISECT_AT_VERT | ExternalLumpHeader(offset=9291864, length=31248, version=0, fourCC=0, filename='mp_nexus.bsp.0073.bsp_lump', filesize=27952)
-PORTAL_EDGE_ISECT_HEADER | ExternalLumpHeader(offset=9323112, length=25140, version=0, fourCC=0, filename='mp_nexus.bsp.0074.bsp_lump', filesize=11752)
-OCCLUSION_MESH_VERTS | ExternalLumpHeader(offset=9348252, length=5876, version=0, fourCC=0, filename='mp_nexus.bsp.0075.bsp_lump', filesize=13188)
-OCCLUSION_MESH_INDICES | ExternalLumpHeader(offset=9354128, length=33520, version=0, fourCC=0, filename='mp_nexus.bsp.0076.bsp_lump', filesize=26736)
-CELL_AABB_NODES | ExternalLumpHeader(offset=9387648, length=10718, version=0, fourCC=0, filename='mp_nexus.bsp.0077.bsp_lump', filesize=923744)
-OBJ_REFS | ExternalLumpHeader(offset=9398368, length=10718, version=0, fourCC=0, filename='mp_nexus.bsp.0078.bsp_lump', filesize=109830)
-OBJ_REF_BOUNDS | ExternalLumpHeader(offset=9409088, length=27952, version=0, fourCC=0, filename='mp_nexus.bsp.0079.bsp_lump', filesize=1757280)
-UNKNOWN_122 | LumpHeader(offset=9437040, length=27952, version=0, fourCC=0)
-LEVEL_INFO | ExternalLumpHeader(offset=9464992, length=11752, version=0, fourCC=0, filename='mp_nexus.bsp.007b.bsp_lump', filesize=28)
-SHADOW_MESH_OPAQUE_VERTS | ExternalLumpHeader(offset=9476744, length=13188, version=0, fourCC=0, filename='mp_nexus.bsp.007c.bsp_lump', filesize=1771464)
-SHADOW_MESH_ALPHA_VERTS | ExternalLumpHeader(offset=9489932, length=26736, version=0, fourCC=0, filename='mp_nexus.bsp.007d.bsp_lump', filesize=36300)
-SHADOW_MESH_INDICES | ExternalLumpHeader(offset=9516668, length=923744, version=0, fourCC=0, filename='mp_nexus.bsp.007e.bsp_lump', filesize=1155330)
-SHADOW_MESH_MESHES | ExternalLumpHeader(offset=10440412, length=109830, version=0, fourCC=0, filename='mp_nexus.bsp.007f.bsp_lump', filesize=216)
-ENTITIES_env | ENTITIES01
-ENTITIES_fx | ENTITIES01
-ENTITIES_script | ENTITIES01
-ENTITIES_snd | ENTITIES01
-ENTITIES_spawn | ENTITIES01
+| Lump | External | Offset | Size | Version | FourCC |
+| :--- | :------- | :----- | :--- | :------ | :----- |
+ENTITIES | :heavy_check_mark: | 15567404 | 255745 | 0 | 0 |
+PLANES | :heavy_check_mark: | 32556 | 525840 | 1 | 0 |
+TEXDATA | :heavy_check_mark: | 2064 | 14688 | 1 | 0 |
+VERTICES | :heavy_check_mark: | 36453620 | 4846908 | 0 | 0 |
+MODELS | :heavy_check_mark: | 9276792 | 1504 | 0 | 0 |
+ENTITY_PARTITIONS | :heavy_check_mark: | 15823152 | 28 | 0 | 0 |
+PHYS_COLLIDE | :heavy_check_mark: | 15823180 | 10299472 | 0 | 0 |
+VERTEX_NORMALS | :heavy_check_mark: | 129516880 | 8376768 | 0 | 0 |
+GAME_LUMP | :heavy_check_mark: | 141806176 | 3094764 | 0 | 0 |
+LEAF_WATERDATA | :x: | 141753260 | 0 | 1 | 0 |
+PAKFILE | :heavy_check_mark: | 144900940 | 1281438 | 0 | 0 |
+CUBEMAPS | :heavy_check_mark: | 141753260 | 16 | 0 | 0 |
+TEXDATA_STRING_DATA | :heavy_check_mark: | 16752 | 14169 | 0 | 0 |
+TEXDATA_STRING_TABLE | :heavy_check_mark: | 30924 | 1632 | 0 | 0 |
+WORLDLIGHTS | :heavy_check_mark: | 141753276 | 52900 | 1 | 0 |
+PHYS_LEVEL | :x: | 26122652 | 0 | 16 | 0 |
+TRICOLL_TRIS | :heavy_check_mark: | 26122652 | 1434052 | 2 | 0 |
+TRICOLL_NODES | :heavy_check_mark: | 27556704 | 3823744 | 1 | 0 |
+TRICOLL_HEADERS | :heavy_check_mark: | 31380448 | 98824 | 1 | 0 |
+PHYSTRIS | :heavy_check_mark: | 34154748 | 811106 | 0 | 0 |
+VERTS_UNLIT | :heavy_check_mark: | 41300528 | 34280 | 0 | 0 |
+VERTS_LIT_FLAT | :x: | 41334808 | 0 | 1 | 0 |
+VERTS_LIT_BUMP | :heavy_check_mark: | 41334808 | 34431892 | 1 | 0 |
+VERTS_UNLIT_TS | :x: | 75766700 | 0 | 0 | 0 |
+VERTS_RESERVED_4 | :x: | 75766700 | 0 | 0 | 0 |
+MESH_INDICES | :heavy_check_mark: | 75766700 | 3664512 | 0 | 0 |
+MESHES | :heavy_check_mark: | 79431212 | 247744 | 0 | 0 |
+MESH_BOUNDS | :heavy_check_mark: | 79678956 | 283136 | 0 | 0 |
+MATERIAL_SORT | :heavy_check_mark: | 79962092 | 9516 | 0 | 0 |
+LIGHTMAP_HEADERS | :heavy_check_mark: | 79971608 | 56 | 1 | 0 |
+LIGHTMAP_DATA_DXT5 | :x: | 113001808 | 0 | 0 | 0 |
+CM_GRID | :heavy_check_mark: | 34965856 | 28 | 0 | 0 |
+CM_GRIDCELLS | :heavy_check_mark: | 34965956 | 32392 | 0 | 0 |
+CM_GEO_SETS | :heavy_check_mark: | 35805596 | 403624 | 0 | 0 |
+CM_GEO_SET_BOUNDS | :heavy_check_mark: | 34998348 | 807248 | 0 | 0 |
+CM_PRIMS | :heavy_check_mark: | 36404740 | 48880 | 0 | 0 |
+CM_PRIM_BOUNDS | :heavy_check_mark: | 36209220 | 195520 | 0 | 0 |
+CM_UNIQUE_CONTENTS | :heavy_check_mark: | 34965884 | 72 | 0 | 0 |
+CM_BRUSHES | :heavy_check_mark: | 558396 | 866336 | 0 | 0 |
+CM_BRUSH_SIDE_PLANE_OFFSETS | :heavy_check_mark: | 1424732 | 129398 | 0 | 0 |
+CM_BRUSH_SIDE_PROPS | :heavy_check_mark: | 1554132 | 454274 | 0 | 0 |
+CM_BRUSH_TEX_VECS | :heavy_check_mark: | 2008408 | 7268384 | 0 | 0 |
+TRICOLL_BEVEL_STARTS | :heavy_check_mark: | 31479272 | 717026 | 0 | 0 |
+TRICOLL_BEVEL_INDICES | :heavy_check_mark: | 32196300 | 1958448 | 0 | 0 |
+LIGHTMAP_DATA_SKY | :heavy_check_mark: | 79971664 | 33030144 | 0 | 0 |
+CSM_AABB_NODES | :heavy_check_mark: | 15270864 | 271264 | 0 | 0 |
+CSM_OBJ_REFS | :heavy_check_mark: | 15542128 | 25274 | 0 | 0 |
+LIGHTPROBES | :heavy_check_mark: | 139013736 | 2597136 | 0 | 0 |
+STATIC_PROP_LIGHTPROBE_INDEX | :heavy_check_mark: | 141610872 | 142388 | 0 | 0 |
+LIGHTPROBE_TREE | :heavy_check_mark: | 137893648 | 237832 | 0 | 0 |
+LIGHTPROBE_REFS | :heavy_check_mark: | 138131480 | 882256 | 0 | 0 |
+LIGHTMAP_DATA_REAL_TIME_LIGHTS | :heavy_check_mark: | 113001808 | 16515072 | 0 | 0 |
+CELL_BSP_NODES | :heavy_check_mark: | 9278296 | 11000 | 0 | 0 |
+CELLS | :heavy_check_mark: | 9289296 | 2568 | 0 | 0 |
+PORTALS | :heavy_check_mark: | 9291864 | 31248 | 0 | 0 |
+PORTAL_VERTS | :heavy_check_mark: | 9323112 | 25140 | 0 | 0 |
+PORTAL_EDGES | :heavy_check_mark: | 9348252 | 5876 | 0 | 0 |
+PORTAL_VERT_EDGES | :heavy_check_mark: | 9354128 | 33520 | 0 | 0 |
+PORTAL_VERT_REFS | :heavy_check_mark: | 9387648 | 10718 | 0 | 0 |
+PORTAL_EDGE_REFS | :heavy_check_mark: | 9398368 | 10718 | 0 | 0 |
+PORTAL_EDGE_ISECT_EDGE | :heavy_check_mark: | 9409088 | 27952 | 0 | 0 |
+PORTAL_EDGE_ISECT_AT_VERT | :heavy_check_mark: | 9437040 | 27952 | 0 | 0 |
+PORTAL_EDGE_ISECT_HEADER | :heavy_check_mark: | 9464992 | 11752 | 0 | 0 |
+OCCLUSION_MESH_VERTS | :heavy_check_mark: | 9476744 | 13188 | 0 | 0 |
+OCCLUSION_MESH_INDICES | :heavy_check_mark: | 9489932 | 26736 | 0 | 0 |
+CELL_AABB_NODES | :heavy_check_mark: | 9516668 | 923744 | 0 | 0 |
+OBJ_REFS | :heavy_check_mark: | 10440412 | 109830 | 0 | 0 |
+OBJ_REF_BOUNDS | :heavy_check_mark: | 10550244 | 1757280 | 0 | 0 |
+LEVEL_INFO | :heavy_check_mark: | 12307524 | 28 | 0 | 0 |
+SHADOW_MESH_OPAQUE_VERTS | :heavy_check_mark: | 12307552 | 1771464 | 0 | 0 |
+SHADOW_MESH_ALPHA_VERTS | :heavy_check_mark: | 14079016 | 36300 | 0 | 0 |
+SHADOW_MESH_INDICES | :heavy_check_mark: | 14115316 | 1155330 | 0 | 0 |
+SHADOW_MESH_MESHES | :heavy_check_mark: | 15270648 | 216 | 0 | 0 |
 </details>
 
 ### NPE
 <details>
   <summary>Click to expand</summary>
 
-| Lump | Header |
-| :--- | :----- |
-ENTITIES | ExternalLumpHeader(offset=5410680, length=299115, version=0, fourCC=0, filename='mp_npe.bsp.0000.bsp_lump', filesize=299115)
-PLANES | ExternalLumpHeader(offset=16188, length=294144, version=1, fourCC=0, filename='mp_npe.bsp.0001.bsp_lump', filesize=294144)
-TEXDATA | ExternalLumpHeader(offset=2064, length=6768, version=1, fourCC=0, filename='mp_npe.bsp.0002.bsp_lump', filesize=6768)
-VERTICES | ExternalLumpHeader(offset=21579504, length=4056732, version=0, fourCC=0, filename='mp_npe.bsp.0003.bsp_lump', filesize=4056732)
-VISIBILITY | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-NODES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TEXINFO | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-FACES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_8 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_9 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_10 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_11 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_12 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_13 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-MODELS | ExternalLumpHeader(offset=4245804, length=4416, version=0, fourCC=0, filename='mp_npe.bsp.000e.bsp_lump', filesize=4416)
-UNUSED_16 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_17 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_18 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_19 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_20 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_21 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_22 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_23 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-ENTITY_PARTITIONS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_npe.bsp.0018.bsp_lump', filesize=28)
-UNKNOWN_25 | LumpHeader(offset=5709796, length=28, version=0, fourCC=0)
-UNKNOWN_26 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_27 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_28 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PHYS_COLLIDE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_npe.bsp.001d.bsp_lump', filesize=6085873)
-VERTEX_NORMALS | ExternalLumpHeader(offset=5709824, length=6085873, version=0, fourCC=0, filename='mp_npe.bsp.001e.bsp_lump', filesize=6223848)
-UNKNOWN_31 | LumpHeader(offset=94453344, length=6223848, version=0, fourCC=0)
-UNKNOWN_32 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_33 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_34 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-GAME_LUMP | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_npe.bsp.0023.bsp_lump', filesize=556284)
-LEAF_WATERDATA | LumpHeader(offset=104850720, length=556284, version=0, fourCC=0)
-UNKNOWN_37 | LumpHeader(offset=104782404, length=0, version=1, fourCC=0)
-UNKNOWN_38 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_39 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PAKFILE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_npe.bsp.0028.bsp_lump', filesize=529821)
-UNKNOWN_41 | LumpHeader(offset=105407004, length=529821, version=0, fourCC=0)
-CUBEMAPS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_npe.bsp.002a.bsp_lump', filesize=16)
-TEXDATA_STRING_DATA | ExternalLumpHeader(offset=104782404, length=16, version=0, fourCC=0, filename='mp_npe.bsp.002b.bsp_lump', filesize=6601)
-TEXDATA_STRING_TABLE | ExternalLumpHeader(offset=8832, length=6601, version=0, fourCC=0, filename='mp_npe.bsp.002c.bsp_lump', filesize=752)
-UNKNOWN_45 | LumpHeader(offset=15436, length=752, version=0, fourCC=0)
-UNKNOWN_46 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_47 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_48 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_49 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_50 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_51 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_52 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_53 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-WORLDLIGHTS_HDR | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_npe.bsp.0036.bsp_lump', filesize=68300)
-UNKNOWN_59 | LumpHeader(offset=104782420, length=68300, version=1, fourCC=0)
-PHYS_LEVEL | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_63 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_64 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_65 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_TRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_npe.bsp.0042.bsp_lump', filesize=1507276)
-UNKNOWN_67 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_NODES | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_npe.bsp.0044.bsp_lump', filesize=4017792)
-TRICOLL_HEADERS | ExternalLumpHeader(offset=11795700, length=0, version=16, fourCC=0, filename='mp_npe.bsp.0045.bsp_lump', filesize=183700)
-PHYSTRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_npe.bsp.0046.bsp_lump', filesize=785031)
-VERTS_UNLIT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_npe.bsp.0047.bsp_lump', filesize=838420)
-VERTS_LIT_FLAT | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_LIT_BUMP | ExternalLumpHeader(offset=11795700, length=1507276, version=2, fourCC=0, filename='mp_npe.bsp.0049.bsp_lump', filesize=21348800)
-VERTS_UNLIT_TS | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_BLINN_PHONG | LumpHeader(offset=13302976, length=4017792, version=1, fourCC=0)
-VERTS_RESERVED_5 | LumpHeader(offset=17320768, length=183700, version=1, fourCC=0)
-VERTS_RESERVED_6 | LumpHeader(offset=19446476, length=785031, version=0, fourCC=0)
-VERTS_RESERVED_7 | LumpHeader(offset=25636236, length=838420, version=0, fourCC=0)
-MESH_INDICES | ExternalLumpHeader(offset=26474656, length=0, version=1, fourCC=0, filename='mp_npe.bsp.004f.bsp_lump', filesize=2879748)
-MESHES | ExternalLumpHeader(offset=26474656, length=21348800, version=1, fourCC=0, filename='mp_npe.bsp.0050.bsp_lump', filesize=229684)
-MESH_BOUNDS | ExternalLumpHeader(offset=47823456, length=0, version=0, fourCC=0, filename='mp_npe.bsp.0051.bsp_lump', filesize=262496)
-MATERIAL_SORT | ExternalLumpHeader(offset=47823456, length=0, version=0, fourCC=0, filename='mp_npe.bsp.0052.bsp_lump', filesize=4152)
-LIGHTMAP_HEADERS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_npe.bsp.0053.bsp_lump', filesize=48)
-LIGHTMAP_DATA_DXT5 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-CM_GRID | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_npe.bsp.0055.bsp_lump', filesize=28)
-CM_GRIDCELLS | ExternalLumpHeader(offset=47823456, length=2879748, version=0, fourCC=0, filename='mp_npe.bsp.0056.bsp_lump', filesize=45172)
-CM_GEO_SETS | ExternalLumpHeader(offset=50703204, length=229684, version=0, fourCC=0, filename='mp_npe.bsp.0057.bsp_lump', filesize=390696)
-CM_GEO_SET_BOUNDS | ExternalLumpHeader(offset=50932888, length=262496, version=0, fourCC=0, filename='mp_npe.bsp.0058.bsp_lump', filesize=781392)
-CM_PRIMS | ExternalLumpHeader(offset=51195384, length=4152, version=0, fourCC=0, filename='mp_npe.bsp.0059.bsp_lump', filesize=26124)
-CM_PRIM_BOUNDS | ExternalLumpHeader(offset=51199536, length=48, version=1, fourCC=0, filename='mp_npe.bsp.005a.bsp_lump', filesize=104496)
-CM_UNIQUE_CONTENTS | ExternalLumpHeader(offset=80035424, length=0, version=0, fourCC=0, filename='mp_npe.bsp.005b.bsp_lump', filesize=88)
-CM_BRUSHES | ExternalLumpHeader(offset=20231508, length=28, version=0, fourCC=0, filename='mp_npe.bsp.005c.bsp_lump', filesize=331520)
-CM_BRUSH_SIDE_PLANE_OFFSETS | ExternalLumpHeader(offset=20231624, length=45172, version=0, fourCC=0, filename='mp_npe.bsp.005d.bsp_lump', filesize=82806)
-CM_BRUSH_SIDE_PROPS | ExternalLumpHeader(offset=21058188, length=390696, version=0, fourCC=0, filename='mp_npe.bsp.005e.bsp_lump', filesize=207126)
-CM_BRUSH_TEX_VECS | ExternalLumpHeader(offset=20276796, length=781392, version=0, fourCC=0, filename='mp_npe.bsp.005f.bsp_lump', filesize=3314016)
-TRICOLL_BEVEL_STARTS | ExternalLumpHeader(offset=21553380, length=26124, version=0, fourCC=0, filename='mp_npe.bsp.0060.bsp_lump', filesize=753638)
-TRICOLL_BEVEL_INDICES | ExternalLumpHeader(offset=21448884, length=104496, version=0, fourCC=0, filename='mp_npe.bsp.0061.bsp_lump', filesize=1188368)
-LIGHTMAP_DATA_SKY | ExternalLumpHeader(offset=20231536, length=88, version=0, fourCC=0, filename='mp_npe.bsp.0062.bsp_lump', filesize=28835840)
-CSM_AABB_NODES | ExternalLumpHeader(offset=310332, length=331520, version=0, fourCC=0, filename='mp_npe.bsp.0063.bsp_lump', filesize=28416)
-CSM_OBJ_REFS | ExternalLumpHeader(offset=641852, length=82806, version=0, fourCC=0, filename='mp_npe.bsp.0064.bsp_lump', filesize=2026)
-LIGHTPROBES | ExternalLumpHeader(offset=724660, length=207126, version=0, fourCC=0, filename='mp_npe.bsp.0065.bsp_lump', filesize=1342080)
-STATIC_PROP_LIGHTPROBE_INDEX | ExternalLumpHeader(offset=931788, length=3314016, version=0, fourCC=0, filename='mp_npe.bsp.0066.bsp_lump', filesize=24452)
-LIGHTPROBE_TREE | ExternalLumpHeader(offset=17504468, length=753638, version=0, fourCC=0, filename='mp_npe.bsp.0067.bsp_lump', filesize=591320)
-LIGHTPROBE_REFS | ExternalLumpHeader(offset=18258108, length=1188368, version=0, fourCC=0, filename='mp_npe.bsp.0068.bsp_lump', filesize=2147360)
-LIGHTMAP_DATA_REAL_TIME_LIGHTS | ExternalLumpHeader(offset=51199584, length=28835840, version=0, fourCC=0, filename='mp_npe.bsp.0069.bsp_lump', filesize=14417920)
-CELL_BSP_NODES | ExternalLumpHeader(offset=5380236, length=28416, version=0, fourCC=0, filename='mp_npe.bsp.006a.bsp_lump', filesize=520)
-CELLS | ExternalLumpHeader(offset=5408652, length=2026, version=0, fourCC=0, filename='mp_npe.bsp.006b.bsp_lump', filesize=248)
-PORTALS | ExternalLumpHeader(offset=103415872, length=1342080, version=0, fourCC=0, filename='mp_npe.bsp.006c.bsp_lump', filesize=3756)
-PORTAL_VERTS | ExternalLumpHeader(offset=104757952, length=24452, version=0, fourCC=0, filename='mp_npe.bsp.006d.bsp_lump', filesize=3144)
-PORTAL_EDGES | ExternalLumpHeader(offset=100677192, length=591320, version=0, fourCC=0, filename='mp_npe.bsp.006e.bsp_lump', filesize=820)
-PORTAL_VERT_EDGES | ExternalLumpHeader(offset=101268512, length=2147360, version=0, fourCC=0, filename='mp_npe.bsp.006f.bsp_lump', filesize=4192)
-PORTAL_VERT_REFS | ExternalLumpHeader(offset=80035424, length=14417920, version=0, fourCC=0, filename='mp_npe.bsp.0070.bsp_lump', filesize=1944)
-PORTAL_EDGE_REFS | ExternalLumpHeader(offset=4250220, length=520, version=0, fourCC=0, filename='mp_npe.bsp.0071.bsp_lump', filesize=1944)
-PORTAL_EDGE_ISECT_EDGE | ExternalLumpHeader(offset=4250740, length=248, version=0, fourCC=0, filename='mp_npe.bsp.0072.bsp_lump', filesize=3936)
-PORTAL_EDGE_ISECT_AT_VERT | ExternalLumpHeader(offset=4250988, length=3756, version=0, fourCC=0, filename='mp_npe.bsp.0073.bsp_lump', filesize=3936)
-PORTAL_EDGE_ISECT_HEADER | ExternalLumpHeader(offset=4254744, length=3144, version=0, fourCC=0, filename='mp_npe.bsp.0074.bsp_lump', filesize=1640)
-OCCLUSION_MESH_VERTS | ExternalLumpHeader(offset=4257888, length=820, version=0, fourCC=0, filename='mp_npe.bsp.0075.bsp_lump', filesize=384)
-OCCLUSION_MESH_INDICES | ExternalLumpHeader(offset=4258708, length=4192, version=0, fourCC=0, filename='mp_npe.bsp.0076.bsp_lump', filesize=264)
-CELL_AABB_NODES | ExternalLumpHeader(offset=4262900, length=1944, version=0, fourCC=0, filename='mp_npe.bsp.0077.bsp_lump', filesize=98656)
-OBJ_REFS | ExternalLumpHeader(offset=4264844, length=1944, version=0, fourCC=0, filename='mp_npe.bsp.0078.bsp_lump', filesize=23938)
-OBJ_REF_BOUNDS | ExternalLumpHeader(offset=4266788, length=3936, version=0, fourCC=0, filename='mp_npe.bsp.0079.bsp_lump', filesize=383008)
-UNKNOWN_122 | LumpHeader(offset=4270724, length=3936, version=0, fourCC=0)
-LEVEL_INFO | ExternalLumpHeader(offset=4274660, length=1640, version=0, fourCC=0, filename='mp_npe.bsp.007b.bsp_lump', filesize=28)
-SHADOW_MESH_OPAQUE_VERTS | ExternalLumpHeader(offset=4276300, length=384, version=0, fourCC=0, filename='mp_npe.bsp.007c.bsp_lump', filesize=336780)
-SHADOW_MESH_ALPHA_VERTS | ExternalLumpHeader(offset=4276684, length=264, version=0, fourCC=0, filename='mp_npe.bsp.007d.bsp_lump', filesize=26040)
-SHADOW_MESH_INDICES | ExternalLumpHeader(offset=4276948, length=98656, version=0, fourCC=0, filename='mp_npe.bsp.007e.bsp_lump', filesize=234642)
-SHADOW_MESH_MESHES | ExternalLumpHeader(offset=4375604, length=23938, version=0, fourCC=0, filename='mp_npe.bsp.007f.bsp_lump', filesize=192)
-ENTITIES_env | ENTITIES01
-ENTITIES_fx | ENTITIES01
-ENTITIES_script | ENTITIES01
-ENTITIES_snd | ENTITIES01
-ENTITIES_spawn | ENTITIES01
+| Lump | External | Offset | Size | Version | FourCC |
+| :--- | :------- | :----- | :--- | :------ | :----- |
+ENTITIES | :heavy_check_mark: | 5410680 | 299115 | 0 | 0 |
+PLANES | :heavy_check_mark: | 16188 | 294144 | 1 | 0 |
+TEXDATA | :heavy_check_mark: | 2064 | 6768 | 1 | 0 |
+VERTICES | :heavy_check_mark: | 21579504 | 4056732 | 0 | 0 |
+MODELS | :heavy_check_mark: | 4245804 | 4416 | 0 | 0 |
+ENTITY_PARTITIONS | :heavy_check_mark: | 5709796 | 28 | 0 | 0 |
+PHYS_COLLIDE | :heavy_check_mark: | 5709824 | 6085873 | 0 | 0 |
+VERTEX_NORMALS | :heavy_check_mark: | 94453344 | 6223848 | 0 | 0 |
+GAME_LUMP | :heavy_check_mark: | 104850720 | 556284 | 0 | 0 |
+LEAF_WATERDATA | :x: | 104782404 | 0 | 1 | 0 |
+PAKFILE | :heavy_check_mark: | 105407004 | 529821 | 0 | 0 |
+CUBEMAPS | :heavy_check_mark: | 104782404 | 16 | 0 | 0 |
+TEXDATA_STRING_DATA | :heavy_check_mark: | 8832 | 6601 | 0 | 0 |
+TEXDATA_STRING_TABLE | :heavy_check_mark: | 15436 | 752 | 0 | 0 |
+WORLDLIGHTS | :heavy_check_mark: | 104782420 | 68300 | 1 | 0 |
+PHYS_LEVEL | :x: | 11795700 | 0 | 16 | 0 |
+TRICOLL_TRIS | :heavy_check_mark: | 11795700 | 1507276 | 2 | 0 |
+TRICOLL_NODES | :heavy_check_mark: | 13302976 | 4017792 | 1 | 0 |
+TRICOLL_HEADERS | :heavy_check_mark: | 17320768 | 183700 | 1 | 0 |
+PHYSTRIS | :heavy_check_mark: | 19446476 | 785031 | 0 | 0 |
+VERTS_UNLIT | :heavy_check_mark: | 25636236 | 838420 | 0 | 0 |
+VERTS_LIT_FLAT | :x: | 26474656 | 0 | 1 | 0 |
+VERTS_LIT_BUMP | :heavy_check_mark: | 26474656 | 21348800 | 1 | 0 |
+VERTS_UNLIT_TS | :x: | 47823456 | 0 | 0 | 0 |
+VERTS_RESERVED_4 | :x: | 47823456 | 0 | 0 | 0 |
+MESH_INDICES | :heavy_check_mark: | 47823456 | 2879748 | 0 | 0 |
+MESHES | :heavy_check_mark: | 50703204 | 229684 | 0 | 0 |
+MESH_BOUNDS | :heavy_check_mark: | 50932888 | 262496 | 0 | 0 |
+MATERIAL_SORT | :heavy_check_mark: | 51195384 | 4152 | 0 | 0 |
+LIGHTMAP_HEADERS | :heavy_check_mark: | 51199536 | 48 | 1 | 0 |
+LIGHTMAP_DATA_DXT5 | :x: | 80035424 | 0 | 0 | 0 |
+CM_GRID | :heavy_check_mark: | 20231508 | 28 | 0 | 0 |
+CM_GRIDCELLS | :heavy_check_mark: | 20231624 | 45172 | 0 | 0 |
+CM_GEO_SETS | :heavy_check_mark: | 21058188 | 390696 | 0 | 0 |
+CM_GEO_SET_BOUNDS | :heavy_check_mark: | 20276796 | 781392 | 0 | 0 |
+CM_PRIMS | :heavy_check_mark: | 21553380 | 26124 | 0 | 0 |
+CM_PRIM_BOUNDS | :heavy_check_mark: | 21448884 | 104496 | 0 | 0 |
+CM_UNIQUE_CONTENTS | :heavy_check_mark: | 20231536 | 88 | 0 | 0 |
+CM_BRUSHES | :heavy_check_mark: | 310332 | 331520 | 0 | 0 |
+CM_BRUSH_SIDE_PLANE_OFFSETS | :heavy_check_mark: | 641852 | 82806 | 0 | 0 |
+CM_BRUSH_SIDE_PROPS | :heavy_check_mark: | 724660 | 207126 | 0 | 0 |
+CM_BRUSH_TEX_VECS | :heavy_check_mark: | 931788 | 3314016 | 0 | 0 |
+TRICOLL_BEVEL_STARTS | :heavy_check_mark: | 17504468 | 753638 | 0 | 0 |
+TRICOLL_BEVEL_INDICES | :heavy_check_mark: | 18258108 | 1188368 | 0 | 0 |
+LIGHTMAP_DATA_SKY | :heavy_check_mark: | 51199584 | 28835840 | 0 | 0 |
+CSM_AABB_NODES | :heavy_check_mark: | 5380236 | 28416 | 0 | 0 |
+CSM_OBJ_REFS | :heavy_check_mark: | 5408652 | 2026 | 0 | 0 |
+LIGHTPROBES | :heavy_check_mark: | 103415872 | 1342080 | 0 | 0 |
+STATIC_PROP_LIGHTPROBE_INDEX | :heavy_check_mark: | 104757952 | 24452 | 0 | 0 |
+LIGHTPROBE_TREE | :heavy_check_mark: | 100677192 | 591320 | 0 | 0 |
+LIGHTPROBE_REFS | :heavy_check_mark: | 101268512 | 2147360 | 0 | 0 |
+LIGHTMAP_DATA_REAL_TIME_LIGHTS | :heavy_check_mark: | 80035424 | 14417920 | 0 | 0 |
+CELL_BSP_NODES | :heavy_check_mark: | 4250220 | 520 | 0 | 0 |
+CELLS | :heavy_check_mark: | 4250740 | 248 | 0 | 0 |
+PORTALS | :heavy_check_mark: | 4250988 | 3756 | 0 | 0 |
+PORTAL_VERTS | :heavy_check_mark: | 4254744 | 3144 | 0 | 0 |
+PORTAL_EDGES | :heavy_check_mark: | 4257888 | 820 | 0 | 0 |
+PORTAL_VERT_EDGES | :heavy_check_mark: | 4258708 | 4192 | 0 | 0 |
+PORTAL_VERT_REFS | :heavy_check_mark: | 4262900 | 1944 | 0 | 0 |
+PORTAL_EDGE_REFS | :heavy_check_mark: | 4264844 | 1944 | 0 | 0 |
+PORTAL_EDGE_ISECT_EDGE | :heavy_check_mark: | 4266788 | 3936 | 0 | 0 |
+PORTAL_EDGE_ISECT_AT_VERT | :heavy_check_mark: | 4270724 | 3936 | 0 | 0 |
+PORTAL_EDGE_ISECT_HEADER | :heavy_check_mark: | 4274660 | 1640 | 0 | 0 |
+OCCLUSION_MESH_VERTS | :heavy_check_mark: | 4276300 | 384 | 0 | 0 |
+OCCLUSION_MESH_INDICES | :heavy_check_mark: | 4276684 | 264 | 0 | 0 |
+CELL_AABB_NODES | :heavy_check_mark: | 4276948 | 98656 | 0 | 0 |
+OBJ_REFS | :heavy_check_mark: | 4375604 | 23938 | 0 | 0 |
+OBJ_REF_BOUNDS | :heavy_check_mark: | 4399544 | 383008 | 0 | 0 |
+LEVEL_INFO | :heavy_check_mark: | 4782552 | 28 | 0 | 0 |
+SHADOW_MESH_OPAQUE_VERTS | :heavy_check_mark: | 4782580 | 336780 | 0 | 0 |
+SHADOW_MESH_ALPHA_VERTS | :heavy_check_mark: | 5119360 | 26040 | 0 | 0 |
+SHADOW_MESH_INDICES | :heavy_check_mark: | 5145400 | 234642 | 0 | 0 |
+SHADOW_MESH_MESHES | :heavy_check_mark: | 5380044 | 192 | 0 | 0 |
 </details>
 
 ### O2
 <details>
   <summary>Click to expand</summary>
 
-| Lump | Header |
-| :--- | :----- |
-ENTITIES | ExternalLumpHeader(offset=21242112, length=346714, version=0, fourCC=0, filename='mp_o2.bsp.0000.bsp_lump', filesize=346714)
-PLANES | ExternalLumpHeader(offset=24116, length=1773168, version=1, fourCC=0, filename='mp_o2.bsp.0001.bsp_lump', filesize=1773168)
-TEXDATA | ExternalLumpHeader(offset=2064, length=10548, version=1, fourCC=0, filename='mp_o2.bsp.0002.bsp_lump', filesize=10548)
-VERTICES | ExternalLumpHeader(offset=60192004, length=9876624, version=0, fourCC=0, filename='mp_o2.bsp.0003.bsp_lump', filesize=9876624)
-VISIBILITY | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-NODES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TEXINFO | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-FACES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_8 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_9 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_10 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_11 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_12 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_13 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-MODELS | ExternalLumpHeader(offset=15023304, length=1600, version=0, fourCC=0, filename='mp_o2.bsp.000e.bsp_lump', filesize=1600)
-UNUSED_16 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_17 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_18 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_19 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_20 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_21 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_22 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_23 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-ENTITY_PARTITIONS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_o2.bsp.0018.bsp_lump', filesize=28)
-UNKNOWN_25 | LumpHeader(offset=21588828, length=28, version=0, fourCC=0)
-UNKNOWN_26 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_27 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_28 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PHYS_COLLIDE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_o2.bsp.001d.bsp_lump', filesize=14374431)
-VERTEX_NORMALS | ExternalLumpHeader(offset=21588856, length=14374431, version=0, fourCC=0, filename='mp_o2.bsp.001e.bsp_lump', filesize=16676448)
-UNKNOWN_31 | LumpHeader(offset=180697544, length=16676448, version=0, fourCC=0)
-UNKNOWN_32 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_33 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_34 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-GAME_LUMP | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_o2.bsp.0023.bsp_lump', filesize=2679456)
-LEAF_WATERDATA | LumpHeader(offset=202738312, length=2679456, version=0, fourCC=0)
-UNKNOWN_37 | LumpHeader(offset=202655896, length=0, version=1, fourCC=0)
-UNKNOWN_38 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_39 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PAKFILE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_o2.bsp.0028.bsp_lump', filesize=1150192)
-UNKNOWN_41 | LumpHeader(offset=205417768, length=1150192, version=0, fourCC=0)
-CUBEMAPS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_o2.bsp.002a.bsp_lump', filesize=16)
-TEXDATA_STRING_DATA | ExternalLumpHeader(offset=202655896, length=16, version=0, fourCC=0, filename='mp_o2.bsp.002b.bsp_lump', filesize=10330)
-TEXDATA_STRING_TABLE | ExternalLumpHeader(offset=12612, length=10330, version=0, fourCC=0, filename='mp_o2.bsp.002c.bsp_lump', filesize=1172)
-UNKNOWN_45 | LumpHeader(offset=22944, length=1172, version=0, fourCC=0)
-UNKNOWN_46 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_47 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_48 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_49 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_50 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_51 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_52 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_53 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-WORLDLIGHTS_HDR | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_o2.bsp.0036.bsp_lump', filesize=82400)
-UNKNOWN_59 | LumpHeader(offset=202655912, length=82400, version=1, fourCC=0)
-PHYS_LEVEL | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_63 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_64 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_65 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_TRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_o2.bsp.0042.bsp_lump', filesize=3517812)
-UNKNOWN_67 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_NODES | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_o2.bsp.0044.bsp_lump', filesize=9383104)
-TRICOLL_HEADERS | ExternalLumpHeader(offset=35963288, length=0, version=16, fourCC=0, filename='mp_o2.bsp.0045.bsp_lump', filesize=218944)
-PHYSTRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_o2.bsp.0046.bsp_lump', filesize=2741315)
-VERTS_UNLIT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_o2.bsp.0047.bsp_lump', filesize=109900)
-VERTS_LIT_FLAT | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_LIT_BUMP | ExternalLumpHeader(offset=35963288, length=3517812, version=2, fourCC=0, filename='mp_o2.bsp.0049.bsp_lump', filesize=51152552)
-VERTS_UNLIT_TS | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_BLINN_PHONG | LumpHeader(offset=39481100, length=9383104, version=1, fourCC=0)
-VERTS_RESERVED_5 | LumpHeader(offset=48864204, length=218944, version=1, fourCC=0)
-VERTS_RESERVED_6 | LumpHeader(offset=55478288, length=2741315, version=0, fourCC=0)
-VERTS_RESERVED_7 | LumpHeader(offset=70068628, length=109900, version=0, fourCC=0)
-MESH_INDICES | ExternalLumpHeader(offset=70178528, length=0, version=1, fourCC=0, filename='mp_o2.bsp.004f.bsp_lump', filesize=6777396)
-MESHES | ExternalLumpHeader(offset=70178528, length=51152552, version=1, fourCC=0, filename='mp_o2.bsp.0050.bsp_lump', filesize=316288)
-MESH_BOUNDS | ExternalLumpHeader(offset=121331080, length=0, version=0, fourCC=0, filename='mp_o2.bsp.0051.bsp_lump', filesize=361472)
-MATERIAL_SORT | ExternalLumpHeader(offset=121331080, length=0, version=0, fourCC=0, filename='mp_o2.bsp.0052.bsp_lump', filesize=6756)
-LIGHTMAP_HEADERS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_o2.bsp.0053.bsp_lump', filesize=40)
-LIGHTMAP_DATA_DXT5 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-CM_GRID | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_o2.bsp.0055.bsp_lump', filesize=28)
-CM_GRIDCELLS | ExternalLumpHeader(offset=121331080, length=6777396, version=0, fourCC=0, filename='mp_o2.bsp.0056.bsp_lump', filesize=47072)
-CM_GEO_SETS | ExternalLumpHeader(offset=128108476, length=316288, version=0, fourCC=0, filename='mp_o2.bsp.0057.bsp_lump', filesize=505480)
-CM_GEO_SET_BOUNDS | ExternalLumpHeader(offset=128424764, length=361472, version=0, fourCC=0, filename='mp_o2.bsp.0058.bsp_lump', filesize=1010960)
-CM_PRIMS | ExternalLumpHeader(offset=128786236, length=6756, version=0, fourCC=0, filename='mp_o2.bsp.0059.bsp_lump', filesize=81752)
-CM_PRIM_BOUNDS | ExternalLumpHeader(offset=128792992, length=40, version=1, fourCC=0, filename='mp_o2.bsp.005a.bsp_lump', filesize=327008)
-CM_UNIQUE_CONTENTS | ExternalLumpHeader(offset=163396040, length=0, version=0, fourCC=0, filename='mp_o2.bsp.005b.bsp_lump', filesize=100)
-CM_BRUSHES | ExternalLumpHeader(offset=58219604, length=28, version=0, fourCC=0, filename='mp_o2.bsp.005c.bsp_lump', filesize=933024)
-CM_BRUSH_SIDE_PLANE_OFFSETS | ExternalLumpHeader(offset=58219732, length=47072, version=0, fourCC=0, filename='mp_o2.bsp.005d.bsp_lump', filesize=352498)
-CM_BRUSH_SIDE_PROPS | ExternalLumpHeader(offset=59277764, length=505480, version=0, fourCC=0, filename='mp_o2.bsp.005e.bsp_lump', filesize=702382)
-CM_BRUSH_TEX_VECS | ExternalLumpHeader(offset=58266804, length=1010960, version=0, fourCC=0, filename='mp_o2.bsp.005f.bsp_lump', filesize=11238112)
-TRICOLL_BEVEL_STARTS | ExternalLumpHeader(offset=60110252, length=81752, version=0, fourCC=0, filename='mp_o2.bsp.0060.bsp_lump', filesize=1758906)
-TRICOLL_BEVEL_INDICES | ExternalLumpHeader(offset=59783244, length=327008, version=0, fourCC=0, filename='mp_o2.bsp.0061.bsp_lump', filesize=4636232)
-LIGHTMAP_DATA_SKY | ExternalLumpHeader(offset=58219632, length=100, version=0, fourCC=0, filename='mp_o2.bsp.0062.bsp_lump', filesize=34603008)
-CSM_AABB_NODES | ExternalLumpHeader(offset=1797284, length=933024, version=0, fourCC=0, filename='mp_o2.bsp.0063.bsp_lump', filesize=167808)
-CSM_OBJ_REFS | ExternalLumpHeader(offset=2730308, length=352498, version=0, fourCC=0, filename='mp_o2.bsp.0064.bsp_lump', filesize=15988)
-LIGHTPROBES | ExternalLumpHeader(offset=3082808, length=702382, version=0, fourCC=0, filename='mp_o2.bsp.0065.bsp_lump', filesize=3459120)
-STATIC_PROP_LIGHTPROBE_INDEX | ExternalLumpHeader(offset=3785192, length=11238112, version=0, fourCC=0, filename='mp_o2.bsp.0066.bsp_lump', filesize=124440)
-LIGHTPROBE_TREE | ExternalLumpHeader(offset=49083148, length=1758906, version=0, fourCC=0, filename='mp_o2.bsp.0067.bsp_lump', filesize=355800)
-LIGHTPROBE_REFS | ExternalLumpHeader(offset=50842056, length=4636232, version=0, fourCC=0, filename='mp_o2.bsp.0068.bsp_lump', filesize=1342544)
-LIGHTMAP_DATA_REAL_TIME_LIGHTS | ExternalLumpHeader(offset=128793032, length=34603008, version=0, fourCC=0, filename='mp_o2.bsp.0069.bsp_lump', filesize=17301504)
-CELL_BSP_NODES | ExternalLumpHeader(offset=21058316, length=167808, version=0, fourCC=0, filename='mp_o2.bsp.006a.bsp_lump', filesize=1896)
-CELLS | ExternalLumpHeader(offset=21226124, length=15988, version=0, fourCC=0, filename='mp_o2.bsp.006b.bsp_lump', filesize=704)
-PORTALS | ExternalLumpHeader(offset=199072336, length=3459120, version=0, fourCC=0, filename='mp_o2.bsp.006c.bsp_lump', filesize=9276)
-PORTAL_VERTS | ExternalLumpHeader(offset=202531456, length=124440, version=0, fourCC=0, filename='mp_o2.bsp.006d.bsp_lump', filesize=9048)
-PORTAL_EDGES | ExternalLumpHeader(offset=197373992, length=355800, version=0, fourCC=0, filename='mp_o2.bsp.006e.bsp_lump', filesize=2224)
-PORTAL_VERT_EDGES | ExternalLumpHeader(offset=197729792, length=1342544, version=0, fourCC=0, filename='mp_o2.bsp.006f.bsp_lump', filesize=12064)
-PORTAL_VERT_REFS | ExternalLumpHeader(offset=163396040, length=17301504, version=0, fourCC=0, filename='mp_o2.bsp.0070.bsp_lump', filesize=3376)
-PORTAL_EDGE_REFS | ExternalLumpHeader(offset=15024904, length=1896, version=0, fourCC=0, filename='mp_o2.bsp.0071.bsp_lump', filesize=3376)
-PORTAL_EDGE_ISECT_EDGE | ExternalLumpHeader(offset=15026800, length=704, version=0, fourCC=0, filename='mp_o2.bsp.0072.bsp_lump', filesize=9856)
-PORTAL_EDGE_ISECT_AT_VERT | ExternalLumpHeader(offset=15027504, length=9276, version=0, fourCC=0, filename='mp_o2.bsp.0073.bsp_lump', filesize=9856)
-PORTAL_EDGE_ISECT_HEADER | ExternalLumpHeader(offset=15036780, length=9048, version=0, fourCC=0, filename='mp_o2.bsp.0074.bsp_lump', filesize=4448)
-OCCLUSION_MESH_VERTS | ExternalLumpHeader(offset=15045828, length=2224, version=0, fourCC=0, filename='mp_o2.bsp.0075.bsp_lump', filesize=7824)
-OCCLUSION_MESH_INDICES | ExternalLumpHeader(offset=15048052, length=12064, version=0, fourCC=0, filename='mp_o2.bsp.0076.bsp_lump', filesize=7860)
-CELL_AABB_NODES | ExternalLumpHeader(offset=15060116, length=3376, version=0, fourCC=0, filename='mp_o2.bsp.0077.bsp_lump', filesize=795712)
-OBJ_REFS | ExternalLumpHeader(offset=15063492, length=3376, version=0, fourCC=0, filename='mp_o2.bsp.0078.bsp_lump', filesize=93976)
-OBJ_REF_BOUNDS | ExternalLumpHeader(offset=15066868, length=9856, version=0, fourCC=0, filename='mp_o2.bsp.0079.bsp_lump', filesize=1503616)
-UNKNOWN_122 | LumpHeader(offset=15076724, length=9856, version=0, fourCC=0)
-LEVEL_INFO | ExternalLumpHeader(offset=15086580, length=4448, version=0, fourCC=0, filename='mp_o2.bsp.007b.bsp_lump', filesize=28)
-SHADOW_MESH_OPAQUE_VERTS | ExternalLumpHeader(offset=15091028, length=7824, version=0, fourCC=0, filename='mp_o2.bsp.007c.bsp_lump', filesize=2126256)
-SHADOW_MESH_ALPHA_VERTS | ExternalLumpHeader(offset=15098852, length=7860, version=0, fourCC=0, filename='mp_o2.bsp.007d.bsp_lump', filesize=21320)
-SHADOW_MESH_INDICES | ExternalLumpHeader(offset=15106712, length=795712, version=0, fourCC=0, filename='mp_o2.bsp.007e.bsp_lump', filesize=1410456)
-SHADOW_MESH_MESHES | ExternalLumpHeader(offset=15902424, length=93976, version=0, fourCC=0, filename='mp_o2.bsp.007f.bsp_lump', filesize=240)
-ENTITIES_env | ENTITIES01
-ENTITIES_fx | ENTITIES01
-ENTITIES_script | ENTITIES01
-ENTITIES_snd | ENTITIES01
-ENTITIES_spawn | ENTITIES01
+| Lump | External | Offset | Size | Version | FourCC |
+| :--- | :------- | :----- | :--- | :------ | :----- |
+ENTITIES | :heavy_check_mark: | 21242112 | 346714 | 0 | 0 |
+PLANES | :heavy_check_mark: | 24116 | 1773168 | 1 | 0 |
+TEXDATA | :heavy_check_mark: | 2064 | 10548 | 1 | 0 |
+VERTICES | :heavy_check_mark: | 60192004 | 9876624 | 0 | 0 |
+MODELS | :heavy_check_mark: | 15023304 | 1600 | 0 | 0 |
+ENTITY_PARTITIONS | :heavy_check_mark: | 21588828 | 28 | 0 | 0 |
+PHYS_COLLIDE | :heavy_check_mark: | 21588856 | 14374431 | 0 | 0 |
+VERTEX_NORMALS | :heavy_check_mark: | 180697544 | 16676448 | 0 | 0 |
+GAME_LUMP | :heavy_check_mark: | 202738312 | 2679456 | 0 | 0 |
+LEAF_WATERDATA | :x: | 202655896 | 0 | 1 | 0 |
+PAKFILE | :heavy_check_mark: | 205417768 | 1150192 | 0 | 0 |
+CUBEMAPS | :heavy_check_mark: | 202655896 | 16 | 0 | 0 |
+TEXDATA_STRING_DATA | :heavy_check_mark: | 12612 | 10330 | 0 | 0 |
+TEXDATA_STRING_TABLE | :heavy_check_mark: | 22944 | 1172 | 0 | 0 |
+WORLDLIGHTS | :heavy_check_mark: | 202655912 | 82400 | 1 | 0 |
+PHYS_LEVEL | :x: | 35963288 | 0 | 16 | 0 |
+TRICOLL_TRIS | :heavy_check_mark: | 35963288 | 3517812 | 2 | 0 |
+TRICOLL_NODES | :heavy_check_mark: | 39481100 | 9383104 | 1 | 0 |
+TRICOLL_HEADERS | :heavy_check_mark: | 48864204 | 218944 | 1 | 0 |
+PHYSTRIS | :heavy_check_mark: | 55478288 | 2741315 | 0 | 0 |
+VERTS_UNLIT | :heavy_check_mark: | 70068628 | 109900 | 0 | 0 |
+VERTS_LIT_FLAT | :x: | 70178528 | 0 | 1 | 0 |
+VERTS_LIT_BUMP | :heavy_check_mark: | 70178528 | 51152552 | 1 | 0 |
+VERTS_UNLIT_TS | :x: | 121331080 | 0 | 0 | 0 |
+VERTS_RESERVED_4 | :x: | 121331080 | 0 | 0 | 0 |
+MESH_INDICES | :heavy_check_mark: | 121331080 | 6777396 | 0 | 0 |
+MESHES | :heavy_check_mark: | 128108476 | 316288 | 0 | 0 |
+MESH_BOUNDS | :heavy_check_mark: | 128424764 | 361472 | 0 | 0 |
+MATERIAL_SORT | :heavy_check_mark: | 128786236 | 6756 | 0 | 0 |
+LIGHTMAP_HEADERS | :heavy_check_mark: | 128792992 | 40 | 1 | 0 |
+LIGHTMAP_DATA_DXT5 | :x: | 163396040 | 0 | 0 | 0 |
+CM_GRID | :heavy_check_mark: | 58219604 | 28 | 0 | 0 |
+CM_GRIDCELLS | :heavy_check_mark: | 58219732 | 47072 | 0 | 0 |
+CM_GEO_SETS | :heavy_check_mark: | 59277764 | 505480 | 0 | 0 |
+CM_GEO_SET_BOUNDS | :heavy_check_mark: | 58266804 | 1010960 | 0 | 0 |
+CM_PRIMS | :heavy_check_mark: | 60110252 | 81752 | 0 | 0 |
+CM_PRIM_BOUNDS | :heavy_check_mark: | 59783244 | 327008 | 0 | 0 |
+CM_UNIQUE_CONTENTS | :heavy_check_mark: | 58219632 | 100 | 0 | 0 |
+CM_BRUSHES | :heavy_check_mark: | 1797284 | 933024 | 0 | 0 |
+CM_BRUSH_SIDE_PLANE_OFFSETS | :heavy_check_mark: | 2730308 | 352498 | 0 | 0 |
+CM_BRUSH_SIDE_PROPS | :heavy_check_mark: | 3082808 | 702382 | 0 | 0 |
+CM_BRUSH_TEX_VECS | :heavy_check_mark: | 3785192 | 11238112 | 0 | 0 |
+TRICOLL_BEVEL_STARTS | :heavy_check_mark: | 49083148 | 1758906 | 0 | 0 |
+TRICOLL_BEVEL_INDICES | :heavy_check_mark: | 50842056 | 4636232 | 0 | 0 |
+LIGHTMAP_DATA_SKY | :heavy_check_mark: | 128793032 | 34603008 | 0 | 0 |
+CSM_AABB_NODES | :heavy_check_mark: | 21058316 | 167808 | 0 | 0 |
+CSM_OBJ_REFS | :heavy_check_mark: | 21226124 | 15988 | 0 | 0 |
+LIGHTPROBES | :heavy_check_mark: | 199072336 | 3459120 | 0 | 0 |
+STATIC_PROP_LIGHTPROBE_INDEX | :heavy_check_mark: | 202531456 | 124440 | 0 | 0 |
+LIGHTPROBE_TREE | :heavy_check_mark: | 197373992 | 355800 | 0 | 0 |
+LIGHTPROBE_REFS | :heavy_check_mark: | 197729792 | 1342544 | 0 | 0 |
+LIGHTMAP_DATA_REAL_TIME_LIGHTS | :heavy_check_mark: | 163396040 | 17301504 | 0 | 0 |
+CELL_BSP_NODES | :heavy_check_mark: | 15024904 | 1896 | 0 | 0 |
+CELLS | :heavy_check_mark: | 15026800 | 704 | 0 | 0 |
+PORTALS | :heavy_check_mark: | 15027504 | 9276 | 0 | 0 |
+PORTAL_VERTS | :heavy_check_mark: | 15036780 | 9048 | 0 | 0 |
+PORTAL_EDGES | :heavy_check_mark: | 15045828 | 2224 | 0 | 0 |
+PORTAL_VERT_EDGES | :heavy_check_mark: | 15048052 | 12064 | 0 | 0 |
+PORTAL_VERT_REFS | :heavy_check_mark: | 15060116 | 3376 | 0 | 0 |
+PORTAL_EDGE_REFS | :heavy_check_mark: | 15063492 | 3376 | 0 | 0 |
+PORTAL_EDGE_ISECT_EDGE | :heavy_check_mark: | 15066868 | 9856 | 0 | 0 |
+PORTAL_EDGE_ISECT_AT_VERT | :heavy_check_mark: | 15076724 | 9856 | 0 | 0 |
+PORTAL_EDGE_ISECT_HEADER | :heavy_check_mark: | 15086580 | 4448 | 0 | 0 |
+OCCLUSION_MESH_VERTS | :heavy_check_mark: | 15091028 | 7824 | 0 | 0 |
+OCCLUSION_MESH_INDICES | :heavy_check_mark: | 15098852 | 7860 | 0 | 0 |
+CELL_AABB_NODES | :heavy_check_mark: | 15106712 | 795712 | 0 | 0 |
+OBJ_REFS | :heavy_check_mark: | 15902424 | 93976 | 0 | 0 |
+OBJ_REF_BOUNDS | :heavy_check_mark: | 15996400 | 1503616 | 0 | 0 |
+LEVEL_INFO | :heavy_check_mark: | 17500016 | 28 | 0 | 0 |
+SHADOW_MESH_OPAQUE_VERTS | :heavy_check_mark: | 17500044 | 2126256 | 0 | 0 |
+SHADOW_MESH_ALPHA_VERTS | :heavy_check_mark: | 19626300 | 21320 | 0 | 0 |
+SHADOW_MESH_INDICES | :heavy_check_mark: | 19647620 | 1410456 | 0 | 0 |
+SHADOW_MESH_MESHES | :heavy_check_mark: | 21058076 | 240 | 0 | 0 |
 </details>
 
 ### OUTPOST 207
 <details>
   <summary>Click to expand</summary>
 
-| Lump | Header |
-| :--- | :----- |
-ENTITIES | ExternalLumpHeader(offset=17283756, length=446626, version=0, fourCC=0, filename='mp_outpost_207.bsp.0000.bsp_lump', filesize=446626)
-PLANES | ExternalLumpHeader(offset=22712, length=1398256, version=1, fourCC=0, filename='mp_outpost_207.bsp.0001.bsp_lump', filesize=1398256)
-TEXDATA | ExternalLumpHeader(offset=2064, length=9864, version=1, fourCC=0, filename='mp_outpost_207.bsp.0002.bsp_lump', filesize=9864)
-VERTICES | ExternalLumpHeader(offset=47081064, length=5956812, version=0, fourCC=0, filename='mp_outpost_207.bsp.0003.bsp_lump', filesize=5956812)
-VISIBILITY | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-NODES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TEXINFO | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-FACES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_8 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_9 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_10 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_11 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_12 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_13 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-MODELS | ExternalLumpHeader(offset=13770188, length=2848, version=0, fourCC=0, filename='mp_outpost_207.bsp.000e.bsp_lump', filesize=2848)
-UNUSED_16 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_17 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_18 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_19 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_20 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_21 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_22 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_23 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-ENTITY_PARTITIONS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_outpost_207.bsp.0018.bsp_lump', filesize=28)
-UNKNOWN_25 | LumpHeader(offset=17730384, length=28, version=0, fourCC=0)
-UNKNOWN_26 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_27 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_28 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PHYS_COLLIDE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_outpost_207.bsp.001d.bsp_lump', filesize=13689378)
-VERTEX_NORMALS | ExternalLumpHeader(offset=17730412, length=13689378, version=0, fourCC=0, filename='mp_outpost_207.bsp.001e.bsp_lump', filesize=10334388)
-UNKNOWN_31 | LumpHeader(offset=129348548, length=10334388, version=0, fourCC=0)
-UNKNOWN_32 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_33 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_34 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-GAME_LUMP | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_outpost_207.bsp.0023.bsp_lump', filesize=1242792)
-LEAF_WATERDATA | LumpHeader(offset=142209588, length=1242792, version=0, fourCC=0)
-UNKNOWN_37 | LumpHeader(offset=142116672, length=0, version=1, fourCC=0)
-UNKNOWN_38 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_39 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PAKFILE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_outpost_207.bsp.0028.bsp_lump', filesize=745031)
-UNKNOWN_41 | LumpHeader(offset=143452380, length=745031, version=0, fourCC=0)
-CUBEMAPS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_outpost_207.bsp.002a.bsp_lump', filesize=16)
-TEXDATA_STRING_DATA | ExternalLumpHeader(offset=142116672, length=16, version=0, fourCC=0, filename='mp_outpost_207.bsp.002b.bsp_lump', filesize=9688)
-TEXDATA_STRING_TABLE | ExternalLumpHeader(offset=11928, length=9688, version=0, fourCC=0, filename='mp_outpost_207.bsp.002c.bsp_lump', filesize=1096)
-UNKNOWN_45 | LumpHeader(offset=21616, length=1096, version=0, fourCC=0)
-UNKNOWN_46 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_47 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_48 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_49 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_50 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_51 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_52 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_53 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-WORLDLIGHTS_HDR | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_outpost_207.bsp.0036.bsp_lump', filesize=92900)
-UNKNOWN_59 | LumpHeader(offset=142116688, length=92900, version=1, fourCC=0)
-PHYS_LEVEL | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_63 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_64 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_65 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_TRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_outpost_207.bsp.0042.bsp_lump', filesize=2334964)
-UNKNOWN_67 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_NODES | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_outpost_207.bsp.0044.bsp_lump', filesize=6228480)
-TRICOLL_HEADERS | ExternalLumpHeader(offset=31419792, length=0, version=16, fourCC=0, filename='mp_outpost_207.bsp.0045.bsp_lump', filesize=131692)
-PHYSTRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_outpost_207.bsp.0046.bsp_lump', filesize=1192265)
-VERTS_UNLIT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_outpost_207.bsp.0047.bsp_lump', filesize=105300)
-VERTS_LIT_FLAT | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_LIT_BUMP | ExternalLumpHeader(offset=31419792, length=2334964, version=2, fourCC=0, filename='mp_outpost_207.bsp.0049.bsp_lump', filesize=31156356)
-VERTS_UNLIT_TS | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_BLINN_PHONG | LumpHeader(offset=33754756, length=6228480, version=1, fourCC=0)
-VERTS_RESERVED_5 | LumpHeader(offset=39983236, length=131692, version=1, fourCC=0)
-VERTS_RESERVED_6 | LumpHeader(offset=44433244, length=1192265, version=0, fourCC=0)
-VERTS_RESERVED_7 | LumpHeader(offset=53037876, length=105300, version=0, fourCC=0)
-MESH_INDICES | ExternalLumpHeader(offset=53143176, length=0, version=1, fourCC=0, filename='mp_outpost_207.bsp.004f.bsp_lump', filesize=3730356)
-MESHES | ExternalLumpHeader(offset=53143176, length=31156356, version=1, fourCC=0, filename='mp_outpost_207.bsp.0050.bsp_lump', filesize=195048)
-MESH_BOUNDS | ExternalLumpHeader(offset=84299532, length=0, version=0, fourCC=0, filename='mp_outpost_207.bsp.0051.bsp_lump', filesize=222912)
-MATERIAL_SORT | ExternalLumpHeader(offset=84299532, length=0, version=0, fourCC=0, filename='mp_outpost_207.bsp.0052.bsp_lump', filesize=6204)
-LIGHTMAP_HEADERS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_outpost_207.bsp.0053.bsp_lump', filesize=32)
-LIGHTMAP_DATA_DXT5 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-CM_GRID | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_outpost_207.bsp.0055.bsp_lump', filesize=28)
-CM_GRIDCELLS | ExternalLumpHeader(offset=84299532, length=3730356, version=0, fourCC=0, filename='mp_outpost_207.bsp.0056.bsp_lump', filesize=45356)
-CM_GEO_SETS | ExternalLumpHeader(offset=88029888, length=195048, version=0, fourCC=0, filename='mp_outpost_207.bsp.0057.bsp_lump', filesize=335952)
-CM_GEO_SET_BOUNDS | ExternalLumpHeader(offset=88224936, length=222912, version=0, fourCC=0, filename='mp_outpost_207.bsp.0058.bsp_lump', filesize=671904)
-CM_PRIMS | ExternalLumpHeader(offset=88447848, length=6204, version=0, fourCC=0, filename='mp_outpost_207.bsp.0059.bsp_lump', filesize=80448)
-CM_PRIM_BOUNDS | ExternalLumpHeader(offset=88454052, length=32, version=1, fourCC=0, filename='mp_outpost_207.bsp.005a.bsp_lump', filesize=321792)
-CM_UNIQUE_CONTENTS | ExternalLumpHeader(offset=115717060, length=0, version=0, fourCC=0, filename='mp_outpost_207.bsp.005b.bsp_lump', filesize=72)
-CM_BRUSHES | ExternalLumpHeader(offset=45625512, length=28, version=0, fourCC=0, filename='mp_outpost_207.bsp.005c.bsp_lump', filesize=937376)
-CM_BRUSH_SIDE_PLANE_OFFSETS | ExternalLumpHeader(offset=45625612, length=45356, version=0, fourCC=0, filename='mp_outpost_207.bsp.005d.bsp_lump', filesize=302004)
-CM_BRUSH_SIDE_PROPS | ExternalLumpHeader(offset=46342872, length=335952, version=0, fourCC=0, filename='mp_outpost_207.bsp.005e.bsp_lump', filesize=653520)
-CM_BRUSH_TEX_VECS | ExternalLumpHeader(offset=45670968, length=671904, version=0, fourCC=0, filename='mp_outpost_207.bsp.005f.bsp_lump', filesize=10456320)
-TRICOLL_BEVEL_STARTS | ExternalLumpHeader(offset=47000616, length=80448, version=0, fourCC=0, filename='mp_outpost_207.bsp.0060.bsp_lump', filesize=1167482)
-TRICOLL_BEVEL_INDICES | ExternalLumpHeader(offset=46678824, length=321792, version=0, fourCC=0, filename='mp_outpost_207.bsp.0061.bsp_lump', filesize=3150832)
-LIGHTMAP_DATA_SKY | ExternalLumpHeader(offset=45625540, length=72, version=0, fourCC=0, filename='mp_outpost_207.bsp.0062.bsp_lump', filesize=27262976)
-CSM_AABB_NODES | ExternalLumpHeader(offset=1420968, length=937376, version=0, fourCC=0, filename='mp_outpost_207.bsp.0063.bsp_lump', filesize=102976)
-CSM_OBJ_REFS | ExternalLumpHeader(offset=2358344, length=302004, version=0, fourCC=0, filename='mp_outpost_207.bsp.0064.bsp_lump', filesize=9540)
-LIGHTPROBES | ExternalLumpHeader(offset=2660348, length=653520, version=0, fourCC=0, filename='mp_outpost_207.bsp.0065.bsp_lump', filesize=1521696)
-STATIC_PROP_LIGHTPROBE_INDEX | ExternalLumpHeader(offset=3313868, length=10456320, version=0, fourCC=0, filename='mp_outpost_207.bsp.0066.bsp_lump', filesize=56448)
-LIGHTPROBE_TREE | ExternalLumpHeader(offset=40114928, length=1167482, version=0, fourCC=0, filename='mp_outpost_207.bsp.0067.bsp_lump', filesize=182648)
-LIGHTPROBE_REFS | ExternalLumpHeader(offset=41282412, length=3150832, version=0, fourCC=0, filename='mp_outpost_207.bsp.0068.bsp_lump', filesize=672944)
-LIGHTMAP_DATA_REAL_TIME_LIGHTS | ExternalLumpHeader(offset=88454084, length=27262976, version=0, fourCC=0, filename='mp_outpost_207.bsp.0069.bsp_lump', filesize=13631488)
-CELL_BSP_NODES | ExternalLumpHeader(offset=17171240, length=102976, version=0, fourCC=0, filename='mp_outpost_207.bsp.006a.bsp_lump', filesize=2904)
-CELLS | ExternalLumpHeader(offset=17274216, length=9540, version=0, fourCC=0, filename='mp_outpost_207.bsp.006b.bsp_lump', filesize=944)
-PORTALS | ExternalLumpHeader(offset=140538528, length=1521696, version=0, fourCC=0, filename='mp_outpost_207.bsp.006c.bsp_lump', filesize=15444)
-PORTAL_VERTS | ExternalLumpHeader(offset=142060224, length=56448, version=0, fourCC=0, filename='mp_outpost_207.bsp.006d.bsp_lump', filesize=12732)
-PORTAL_EDGES | ExternalLumpHeader(offset=139682936, length=182648, version=0, fourCC=0, filename='mp_outpost_207.bsp.006e.bsp_lump', filesize=2796)
-PORTAL_VERT_EDGES | ExternalLumpHeader(offset=139865584, length=672944, version=0, fourCC=0, filename='mp_outpost_207.bsp.006f.bsp_lump', filesize=16976)
-PORTAL_VERT_REFS | ExternalLumpHeader(offset=115717060, length=13631488, version=0, fourCC=0, filename='mp_outpost_207.bsp.0070.bsp_lump', filesize=5468)
-PORTAL_EDGE_REFS | ExternalLumpHeader(offset=13773036, length=2904, version=0, fourCC=0, filename='mp_outpost_207.bsp.0071.bsp_lump', filesize=5468)
-PORTAL_EDGE_ISECT_EDGE | ExternalLumpHeader(offset=13775940, length=944, version=0, fourCC=0, filename='mp_outpost_207.bsp.0072.bsp_lump', filesize=12944)
-PORTAL_EDGE_ISECT_AT_VERT | ExternalLumpHeader(offset=13776884, length=15444, version=0, fourCC=0, filename='mp_outpost_207.bsp.0073.bsp_lump', filesize=12944)
-PORTAL_EDGE_ISECT_HEADER | ExternalLumpHeader(offset=13792328, length=12732, version=0, fourCC=0, filename='mp_outpost_207.bsp.0074.bsp_lump', filesize=5592)
-OCCLUSION_MESH_VERTS | ExternalLumpHeader(offset=13805060, length=2796, version=0, fourCC=0, filename='mp_outpost_207.bsp.0075.bsp_lump', filesize=8484)
-OCCLUSION_MESH_INDICES | ExternalLumpHeader(offset=13807856, length=16976, version=0, fourCC=0, filename='mp_outpost_207.bsp.0076.bsp_lump', filesize=8436)
-CELL_AABB_NODES | ExternalLumpHeader(offset=13824832, length=5468, version=0, fourCC=0, filename='mp_outpost_207.bsp.0077.bsp_lump', filesize=683200)
-OBJ_REFS | ExternalLumpHeader(offset=13830300, length=5468, version=0, fourCC=0, filename='mp_outpost_207.bsp.0078.bsp_lump', filesize=51298)
-OBJ_REF_BOUNDS | ExternalLumpHeader(offset=13835768, length=12944, version=0, fourCC=0, filename='mp_outpost_207.bsp.0079.bsp_lump', filesize=820768)
-UNKNOWN_122 | LumpHeader(offset=13848712, length=12944, version=0, fourCC=0)
-LEVEL_INFO | ExternalLumpHeader(offset=13861656, length=5592, version=0, fourCC=0, filename='mp_outpost_207.bsp.007b.bsp_lump', filesize=28)
-SHADOW_MESH_OPAQUE_VERTS | ExternalLumpHeader(offset=13867248, length=8484, version=0, fourCC=0, filename='mp_outpost_207.bsp.007c.bsp_lump', filesize=1065000)
-SHADOW_MESH_ALPHA_VERTS | ExternalLumpHeader(offset=13875732, length=8436, version=0, fourCC=0, filename='mp_outpost_207.bsp.007d.bsp_lump', filesize=29220)
-SHADOW_MESH_INDICES | ExternalLumpHeader(offset=13884168, length=683200, version=0, fourCC=0, filename='mp_outpost_207.bsp.007e.bsp_lump', filesize=637338)
-SHADOW_MESH_MESHES | ExternalLumpHeader(offset=14567368, length=51298, version=0, fourCC=0, filename='mp_outpost_207.bsp.007f.bsp_lump', filesize=216)
-ENTITIES_env | ENTITIES01
-ENTITIES_fx | ENTITIES01
-ENTITIES_script | ENTITIES01
-ENTITIES_snd | ENTITIES01
-ENTITIES_spawn | ENTITIES01
+| Lump | External | Offset | Size | Version | FourCC |
+| :--- | :------- | :----- | :--- | :------ | :----- |
+ENTITIES | :heavy_check_mark: | 17283756 | 446626 | 0 | 0 |
+PLANES | :heavy_check_mark: | 22712 | 1398256 | 1 | 0 |
+TEXDATA | :heavy_check_mark: | 2064 | 9864 | 1 | 0 |
+VERTICES | :heavy_check_mark: | 47081064 | 5956812 | 0 | 0 |
+MODELS | :heavy_check_mark: | 13770188 | 2848 | 0 | 0 |
+ENTITY_PARTITIONS | :heavy_check_mark: | 17730384 | 28 | 0 | 0 |
+PHYS_COLLIDE | :heavy_check_mark: | 17730412 | 13689378 | 0 | 0 |
+VERTEX_NORMALS | :heavy_check_mark: | 129348548 | 10334388 | 0 | 0 |
+GAME_LUMP | :heavy_check_mark: | 142209588 | 1242792 | 0 | 0 |
+LEAF_WATERDATA | :x: | 142116672 | 0 | 1 | 0 |
+PAKFILE | :heavy_check_mark: | 143452380 | 745031 | 0 | 0 |
+CUBEMAPS | :heavy_check_mark: | 142116672 | 16 | 0 | 0 |
+TEXDATA_STRING_DATA | :heavy_check_mark: | 11928 | 9688 | 0 | 0 |
+TEXDATA_STRING_TABLE | :heavy_check_mark: | 21616 | 1096 | 0 | 0 |
+WORLDLIGHTS | :heavy_check_mark: | 142116688 | 92900 | 1 | 0 |
+PHYS_LEVEL | :x: | 31419792 | 0 | 16 | 0 |
+TRICOLL_TRIS | :heavy_check_mark: | 31419792 | 2334964 | 2 | 0 |
+TRICOLL_NODES | :heavy_check_mark: | 33754756 | 6228480 | 1 | 0 |
+TRICOLL_HEADERS | :heavy_check_mark: | 39983236 | 131692 | 1 | 0 |
+PHYSTRIS | :heavy_check_mark: | 44433244 | 1192265 | 0 | 0 |
+VERTS_UNLIT | :heavy_check_mark: | 53037876 | 105300 | 0 | 0 |
+VERTS_LIT_FLAT | :x: | 53143176 | 0 | 1 | 0 |
+VERTS_LIT_BUMP | :heavy_check_mark: | 53143176 | 31156356 | 1 | 0 |
+VERTS_UNLIT_TS | :x: | 84299532 | 0 | 0 | 0 |
+VERTS_RESERVED_4 | :x: | 84299532 | 0 | 0 | 0 |
+MESH_INDICES | :heavy_check_mark: | 84299532 | 3730356 | 0 | 0 |
+MESHES | :heavy_check_mark: | 88029888 | 195048 | 0 | 0 |
+MESH_BOUNDS | :heavy_check_mark: | 88224936 | 222912 | 0 | 0 |
+MATERIAL_SORT | :heavy_check_mark: | 88447848 | 6204 | 0 | 0 |
+LIGHTMAP_HEADERS | :heavy_check_mark: | 88454052 | 32 | 1 | 0 |
+LIGHTMAP_DATA_DXT5 | :x: | 115717060 | 0 | 0 | 0 |
+CM_GRID | :heavy_check_mark: | 45625512 | 28 | 0 | 0 |
+CM_GRIDCELLS | :heavy_check_mark: | 45625612 | 45356 | 0 | 0 |
+CM_GEO_SETS | :heavy_check_mark: | 46342872 | 335952 | 0 | 0 |
+CM_GEO_SET_BOUNDS | :heavy_check_mark: | 45670968 | 671904 | 0 | 0 |
+CM_PRIMS | :heavy_check_mark: | 47000616 | 80448 | 0 | 0 |
+CM_PRIM_BOUNDS | :heavy_check_mark: | 46678824 | 321792 | 0 | 0 |
+CM_UNIQUE_CONTENTS | :heavy_check_mark: | 45625540 | 72 | 0 | 0 |
+CM_BRUSHES | :heavy_check_mark: | 1420968 | 937376 | 0 | 0 |
+CM_BRUSH_SIDE_PLANE_OFFSETS | :heavy_check_mark: | 2358344 | 302004 | 0 | 0 |
+CM_BRUSH_SIDE_PROPS | :heavy_check_mark: | 2660348 | 653520 | 0 | 0 |
+CM_BRUSH_TEX_VECS | :heavy_check_mark: | 3313868 | 10456320 | 0 | 0 |
+TRICOLL_BEVEL_STARTS | :heavy_check_mark: | 40114928 | 1167482 | 0 | 0 |
+TRICOLL_BEVEL_INDICES | :heavy_check_mark: | 41282412 | 3150832 | 0 | 0 |
+LIGHTMAP_DATA_SKY | :heavy_check_mark: | 88454084 | 27262976 | 0 | 0 |
+CSM_AABB_NODES | :heavy_check_mark: | 17171240 | 102976 | 0 | 0 |
+CSM_OBJ_REFS | :heavy_check_mark: | 17274216 | 9540 | 0 | 0 |
+LIGHTPROBES | :heavy_check_mark: | 140538528 | 1521696 | 0 | 0 |
+STATIC_PROP_LIGHTPROBE_INDEX | :heavy_check_mark: | 142060224 | 56448 | 0 | 0 |
+LIGHTPROBE_TREE | :heavy_check_mark: | 139682936 | 182648 | 0 | 0 |
+LIGHTPROBE_REFS | :heavy_check_mark: | 139865584 | 672944 | 0 | 0 |
+LIGHTMAP_DATA_REAL_TIME_LIGHTS | :heavy_check_mark: | 115717060 | 13631488 | 0 | 0 |
+CELL_BSP_NODES | :heavy_check_mark: | 13773036 | 2904 | 0 | 0 |
+CELLS | :heavy_check_mark: | 13775940 | 944 | 0 | 0 |
+PORTALS | :heavy_check_mark: | 13776884 | 15444 | 0 | 0 |
+PORTAL_VERTS | :heavy_check_mark: | 13792328 | 12732 | 0 | 0 |
+PORTAL_EDGES | :heavy_check_mark: | 13805060 | 2796 | 0 | 0 |
+PORTAL_VERT_EDGES | :heavy_check_mark: | 13807856 | 16976 | 0 | 0 |
+PORTAL_VERT_REFS | :heavy_check_mark: | 13824832 | 5468 | 0 | 0 |
+PORTAL_EDGE_REFS | :heavy_check_mark: | 13830300 | 5468 | 0 | 0 |
+PORTAL_EDGE_ISECT_EDGE | :heavy_check_mark: | 13835768 | 12944 | 0 | 0 |
+PORTAL_EDGE_ISECT_AT_VERT | :heavy_check_mark: | 13848712 | 12944 | 0 | 0 |
+PORTAL_EDGE_ISECT_HEADER | :heavy_check_mark: | 13861656 | 5592 | 0 | 0 |
+OCCLUSION_MESH_VERTS | :heavy_check_mark: | 13867248 | 8484 | 0 | 0 |
+OCCLUSION_MESH_INDICES | :heavy_check_mark: | 13875732 | 8436 | 0 | 0 |
+CELL_AABB_NODES | :heavy_check_mark: | 13884168 | 683200 | 0 | 0 |
+OBJ_REFS | :heavy_check_mark: | 14567368 | 51298 | 0 | 0 |
+OBJ_REF_BOUNDS | :heavy_check_mark: | 14618668 | 820768 | 0 | 0 |
+LEVEL_INFO | :heavy_check_mark: | 15439436 | 28 | 0 | 0 |
+SHADOW_MESH_OPAQUE_VERTS | :heavy_check_mark: | 15439464 | 1065000 | 0 | 0 |
+SHADOW_MESH_ALPHA_VERTS | :heavy_check_mark: | 16504464 | 29220 | 0 | 0 |
+SHADOW_MESH_INDICES | :heavy_check_mark: | 16533684 | 637338 | 0 | 0 |
+SHADOW_MESH_MESHES | :heavy_check_mark: | 17171024 | 216 | 0 | 0 |
 </details>
 
 ### OVERLOOK
 <details>
   <summary>Click to expand</summary>
 
-| Lump | Header |
-| :--- | :----- |
-ENTITIES | ExternalLumpHeader(offset=14775144, length=392511, version=0, fourCC=0, filename='mp_overlook.bsp.0000.bsp_lump', filesize=392511)
-PLANES | ExternalLumpHeader(offset=20304, length=1162544, version=1, fourCC=0, filename='mp_overlook.bsp.0001.bsp_lump', filesize=1162544)
-TEXDATA | ExternalLumpHeader(offset=2064, length=8640, version=1, fourCC=0, filename='mp_overlook.bsp.0002.bsp_lump', filesize=8640)
-VERTICES | ExternalLumpHeader(offset=36263172, length=4435368, version=0, fourCC=0, filename='mp_overlook.bsp.0003.bsp_lump', filesize=4435368)
-VISIBILITY | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-NODES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TEXINFO | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-FACES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_8 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_9 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_10 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_11 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_12 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_13 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-MODELS | ExternalLumpHeader(offset=11377316, length=1344, version=0, fourCC=0, filename='mp_overlook.bsp.000e.bsp_lump', filesize=1344)
-UNUSED_16 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_17 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_18 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_19 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_20 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_21 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_22 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_23 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-ENTITY_PARTITIONS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_overlook.bsp.0018.bsp_lump', filesize=28)
-UNKNOWN_25 | LumpHeader(offset=15167656, length=28, version=0, fourCC=0)
-UNKNOWN_26 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_27 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_28 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PHYS_COLLIDE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_overlook.bsp.001d.bsp_lump', filesize=11714650)
-VERTEX_NORMALS | ExternalLumpHeader(offset=15167684, length=11714650, version=0, fourCC=0, filename='mp_overlook.bsp.001e.bsp_lump', filesize=5504244)
-UNKNOWN_31 | LumpHeader(offset=126045000, length=5504244, version=0, fourCC=0)
-UNKNOWN_32 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_33 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_34 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-GAME_LUMP | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_overlook.bsp.0023.bsp_lump', filesize=1916076)
-LEAF_WATERDATA | LumpHeader(offset=135782768, length=1916076, version=0, fourCC=0)
-UNKNOWN_37 | LumpHeader(offset=135688136, length=0, version=1, fourCC=0)
-UNKNOWN_38 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_39 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PAKFILE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_overlook.bsp.0028.bsp_lump', filesize=1072648)
-UNKNOWN_41 | LumpHeader(offset=137698844, length=1072648, version=0, fourCC=0)
-CUBEMAPS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_overlook.bsp.002a.bsp_lump', filesize=32)
-TEXDATA_STRING_DATA | ExternalLumpHeader(offset=135688136, length=32, version=0, fourCC=0, filename='mp_overlook.bsp.002b.bsp_lump', filesize=8638)
-TEXDATA_STRING_TABLE | ExternalLumpHeader(offset=10704, length=8638, version=0, fourCC=0, filename='mp_overlook.bsp.002c.bsp_lump', filesize=960)
-UNKNOWN_45 | LumpHeader(offset=19344, length=960, version=0, fourCC=0)
-UNKNOWN_46 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_47 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_48 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_49 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_50 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_51 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_52 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_53 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-WORLDLIGHTS_HDR | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_overlook.bsp.0036.bsp_lump', filesize=94600)
-UNKNOWN_59 | LumpHeader(offset=135688168, length=94600, version=1, fourCC=0)
-PHYS_LEVEL | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_63 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_64 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_65 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_TRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_overlook.bsp.0042.bsp_lump', filesize=1206132)
-UNKNOWN_67 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_NODES | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_overlook.bsp.0044.bsp_lump', filesize=3212544)
-TRICOLL_HEADERS | ExternalLumpHeader(offset=26882336, length=0, version=16, fourCC=0, filename='mp_overlook.bsp.0045.bsp_lump', filesize=146784)
-PHYSTRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_overlook.bsp.0046.bsp_lump', filesize=953068)
-VERTS_UNLIT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_overlook.bsp.0047.bsp_lump', filesize=216820)
-VERTS_LIT_FLAT | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_LIT_BUMP | ExternalLumpHeader(offset=26882336, length=1206132, version=2, fourCC=0, filename='mp_overlook.bsp.0049.bsp_lump', filesize=27722728)
-VERTS_UNLIT_TS | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_BLINN_PHONG | LumpHeader(offset=28088468, length=3212544, version=1, fourCC=0)
-VERTS_RESERVED_5 | LumpHeader(offset=31301012, length=146784, version=1, fourCC=0)
-VERTS_RESERVED_6 | LumpHeader(offset=33581144, length=953068, version=0, fourCC=0)
-VERTS_RESERVED_7 | LumpHeader(offset=40698540, length=216820, version=0, fourCC=0)
-MESH_INDICES | ExternalLumpHeader(offset=40915360, length=0, version=1, fourCC=0, filename='mp_overlook.bsp.004f.bsp_lump', filesize=3115284)
-MESHES | ExternalLumpHeader(offset=40915360, length=27722728, version=1, fourCC=0, filename='mp_overlook.bsp.0050.bsp_lump', filesize=377412)
-MESH_BOUNDS | ExternalLumpHeader(offset=68638088, length=0, version=0, fourCC=0, filename='mp_overlook.bsp.0051.bsp_lump', filesize=431328)
-MATERIAL_SORT | ExternalLumpHeader(offset=68638088, length=0, version=0, fourCC=0, filename='mp_overlook.bsp.0052.bsp_lump', filesize=5472)
-LIGHTMAP_HEADERS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_overlook.bsp.0053.bsp_lump', filesize=40)
-LIGHTMAP_DATA_DXT5 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-CM_GRID | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_overlook.bsp.0055.bsp_lump', filesize=28)
-CM_GRIDCELLS | ExternalLumpHeader(offset=68638088, length=3115284, version=0, fourCC=0, filename='mp_overlook.bsp.0056.bsp_lump', filesize=52248)
-CM_GEO_SETS | ExternalLumpHeader(offset=71753372, length=377412, version=0, fourCC=0, filename='mp_overlook.bsp.0057.bsp_lump', filesize=453112)
-CM_GEO_SET_BOUNDS | ExternalLumpHeader(offset=72130784, length=431328, version=0, fourCC=0, filename='mp_overlook.bsp.0058.bsp_lump', filesize=906224)
-CM_PRIMS | ExternalLumpHeader(offset=72562112, length=5472, version=0, fourCC=0, filename='mp_overlook.bsp.0059.bsp_lump', filesize=63452)
-CM_PRIM_BOUNDS | ExternalLumpHeader(offset=72567584, length=40, version=1, fourCC=0, filename='mp_overlook.bsp.005a.bsp_lump', filesize=253808)
-CM_UNIQUE_CONTENTS | ExternalLumpHeader(offset=108219208, length=0, version=0, fourCC=0, filename='mp_overlook.bsp.005b.bsp_lump', filesize=88)
-CM_BRUSHES | ExternalLumpHeader(offset=34534212, length=28, version=0, fourCC=0, filename='mp_overlook.bsp.005c.bsp_lump', filesize=902624)
-CM_BRUSH_SIDE_PLANE_OFFSETS | ExternalLumpHeader(offset=34534328, length=52248, version=0, fourCC=0, filename='mp_overlook.bsp.005d.bsp_lump', filesize=196534)
-CM_BRUSH_SIDE_PROPS | ExternalLumpHeader(offset=35492800, length=453112, version=0, fourCC=0, filename='mp_overlook.bsp.005e.bsp_lump', filesize=535018)
-CM_BRUSH_TEX_VECS | ExternalLumpHeader(offset=34586576, length=906224, version=0, fourCC=0, filename='mp_overlook.bsp.005f.bsp_lump', filesize=8560288)
-TRICOLL_BEVEL_STARTS | ExternalLumpHeader(offset=36199720, length=63452, version=0, fourCC=0, filename='mp_overlook.bsp.0060.bsp_lump', filesize=603066)
-TRICOLL_BEVEL_INDICES | ExternalLumpHeader(offset=35945912, length=253808, version=0, fourCC=0, filename='mp_overlook.bsp.0061.bsp_lump', filesize=1530280)
-LIGHTMAP_DATA_SKY | ExternalLumpHeader(offset=34534240, length=88, version=0, fourCC=0, filename='mp_overlook.bsp.0062.bsp_lump', filesize=35651584)
-CSM_AABB_NODES | ExternalLumpHeader(offset=1182848, length=902624, version=0, fourCC=0, filename='mp_overlook.bsp.0063.bsp_lump', filesize=105344)
-CSM_OBJ_REFS | ExternalLumpHeader(offset=2085472, length=196534, version=0, fourCC=0, filename='mp_overlook.bsp.0064.bsp_lump', filesize=11654)
-LIGHTPROBES | ExternalLumpHeader(offset=2282008, length=535018, version=0, fourCC=0, filename='mp_overlook.bsp.0065.bsp_lump', filesize=2446608)
-STATIC_PROP_LIGHTPROBE_INDEX | ExternalLumpHeader(offset=2817028, length=8560288, version=0, fourCC=0, filename='mp_overlook.bsp.0066.bsp_lump', filesize=88052)
-LIGHTPROBE_TREE | ExternalLumpHeader(offset=31447796, length=603066, version=0, fourCC=0, filename='mp_overlook.bsp.0067.bsp_lump', filesize=340632)
-LIGHTPROBE_REFS | ExternalLumpHeader(offset=32050864, length=1530280, version=0, fourCC=0, filename='mp_overlook.bsp.0068.bsp_lump', filesize=1263600)
-LIGHTMAP_DATA_REAL_TIME_LIGHTS | ExternalLumpHeader(offset=72567624, length=35651584, version=0, fourCC=0, filename='mp_overlook.bsp.0069.bsp_lump', filesize=17825792)
-CELL_BSP_NODES | ExternalLumpHeader(offset=14658144, length=105344, version=0, fourCC=0, filename='mp_overlook.bsp.006a.bsp_lump', filesize=2920)
-CELLS | ExternalLumpHeader(offset=14763488, length=11654, version=0, fourCC=0, filename='mp_overlook.bsp.006b.bsp_lump', filesize=896)
-PORTALS | ExternalLumpHeader(offset=133153476, length=2446608, version=0, fourCC=0, filename='mp_overlook.bsp.006c.bsp_lump', filesize=12924)
-PORTAL_VERTS | ExternalLumpHeader(offset=135600084, length=88052, version=0, fourCC=0, filename='mp_overlook.bsp.006d.bsp_lump', filesize=12144)
-PORTAL_EDGES | ExternalLumpHeader(offset=131549244, length=340632, version=0, fourCC=0, filename='mp_overlook.bsp.006e.bsp_lump', filesize=2776)
-PORTAL_VERT_EDGES | ExternalLumpHeader(offset=131889876, length=1263600, version=0, fourCC=0, filename='mp_overlook.bsp.006f.bsp_lump', filesize=16192)
-PORTAL_VERT_REFS | ExternalLumpHeader(offset=108219208, length=17825792, version=0, fourCC=0, filename='mp_overlook.bsp.0070.bsp_lump', filesize=4758)
-PORTAL_EDGE_REFS | ExternalLumpHeader(offset=11378660, length=2920, version=0, fourCC=0, filename='mp_overlook.bsp.0071.bsp_lump', filesize=4758)
-PORTAL_EDGE_ISECT_EDGE | ExternalLumpHeader(offset=11381580, length=896, version=0, fourCC=0, filename='mp_overlook.bsp.0072.bsp_lump', filesize=12576)
-PORTAL_EDGE_ISECT_AT_VERT | ExternalLumpHeader(offset=11382476, length=12924, version=0, fourCC=0, filename='mp_overlook.bsp.0073.bsp_lump', filesize=12576)
-PORTAL_EDGE_ISECT_HEADER | ExternalLumpHeader(offset=11395400, length=12144, version=0, fourCC=0, filename='mp_overlook.bsp.0074.bsp_lump', filesize=5552)
-OCCLUSION_MESH_VERTS | ExternalLumpHeader(offset=11407544, length=2776, version=0, fourCC=0, filename='mp_overlook.bsp.0075.bsp_lump', filesize=8904)
-OCCLUSION_MESH_INDICES | ExternalLumpHeader(offset=11410320, length=16192, version=0, fourCC=0, filename='mp_overlook.bsp.0076.bsp_lump', filesize=9606)
-CELL_AABB_NODES | ExternalLumpHeader(offset=11426512, length=4758, version=0, fourCC=0, filename='mp_overlook.bsp.0077.bsp_lump', filesize=738048)
-OBJ_REFS | ExternalLumpHeader(offset=11431272, length=4758, version=0, fourCC=0, filename='mp_overlook.bsp.0078.bsp_lump', filesize=78126)
-OBJ_REF_BOUNDS | ExternalLumpHeader(offset=11436032, length=12576, version=0, fourCC=0, filename='mp_overlook.bsp.0079.bsp_lump', filesize=1250016)
-UNKNOWN_122 | LumpHeader(offset=11448608, length=12576, version=0, fourCC=0)
-LEVEL_INFO | ExternalLumpHeader(offset=11461184, length=5552, version=0, fourCC=0, filename='mp_overlook.bsp.007b.bsp_lump', filesize=28)
-SHADOW_MESH_OPAQUE_VERTS | ExternalLumpHeader(offset=11466736, length=8904, version=0, fourCC=0, filename='mp_overlook.bsp.007c.bsp_lump', filesize=648948)
-SHADOW_MESH_ALPHA_VERTS | ExternalLumpHeader(offset=11475640, length=9606, version=0, fourCC=0, filename='mp_overlook.bsp.007d.bsp_lump', filesize=32460)
-SHADOW_MESH_INDICES | ExternalLumpHeader(offset=11485248, length=738048, version=0, fourCC=0, filename='mp_overlook.bsp.007e.bsp_lump', filesize=425088)
-SHADOW_MESH_MESHES | ExternalLumpHeader(offset=12223296, length=78126, version=0, fourCC=0, filename='mp_overlook.bsp.007f.bsp_lump', filesize=180)
-ENTITIES_env | ENTITIES01
-ENTITIES_fx | ENTITIES01
-ENTITIES_script | ENTITIES01
-ENTITIES_snd | ENTITIES01
-ENTITIES_spawn | ENTITIES01
+| Lump | External | Offset | Size | Version | FourCC |
+| :--- | :------- | :----- | :--- | :------ | :----- |
+ENTITIES | :heavy_check_mark: | 14775144 | 392511 | 0 | 0 |
+PLANES | :heavy_check_mark: | 20304 | 1162544 | 1 | 0 |
+TEXDATA | :heavy_check_mark: | 2064 | 8640 | 1 | 0 |
+VERTICES | :heavy_check_mark: | 36263172 | 4435368 | 0 | 0 |
+MODELS | :heavy_check_mark: | 11377316 | 1344 | 0 | 0 |
+ENTITY_PARTITIONS | :heavy_check_mark: | 15167656 | 28 | 0 | 0 |
+PHYS_COLLIDE | :heavy_check_mark: | 15167684 | 11714650 | 0 | 0 |
+VERTEX_NORMALS | :heavy_check_mark: | 126045000 | 5504244 | 0 | 0 |
+GAME_LUMP | :heavy_check_mark: | 135782768 | 1916076 | 0 | 0 |
+LEAF_WATERDATA | :x: | 135688136 | 0 | 1 | 0 |
+PAKFILE | :heavy_check_mark: | 137698844 | 1072648 | 0 | 0 |
+CUBEMAPS | :heavy_check_mark: | 135688136 | 32 | 0 | 0 |
+TEXDATA_STRING_DATA | :heavy_check_mark: | 10704 | 8638 | 0 | 0 |
+TEXDATA_STRING_TABLE | :heavy_check_mark: | 19344 | 960 | 0 | 0 |
+WORLDLIGHTS | :heavy_check_mark: | 135688168 | 94600 | 1 | 0 |
+PHYS_LEVEL | :x: | 26882336 | 0 | 16 | 0 |
+TRICOLL_TRIS | :heavy_check_mark: | 26882336 | 1206132 | 2 | 0 |
+TRICOLL_NODES | :heavy_check_mark: | 28088468 | 3212544 | 1 | 0 |
+TRICOLL_HEADERS | :heavy_check_mark: | 31301012 | 146784 | 1 | 0 |
+PHYSTRIS | :heavy_check_mark: | 33581144 | 953068 | 0 | 0 |
+VERTS_UNLIT | :heavy_check_mark: | 40698540 | 216820 | 0 | 0 |
+VERTS_LIT_FLAT | :x: | 40915360 | 0 | 1 | 0 |
+VERTS_LIT_BUMP | :heavy_check_mark: | 40915360 | 27722728 | 1 | 0 |
+VERTS_UNLIT_TS | :x: | 68638088 | 0 | 0 | 0 |
+VERTS_RESERVED_4 | :x: | 68638088 | 0 | 0 | 0 |
+MESH_INDICES | :heavy_check_mark: | 68638088 | 3115284 | 0 | 0 |
+MESHES | :heavy_check_mark: | 71753372 | 377412 | 0 | 0 |
+MESH_BOUNDS | :heavy_check_mark: | 72130784 | 431328 | 0 | 0 |
+MATERIAL_SORT | :heavy_check_mark: | 72562112 | 5472 | 0 | 0 |
+LIGHTMAP_HEADERS | :heavy_check_mark: | 72567584 | 40 | 1 | 0 |
+LIGHTMAP_DATA_DXT5 | :x: | 108219208 | 0 | 0 | 0 |
+CM_GRID | :heavy_check_mark: | 34534212 | 28 | 0 | 0 |
+CM_GRIDCELLS | :heavy_check_mark: | 34534328 | 52248 | 0 | 0 |
+CM_GEO_SETS | :heavy_check_mark: | 35492800 | 453112 | 0 | 0 |
+CM_GEO_SET_BOUNDS | :heavy_check_mark: | 34586576 | 906224 | 0 | 0 |
+CM_PRIMS | :heavy_check_mark: | 36199720 | 63452 | 0 | 0 |
+CM_PRIM_BOUNDS | :heavy_check_mark: | 35945912 | 253808 | 0 | 0 |
+CM_UNIQUE_CONTENTS | :heavy_check_mark: | 34534240 | 88 | 0 | 0 |
+CM_BRUSHES | :heavy_check_mark: | 1182848 | 902624 | 0 | 0 |
+CM_BRUSH_SIDE_PLANE_OFFSETS | :heavy_check_mark: | 2085472 | 196534 | 0 | 0 |
+CM_BRUSH_SIDE_PROPS | :heavy_check_mark: | 2282008 | 535018 | 0 | 0 |
+CM_BRUSH_TEX_VECS | :heavy_check_mark: | 2817028 | 8560288 | 0 | 0 |
+TRICOLL_BEVEL_STARTS | :heavy_check_mark: | 31447796 | 603066 | 0 | 0 |
+TRICOLL_BEVEL_INDICES | :heavy_check_mark: | 32050864 | 1530280 | 0 | 0 |
+LIGHTMAP_DATA_SKY | :heavy_check_mark: | 72567624 | 35651584 | 0 | 0 |
+CSM_AABB_NODES | :heavy_check_mark: | 14658144 | 105344 | 0 | 0 |
+CSM_OBJ_REFS | :heavy_check_mark: | 14763488 | 11654 | 0 | 0 |
+LIGHTPROBES | :heavy_check_mark: | 133153476 | 2446608 | 0 | 0 |
+STATIC_PROP_LIGHTPROBE_INDEX | :heavy_check_mark: | 135600084 | 88052 | 0 | 0 |
+LIGHTPROBE_TREE | :heavy_check_mark: | 131549244 | 340632 | 0 | 0 |
+LIGHTPROBE_REFS | :heavy_check_mark: | 131889876 | 1263600 | 0 | 0 |
+LIGHTMAP_DATA_REAL_TIME_LIGHTS | :heavy_check_mark: | 108219208 | 17825792 | 0 | 0 |
+CELL_BSP_NODES | :heavy_check_mark: | 11378660 | 2920 | 0 | 0 |
+CELLS | :heavy_check_mark: | 11381580 | 896 | 0 | 0 |
+PORTALS | :heavy_check_mark: | 11382476 | 12924 | 0 | 0 |
+PORTAL_VERTS | :heavy_check_mark: | 11395400 | 12144 | 0 | 0 |
+PORTAL_EDGES | :heavy_check_mark: | 11407544 | 2776 | 0 | 0 |
+PORTAL_VERT_EDGES | :heavy_check_mark: | 11410320 | 16192 | 0 | 0 |
+PORTAL_VERT_REFS | :heavy_check_mark: | 11426512 | 4758 | 0 | 0 |
+PORTAL_EDGE_REFS | :heavy_check_mark: | 11431272 | 4758 | 0 | 0 |
+PORTAL_EDGE_ISECT_EDGE | :heavy_check_mark: | 11436032 | 12576 | 0 | 0 |
+PORTAL_EDGE_ISECT_AT_VERT | :heavy_check_mark: | 11448608 | 12576 | 0 | 0 |
+PORTAL_EDGE_ISECT_HEADER | :heavy_check_mark: | 11461184 | 5552 | 0 | 0 |
+OCCLUSION_MESH_VERTS | :heavy_check_mark: | 11466736 | 8904 | 0 | 0 |
+OCCLUSION_MESH_INDICES | :heavy_check_mark: | 11475640 | 9606 | 0 | 0 |
+CELL_AABB_NODES | :heavy_check_mark: | 11485248 | 738048 | 0 | 0 |
+OBJ_REFS | :heavy_check_mark: | 12223296 | 78126 | 0 | 0 |
+OBJ_REF_BOUNDS | :heavy_check_mark: | 12301424 | 1250016 | 0 | 0 |
+LEVEL_INFO | :heavy_check_mark: | 13551440 | 28 | 0 | 0 |
+SHADOW_MESH_OPAQUE_VERTS | :heavy_check_mark: | 13551468 | 648948 | 0 | 0 |
+SHADOW_MESH_ALPHA_VERTS | :heavy_check_mark: | 14200416 | 32460 | 0 | 0 |
+SHADOW_MESH_INDICES | :heavy_check_mark: | 14232876 | 425088 | 0 | 0 |
+SHADOW_MESH_MESHES | :heavy_check_mark: | 14657964 | 180 | 0 | 0 |
 </details>
 
 ### RELIC
 <details>
   <summary>Click to expand</summary>
 
-| Lump | Header |
-| :--- | :----- |
-ENTITIES | ExternalLumpHeader(offset=10052148, length=397627, version=0, fourCC=0, filename='mp_relic.bsp.0000.bsp_lump', filesize=397627)
-PLANES | ExternalLumpHeader(offset=23960, length=776528, version=1, fourCC=0, filename='mp_relic.bsp.0001.bsp_lump', filesize=776528)
-TEXDATA | ExternalLumpHeader(offset=2064, length=10440, version=1, fourCC=0, filename='mp_relic.bsp.0002.bsp_lump', filesize=10440)
-VERTICES | ExternalLumpHeader(offset=36100068, length=7623096, version=0, fourCC=0, filename='mp_relic.bsp.0003.bsp_lump', filesize=7623096)
-VISIBILITY | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-NODES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TEXINFO | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-FACES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_8 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_9 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_10 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_11 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_12 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_13 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-MODELS | ExternalLumpHeader(offset=5431948, length=2208, version=0, fourCC=0, filename='mp_relic.bsp.000e.bsp_lump', filesize=2208)
-UNUSED_16 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_17 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_18 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_19 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_20 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_21 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_22 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_23 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-ENTITY_PARTITIONS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_relic.bsp.0018.bsp_lump', filesize=28)
-UNKNOWN_25 | LumpHeader(offset=10449776, length=28, version=0, fourCC=0)
-UNKNOWN_26 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_27 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_28 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PHYS_COLLIDE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_relic.bsp.001d.bsp_lump', filesize=5827944)
-VERTEX_NORMALS | ExternalLumpHeader(offset=10449804, length=5827944, version=0, fourCC=0, filename='mp_relic.bsp.001e.bsp_lump', filesize=19843596)
-UNKNOWN_31 | LumpHeader(offset=146799368, length=19843596, version=0, fourCC=0)
-UNKNOWN_32 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_33 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_34 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-GAME_LUMP | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_relic.bsp.0023.bsp_lump', filesize=1796892)
-LEAF_WATERDATA | LumpHeader(offset=170621672, length=1796892, version=0, fourCC=0)
-UNKNOWN_37 | LumpHeader(offset=170551856, length=0, version=1, fourCC=0)
-UNKNOWN_38 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_39 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PAKFILE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_relic.bsp.0028.bsp_lump', filesize=894569)
-UNKNOWN_41 | LumpHeader(offset=172418564, length=894569, version=0, fourCC=0)
-CUBEMAPS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_relic.bsp.002a.bsp_lump', filesize=16)
-TEXDATA_STRING_DATA | ExternalLumpHeader(offset=170551856, length=16, version=0, fourCC=0, filename='mp_relic.bsp.002b.bsp_lump', filesize=10296)
-TEXDATA_STRING_TABLE | ExternalLumpHeader(offset=12504, length=10296, version=0, fourCC=0, filename='mp_relic.bsp.002c.bsp_lump', filesize=1160)
-UNKNOWN_45 | LumpHeader(offset=22800, length=1160, version=0, fourCC=0)
-UNKNOWN_46 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_47 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_48 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_49 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_50 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_51 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_52 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_53 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-WORLDLIGHTS_HDR | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_relic.bsp.0036.bsp_lump', filesize=69800)
-UNKNOWN_59 | LumpHeader(offset=170551872, length=69800, version=1, fourCC=0)
-PHYS_LEVEL | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_63 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_64 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_65 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_TRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_relic.bsp.0042.bsp_lump', filesize=3255908)
-UNKNOWN_67 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_NODES | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_relic.bsp.0044.bsp_lump', filesize=8688960)
-TRICOLL_HEADERS | ExternalLumpHeader(offset=16277748, length=0, version=16, fourCC=0, filename='mp_relic.bsp.0045.bsp_lump', filesize=166100)
-PHYSTRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_relic.bsp.0046.bsp_lump', filesize=1415144)
-VERTS_UNLIT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_relic.bsp.0047.bsp_lump', filesize=80900)
-VERTS_LIT_FLAT | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_LIT_BUMP | ExternalLumpHeader(offset=16277748, length=3255908, version=2, fourCC=0, filename='mp_relic.bsp.0049.bsp_lump', filesize=40122060)
-VERTS_UNLIT_TS | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_BLINN_PHONG | LumpHeader(offset=19533656, length=8688960, version=1, fourCC=0)
-VERTS_RESERVED_5 | LumpHeader(offset=28222616, length=166100, version=1, fourCC=0)
-VERTS_RESERVED_6 | LumpHeader(offset=33293196, length=1415144, version=0, fourCC=0)
-VERTS_RESERVED_7 | LumpHeader(offset=43723164, length=80900, version=0, fourCC=0)
-MESH_INDICES | ExternalLumpHeader(offset=43804064, length=0, version=1, fourCC=0, filename='mp_relic.bsp.004f.bsp_lump', filesize=5106264)
-MESHES | ExternalLumpHeader(offset=43804064, length=40122060, version=1, fourCC=0, filename='mp_relic.bsp.0050.bsp_lump', filesize=163688)
-MESH_BOUNDS | ExternalLumpHeader(offset=83926124, length=0, version=0, fourCC=0, filename='mp_relic.bsp.0051.bsp_lump', filesize=187072)
-MATERIAL_SORT | ExternalLumpHeader(offset=83926124, length=0, version=0, fourCC=0, filename='mp_relic.bsp.0052.bsp_lump', filesize=6636)
-LIGHTMAP_HEADERS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_relic.bsp.0053.bsp_lump', filesize=48)
-LIGHTMAP_DATA_DXT5 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-CM_GRID | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_relic.bsp.0055.bsp_lump', filesize=28)
-CM_GRIDCELLS | ExternalLumpHeader(offset=83926124, length=5106264, version=0, fourCC=0, filename='mp_relic.bsp.0056.bsp_lump', filesize=29348)
-CM_GEO_SETS | ExternalLumpHeader(offset=89032388, length=163688, version=0, fourCC=0, filename='mp_relic.bsp.0057.bsp_lump', filesize=420968)
-CM_GEO_SET_BOUNDS | ExternalLumpHeader(offset=89196076, length=187072, version=0, fourCC=0, filename='mp_relic.bsp.0058.bsp_lump', filesize=841936)
-CM_PRIMS | ExternalLumpHeader(offset=89383148, length=6636, version=0, fourCC=0, filename='mp_relic.bsp.0059.bsp_lump', filesize=19872)
-CM_PRIM_BOUNDS | ExternalLumpHeader(offset=89389784, length=48, version=1, fourCC=0, filename='mp_relic.bsp.005a.bsp_lump', filesize=79488)
-CM_UNIQUE_CONTENTS | ExternalLumpHeader(offset=127662856, length=0, version=0, fourCC=0, filename='mp_relic.bsp.005b.bsp_lump', filesize=88)
-CM_BRUSHES | ExternalLumpHeader(offset=34708340, length=28, version=0, fourCC=0, filename='mp_relic.bsp.005c.bsp_lump', filesize=345696)
-CM_BRUSH_SIDE_PLANE_OFFSETS | ExternalLumpHeader(offset=34708456, length=29348, version=0, fourCC=0, filename='mp_relic.bsp.005d.bsp_lump', filesize=115664)
-CM_BRUSH_SIDE_PROPS | ExternalLumpHeader(offset=35579740, length=420968, version=0, fourCC=0, filename='mp_relic.bsp.005e.bsp_lump', filesize=245300)
-CM_BRUSH_TEX_VECS | ExternalLumpHeader(offset=34737804, length=841936, version=0, fourCC=0, filename='mp_relic.bsp.005f.bsp_lump', filesize=3924800)
-TRICOLL_BEVEL_STARTS | ExternalLumpHeader(offset=36080196, length=19872, version=0, fourCC=0, filename='mp_relic.bsp.0060.bsp_lump', filesize=1627954)
-TRICOLL_BEVEL_INDICES | ExternalLumpHeader(offset=36000708, length=79488, version=0, fourCC=0, filename='mp_relic.bsp.0061.bsp_lump', filesize=3276524)
-LIGHTMAP_DATA_SKY | ExternalLumpHeader(offset=34708368, length=88, version=0, fourCC=0, filename='mp_relic.bsp.0062.bsp_lump', filesize=38273024)
-CSM_AABB_NODES | ExternalLumpHeader(offset=800488, length=345696, version=0, fourCC=0, filename='mp_relic.bsp.0063.bsp_lump', filesize=110368)
-CSM_OBJ_REFS | ExternalLumpHeader(offset=1146184, length=115664, version=0, fourCC=0, filename='mp_relic.bsp.0064.bsp_lump', filesize=8270)
-LIGHTPROBES | ExternalLumpHeader(offset=1261848, length=245300, version=0, fourCC=0, filename='mp_relic.bsp.0065.bsp_lump', filesize=2061408)
-STATIC_PROP_LIGHTPROBE_INDEX | ExternalLumpHeader(offset=1507148, length=3924800, version=0, fourCC=0, filename='mp_relic.bsp.0066.bsp_lump', filesize=80676)
-LIGHTPROBE_TREE | ExternalLumpHeader(offset=28388716, length=1627954, version=0, fourCC=0, filename='mp_relic.bsp.0067.bsp_lump', filesize=365368)
-LIGHTPROBE_REFS | ExternalLumpHeader(offset=30016672, length=3276524, version=0, fourCC=0, filename='mp_relic.bsp.0068.bsp_lump', filesize=1401440)
-LIGHTMAP_DATA_REAL_TIME_LIGHTS | ExternalLumpHeader(offset=89389832, length=38273024, version=0, fourCC=0, filename='mp_relic.bsp.0069.bsp_lump', filesize=19136512)
-CELL_BSP_NODES | ExternalLumpHeader(offset=9933508, length=110368, version=0, fourCC=0, filename='mp_relic.bsp.006a.bsp_lump', filesize=11720)
-CELLS | ExternalLumpHeader(offset=10043876, length=8270, version=0, fourCC=0, filename='mp_relic.bsp.006b.bsp_lump', filesize=2648)
-PORTALS | ExternalLumpHeader(offset=168409772, length=2061408, version=0, fourCC=0, filename='mp_relic.bsp.006c.bsp_lump', filesize=34824)
-PORTAL_VERTS | ExternalLumpHeader(offset=170471180, length=80676, version=0, fourCC=0, filename='mp_relic.bsp.006d.bsp_lump', filesize=25344)
-PORTAL_EDGES | ExternalLumpHeader(offset=166642964, length=365368, version=0, fourCC=0, filename='mp_relic.bsp.006e.bsp_lump', filesize=5952)
-PORTAL_VERT_EDGES | ExternalLumpHeader(offset=167008332, length=1401440, version=0, fourCC=0, filename='mp_relic.bsp.006f.bsp_lump', filesize=33792)
-PORTAL_VERT_REFS | ExternalLumpHeader(offset=127662856, length=19136512, version=0, fourCC=0, filename='mp_relic.bsp.0070.bsp_lump', filesize=11592)
-PORTAL_EDGE_REFS | ExternalLumpHeader(offset=5434156, length=11720, version=0, fourCC=0, filename='mp_relic.bsp.0071.bsp_lump', filesize=11592)
-PORTAL_EDGE_ISECT_EDGE | ExternalLumpHeader(offset=5445876, length=2648, version=0, fourCC=0, filename='mp_relic.bsp.0072.bsp_lump', filesize=28928)
-PORTAL_EDGE_ISECT_AT_VERT | ExternalLumpHeader(offset=5448524, length=34824, version=0, fourCC=0, filename='mp_relic.bsp.0073.bsp_lump', filesize=28928)
-PORTAL_EDGE_ISECT_HEADER | ExternalLumpHeader(offset=5483348, length=25344, version=0, fourCC=0, filename='mp_relic.bsp.0074.bsp_lump', filesize=11904)
-OCCLUSION_MESH_VERTS | ExternalLumpHeader(offset=5508692, length=5952, version=0, fourCC=0, filename='mp_relic.bsp.0075.bsp_lump', filesize=11172)
-OCCLUSION_MESH_INDICES | ExternalLumpHeader(offset=5514644, length=33792, version=0, fourCC=0, filename='mp_relic.bsp.0076.bsp_lump', filesize=23388)
-CELL_AABB_NODES | ExternalLumpHeader(offset=5548436, length=11592, version=0, fourCC=0, filename='mp_relic.bsp.0077.bsp_lump', filesize=831744)
-OBJ_REFS | ExternalLumpHeader(offset=5560028, length=11592, version=0, fourCC=0, filename='mp_relic.bsp.0078.bsp_lump', filesize=64380)
-OBJ_REF_BOUNDS | ExternalLumpHeader(offset=5571620, length=28928, version=0, fourCC=0, filename='mp_relic.bsp.0079.bsp_lump', filesize=1030080)
-UNKNOWN_122 | LumpHeader(offset=5600548, length=28928, version=0, fourCC=0)
-LEVEL_INFO | ExternalLumpHeader(offset=5629476, length=11904, version=0, fourCC=0, filename='mp_relic.bsp.007b.bsp_lump', filesize=28)
-SHADOW_MESH_OPAQUE_VERTS | ExternalLumpHeader(offset=5641380, length=11172, version=0, fourCC=0, filename='mp_relic.bsp.007c.bsp_lump', filesize=1393524)
-SHADOW_MESH_ALPHA_VERTS | ExternalLumpHeader(offset=5652552, length=23388, version=0, fourCC=0, filename='mp_relic.bsp.007d.bsp_lump', filesize=12460)
-SHADOW_MESH_INDICES | ExternalLumpHeader(offset=5675940, length=831744, version=0, fourCC=0, filename='mp_relic.bsp.007e.bsp_lump', filesize=925062)
-SHADOW_MESH_MESHES | ExternalLumpHeader(offset=6507684, length=64380, version=0, fourCC=0, filename='mp_relic.bsp.007f.bsp_lump', filesize=288)
-ENTITIES_env | ENTITIES01
-ENTITIES_fx | ENTITIES01
-ENTITIES_script | ENTITIES01
-ENTITIES_snd | ENTITIES01
-ENTITIES_spawn | ENTITIES01
+| Lump | External | Offset | Size | Version | FourCC |
+| :--- | :------- | :----- | :--- | :------ | :----- |
+ENTITIES | :heavy_check_mark: | 10052148 | 397627 | 0 | 0 |
+PLANES | :heavy_check_mark: | 23960 | 776528 | 1 | 0 |
+TEXDATA | :heavy_check_mark: | 2064 | 10440 | 1 | 0 |
+VERTICES | :heavy_check_mark: | 36100068 | 7623096 | 0 | 0 |
+MODELS | :heavy_check_mark: | 5431948 | 2208 | 0 | 0 |
+ENTITY_PARTITIONS | :heavy_check_mark: | 10449776 | 28 | 0 | 0 |
+PHYS_COLLIDE | :heavy_check_mark: | 10449804 | 5827944 | 0 | 0 |
+VERTEX_NORMALS | :heavy_check_mark: | 146799368 | 19843596 | 0 | 0 |
+GAME_LUMP | :heavy_check_mark: | 170621672 | 1796892 | 0 | 0 |
+LEAF_WATERDATA | :x: | 170551856 | 0 | 1 | 0 |
+PAKFILE | :heavy_check_mark: | 172418564 | 894569 | 0 | 0 |
+CUBEMAPS | :heavy_check_mark: | 170551856 | 16 | 0 | 0 |
+TEXDATA_STRING_DATA | :heavy_check_mark: | 12504 | 10296 | 0 | 0 |
+TEXDATA_STRING_TABLE | :heavy_check_mark: | 22800 | 1160 | 0 | 0 |
+WORLDLIGHTS | :heavy_check_mark: | 170551872 | 69800 | 1 | 0 |
+PHYS_LEVEL | :x: | 16277748 | 0 | 16 | 0 |
+TRICOLL_TRIS | :heavy_check_mark: | 16277748 | 3255908 | 2 | 0 |
+TRICOLL_NODES | :heavy_check_mark: | 19533656 | 8688960 | 1 | 0 |
+TRICOLL_HEADERS | :heavy_check_mark: | 28222616 | 166100 | 1 | 0 |
+PHYSTRIS | :heavy_check_mark: | 33293196 | 1415144 | 0 | 0 |
+VERTS_UNLIT | :heavy_check_mark: | 43723164 | 80900 | 0 | 0 |
+VERTS_LIT_FLAT | :x: | 43804064 | 0 | 1 | 0 |
+VERTS_LIT_BUMP | :heavy_check_mark: | 43804064 | 40122060 | 1 | 0 |
+VERTS_UNLIT_TS | :x: | 83926124 | 0 | 0 | 0 |
+VERTS_RESERVED_4 | :x: | 83926124 | 0 | 0 | 0 |
+MESH_INDICES | :heavy_check_mark: | 83926124 | 5106264 | 0 | 0 |
+MESHES | :heavy_check_mark: | 89032388 | 163688 | 0 | 0 |
+MESH_BOUNDS | :heavy_check_mark: | 89196076 | 187072 | 0 | 0 |
+MATERIAL_SORT | :heavy_check_mark: | 89383148 | 6636 | 0 | 0 |
+LIGHTMAP_HEADERS | :heavy_check_mark: | 89389784 | 48 | 1 | 0 |
+LIGHTMAP_DATA_DXT5 | :x: | 127662856 | 0 | 0 | 0 |
+CM_GRID | :heavy_check_mark: | 34708340 | 28 | 0 | 0 |
+CM_GRIDCELLS | :heavy_check_mark: | 34708456 | 29348 | 0 | 0 |
+CM_GEO_SETS | :heavy_check_mark: | 35579740 | 420968 | 0 | 0 |
+CM_GEO_SET_BOUNDS | :heavy_check_mark: | 34737804 | 841936 | 0 | 0 |
+CM_PRIMS | :heavy_check_mark: | 36080196 | 19872 | 0 | 0 |
+CM_PRIM_BOUNDS | :heavy_check_mark: | 36000708 | 79488 | 0 | 0 |
+CM_UNIQUE_CONTENTS | :heavy_check_mark: | 34708368 | 88 | 0 | 0 |
+CM_BRUSHES | :heavy_check_mark: | 800488 | 345696 | 0 | 0 |
+CM_BRUSH_SIDE_PLANE_OFFSETS | :heavy_check_mark: | 1146184 | 115664 | 0 | 0 |
+CM_BRUSH_SIDE_PROPS | :heavy_check_mark: | 1261848 | 245300 | 0 | 0 |
+CM_BRUSH_TEX_VECS | :heavy_check_mark: | 1507148 | 3924800 | 0 | 0 |
+TRICOLL_BEVEL_STARTS | :heavy_check_mark: | 28388716 | 1627954 | 0 | 0 |
+TRICOLL_BEVEL_INDICES | :heavy_check_mark: | 30016672 | 3276524 | 0 | 0 |
+LIGHTMAP_DATA_SKY | :heavy_check_mark: | 89389832 | 38273024 | 0 | 0 |
+CSM_AABB_NODES | :heavy_check_mark: | 9933508 | 110368 | 0 | 0 |
+CSM_OBJ_REFS | :heavy_check_mark: | 10043876 | 8270 | 0 | 0 |
+LIGHTPROBES | :heavy_check_mark: | 168409772 | 2061408 | 0 | 0 |
+STATIC_PROP_LIGHTPROBE_INDEX | :heavy_check_mark: | 170471180 | 80676 | 0 | 0 |
+LIGHTPROBE_TREE | :heavy_check_mark: | 166642964 | 365368 | 0 | 0 |
+LIGHTPROBE_REFS | :heavy_check_mark: | 167008332 | 1401440 | 0 | 0 |
+LIGHTMAP_DATA_REAL_TIME_LIGHTS | :heavy_check_mark: | 127662856 | 19136512 | 0 | 0 |
+CELL_BSP_NODES | :heavy_check_mark: | 5434156 | 11720 | 0 | 0 |
+CELLS | :heavy_check_mark: | 5445876 | 2648 | 0 | 0 |
+PORTALS | :heavy_check_mark: | 5448524 | 34824 | 0 | 0 |
+PORTAL_VERTS | :heavy_check_mark: | 5483348 | 25344 | 0 | 0 |
+PORTAL_EDGES | :heavy_check_mark: | 5508692 | 5952 | 0 | 0 |
+PORTAL_VERT_EDGES | :heavy_check_mark: | 5514644 | 33792 | 0 | 0 |
+PORTAL_VERT_REFS | :heavy_check_mark: | 5548436 | 11592 | 0 | 0 |
+PORTAL_EDGE_REFS | :heavy_check_mark: | 5560028 | 11592 | 0 | 0 |
+PORTAL_EDGE_ISECT_EDGE | :heavy_check_mark: | 5571620 | 28928 | 0 | 0 |
+PORTAL_EDGE_ISECT_AT_VERT | :heavy_check_mark: | 5600548 | 28928 | 0 | 0 |
+PORTAL_EDGE_ISECT_HEADER | :heavy_check_mark: | 5629476 | 11904 | 0 | 0 |
+OCCLUSION_MESH_VERTS | :heavy_check_mark: | 5641380 | 11172 | 0 | 0 |
+OCCLUSION_MESH_INDICES | :heavy_check_mark: | 5652552 | 23388 | 0 | 0 |
+CELL_AABB_NODES | :heavy_check_mark: | 5675940 | 831744 | 0 | 0 |
+OBJ_REFS | :heavy_check_mark: | 6507684 | 64380 | 0 | 0 |
+OBJ_REF_BOUNDS | :heavy_check_mark: | 6572064 | 1030080 | 0 | 0 |
+LEVEL_INFO | :heavy_check_mark: | 7602144 | 28 | 0 | 0 |
+SHADOW_MESH_OPAQUE_VERTS | :heavy_check_mark: | 7602172 | 1393524 | 0 | 0 |
+SHADOW_MESH_ALPHA_VERTS | :heavy_check_mark: | 8995696 | 12460 | 0 | 0 |
+SHADOW_MESH_INDICES | :heavy_check_mark: | 9008156 | 925062 | 0 | 0 |
+SHADOW_MESH_MESHES | :heavy_check_mark: | 9933220 | 288 | 0 | 0 |
 </details>
 
 ### RISE
 <details>
   <summary>Click to expand</summary>
 
-| Lump | Header |
-| :--- | :----- |
-ENTITIES | ExternalLumpHeader(offset=11309360, length=287662, version=0, fourCC=0, filename='mp_rise.bsp.0000.bsp_lump', filesize=287662)
-PLANES | ExternalLumpHeader(offset=13392, length=661264, version=1, fourCC=0, filename='mp_rise.bsp.0001.bsp_lump', filesize=661264)
-TEXDATA | ExternalLumpHeader(offset=2064, length=5292, version=1, fourCC=0, filename='mp_rise.bsp.0002.bsp_lump', filesize=5292)
-VERTICES | ExternalLumpHeader(offset=35515668, length=8320320, version=0, fourCC=0, filename='mp_rise.bsp.0003.bsp_lump', filesize=8320320)
-VISIBILITY | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-NODES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TEXINFO | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-FACES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_8 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_9 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_10 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_11 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_12 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_13 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-MODELS | ExternalLumpHeader(offset=5840128, length=3648, version=0, fourCC=0, filename='mp_rise.bsp.000e.bsp_lump', filesize=3648)
-UNUSED_16 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_17 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_18 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_19 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_20 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_21 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_22 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_23 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-ENTITY_PARTITIONS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_rise.bsp.0018.bsp_lump', filesize=28)
-UNKNOWN_25 | LumpHeader(offset=11597024, length=28, version=0, fourCC=0)
-UNKNOWN_26 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_27 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_28 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PHYS_COLLIDE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_rise.bsp.001d.bsp_lump', filesize=6364782)
-VERTEX_NORMALS | ExternalLumpHeader(offset=11597052, length=6364782, version=0, fourCC=0, filename='mp_rise.bsp.001e.bsp_lump', filesize=19856676)
-UNKNOWN_31 | LumpHeader(offset=148969228, length=19856676, version=0, fourCC=0)
-UNKNOWN_32 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_33 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_34 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-GAME_LUMP | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_rise.bsp.0023.bsp_lump', filesize=1698704)
-LEAF_WATERDATA | ExternalLumpHeader(offset=172718200, length=1698704, version=0, fourCC=0, filename='mp_rise.bsp.0024.bsp_lump', filesize=12)
-UNKNOWN_37 | LumpHeader(offset=172646672, length=12, version=1, fourCC=0)
-UNKNOWN_38 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_39 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PAKFILE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_rise.bsp.0028.bsp_lump', filesize=850854)
-UNKNOWN_41 | LumpHeader(offset=174416904, length=850854, version=0, fourCC=0)
-CUBEMAPS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_rise.bsp.002a.bsp_lump', filesize=16)
-TEXDATA_STRING_DATA | ExternalLumpHeader(offset=172646684, length=16, version=0, fourCC=0, filename='mp_rise.bsp.002b.bsp_lump', filesize=5446)
-TEXDATA_STRING_TABLE | ExternalLumpHeader(offset=7356, length=5446, version=0, fourCC=0, filename='mp_rise.bsp.002c.bsp_lump', filesize=588)
-UNKNOWN_45 | LumpHeader(offset=12804, length=588, version=0, fourCC=0)
-UNKNOWN_46 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_47 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_48 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_49 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_50 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_51 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_52 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_53 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-WORLDLIGHTS_HDR | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_rise.bsp.0036.bsp_lump', filesize=71500)
-UNKNOWN_59 | LumpHeader(offset=172646700, length=71500, version=1, fourCC=0)
-PHYS_LEVEL | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_63 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_64 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_65 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_TRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_rise.bsp.0042.bsp_lump', filesize=2766316)
-UNKNOWN_67 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_NODES | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_rise.bsp.0044.bsp_lump', filesize=7383360)
-TRICOLL_HEADERS | ExternalLumpHeader(offset=17961836, length=0, version=16, fourCC=0, filename='mp_rise.bsp.0045.bsp_lump', filesize=228756)
-PHYSTRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_rise.bsp.0046.bsp_lump', filesize=1528883)
-VERTS_UNLIT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_rise.bsp.0047.bsp_lump', filesize=114960)
-VERTS_LIT_FLAT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_rise.bsp.0048.bsp_lump', filesize=900)
-VERTS_LIT_BUMP | ExternalLumpHeader(offset=17961836, length=2766316, version=2, fourCC=0, filename='mp_rise.bsp.0049.bsp_lump', filesize=49130180)
-VERTS_UNLIT_TS | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_BLINN_PHONG | LumpHeader(offset=20728152, length=7383360, version=1, fourCC=0)
-VERTS_RESERVED_5 | LumpHeader(offset=28111512, length=228756, version=1, fourCC=0)
-VERTS_RESERVED_6 | LumpHeader(offset=32729152, length=1528883, version=0, fourCC=0)
-VERTS_RESERVED_7 | LumpHeader(offset=43835988, length=114960, version=0, fourCC=0)
-MESH_INDICES | ExternalLumpHeader(offset=43950948, length=900, version=1, fourCC=0, filename='mp_rise.bsp.004f.bsp_lump', filesize=5833620)
-MESHES | ExternalLumpHeader(offset=43951848, length=49130180, version=1, fourCC=0, filename='mp_rise.bsp.0050.bsp_lump', filesize=235648)
-MESH_BOUNDS | ExternalLumpHeader(offset=93082028, length=0, version=0, fourCC=0, filename='mp_rise.bsp.0051.bsp_lump', filesize=269312)
-MATERIAL_SORT | ExternalLumpHeader(offset=93082028, length=0, version=0, fourCC=0, filename='mp_rise.bsp.0052.bsp_lump', filesize=3348)
-LIGHTMAP_HEADERS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_rise.bsp.0053.bsp_lump', filesize=56)
-LIGHTMAP_DATA_DXT5 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-CM_GRID | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_rise.bsp.0055.bsp_lump', filesize=28)
-CM_GRIDCELLS | ExternalLumpHeader(offset=93082028, length=5833620, version=0, fourCC=0, filename='mp_rise.bsp.0056.bsp_lump', filesize=44300)
-CM_GEO_SETS | ExternalLumpHeader(offset=98915648, length=235648, version=0, fourCC=0, filename='mp_rise.bsp.0057.bsp_lump', filesize=363192)
-CM_GEO_SET_BOUNDS | ExternalLumpHeader(offset=99151296, length=269312, version=0, fourCC=0, filename='mp_rise.bsp.0058.bsp_lump', filesize=726384)
-CM_PRIMS | ExternalLumpHeader(offset=99420608, length=3348, version=0, fourCC=0, filename='mp_rise.bsp.0059.bsp_lump', filesize=24728)
-CM_PRIM_BOUNDS | ExternalLumpHeader(offset=99423956, length=56, version=1, fourCC=0, filename='mp_rise.bsp.005a.bsp_lump', filesize=98912)
-CM_UNIQUE_CONTENTS | ExternalLumpHeader(offset=132454156, length=0, version=0, fourCC=0, filename='mp_rise.bsp.005b.bsp_lump', filesize=88)
-CM_BRUSHES | ExternalLumpHeader(offset=34258036, length=28, version=0, fourCC=0, filename='mp_rise.bsp.005c.bsp_lump', filesize=376832)
-CM_BRUSH_SIDE_PLANE_OFFSETS | ExternalLumpHeader(offset=34258152, length=44300, version=0, fourCC=0, filename='mp_rise.bsp.005d.bsp_lump', filesize=132574)
-CM_BRUSH_SIDE_PROPS | ExternalLumpHeader(offset=35028836, length=363192, version=0, fourCC=0, filename='mp_rise.bsp.005e.bsp_lump', filesize=273886)
-CM_BRUSH_TEX_VECS | ExternalLumpHeader(offset=34302452, length=726384, version=0, fourCC=0, filename='mp_rise.bsp.005f.bsp_lump', filesize=4382176)
-TRICOLL_BEVEL_STARTS | ExternalLumpHeader(offset=35490940, length=24728, version=0, fourCC=0, filename='mp_rise.bsp.0060.bsp_lump', filesize=1383158)
-TRICOLL_BEVEL_INDICES | ExternalLumpHeader(offset=35392028, length=98912, version=0, fourCC=0, filename='mp_rise.bsp.0061.bsp_lump', filesize=3005724)
-LIGHTMAP_DATA_SKY | ExternalLumpHeader(offset=34258064, length=88, version=0, fourCC=0, filename='mp_rise.bsp.0062.bsp_lump', filesize=33030144)
-CSM_AABB_NODES | ExternalLumpHeader(offset=674656, length=376832, version=0, fourCC=0, filename='mp_rise.bsp.0063.bsp_lump', filesize=107104)
-CSM_OBJ_REFS | ExternalLumpHeader(offset=1051488, length=132574, version=0, fourCC=0, filename='mp_rise.bsp.0064.bsp_lump', filesize=11380)
-LIGHTPROBES | ExternalLumpHeader(offset=1184064, length=273886, version=0, fourCC=0, filename='mp_rise.bsp.0065.bsp_lump', filesize=2191056)
-STATIC_PROP_LIGHTPROBE_INDEX | ExternalLumpHeader(offset=1457952, length=4382176, version=0, fourCC=0, filename='mp_rise.bsp.0066.bsp_lump', filesize=78536)
-LIGHTPROBE_TREE | ExternalLumpHeader(offset=28340268, length=1383158, version=0, fourCC=0, filename='mp_rise.bsp.0067.bsp_lump', filesize=333048)
-LIGHTPROBE_REFS | ExternalLumpHeader(offset=29723428, length=3005724, version=0, fourCC=0, filename='mp_rise.bsp.0068.bsp_lump', filesize=1218128)
-LIGHTMAP_DATA_REAL_TIME_LIGHTS | ExternalLumpHeader(offset=99424012, length=33030144, version=0, fourCC=0, filename='mp_rise.bsp.0069.bsp_lump', filesize=16515072)
-CELL_BSP_NODES | ExternalLumpHeader(offset=11190876, length=107104, version=0, fourCC=0, filename='mp_rise.bsp.006a.bsp_lump', filesize=23528)
-CELLS | ExternalLumpHeader(offset=11297980, length=11380, version=0, fourCC=0, filename='mp_rise.bsp.006b.bsp_lump', filesize=4200)
-PORTALS | ExternalLumpHeader(offset=170377080, length=2191056, version=0, fourCC=0, filename='mp_rise.bsp.006c.bsp_lump', filesize=57720)
-PORTAL_VERTS | ExternalLumpHeader(offset=172568136, length=78536, version=0, fourCC=0, filename='mp_rise.bsp.006d.bsp_lump', filesize=46008)
-PORTAL_EDGES | ExternalLumpHeader(offset=168825904, length=333048, version=0, fourCC=0, filename='mp_rise.bsp.006e.bsp_lump', filesize=10588)
-PORTAL_VERT_EDGES | ExternalLumpHeader(offset=169158952, length=1218128, version=0, fourCC=0, filename='mp_rise.bsp.006f.bsp_lump', filesize=61344)
-PORTAL_VERT_REFS | ExternalLumpHeader(offset=132454156, length=16515072, version=0, fourCC=0, filename='mp_rise.bsp.0070.bsp_lump', filesize=19508)
-PORTAL_EDGE_REFS | ExternalLumpHeader(offset=5843776, length=23528, version=0, fourCC=0, filename='mp_rise.bsp.0071.bsp_lump', filesize=19508)
-PORTAL_EDGE_ISECT_EDGE | ExternalLumpHeader(offset=5867304, length=4200, version=0, fourCC=0, filename='mp_rise.bsp.0072.bsp_lump', filesize=50736)
-PORTAL_EDGE_ISECT_AT_VERT | ExternalLumpHeader(offset=5871504, length=57720, version=0, fourCC=0, filename='mp_rise.bsp.0073.bsp_lump', filesize=50736)
-PORTAL_EDGE_ISECT_HEADER | ExternalLumpHeader(offset=5929224, length=46008, version=0, fourCC=0, filename='mp_rise.bsp.0074.bsp_lump', filesize=21176)
-OCCLUSION_MESH_VERTS | ExternalLumpHeader(offset=5975232, length=10588, version=0, fourCC=0, filename='mp_rise.bsp.0075.bsp_lump', filesize=26196)
-OCCLUSION_MESH_INDICES | ExternalLumpHeader(offset=5985820, length=61344, version=0, fourCC=0, filename='mp_rise.bsp.0076.bsp_lump', filesize=51642)
-CELL_AABB_NODES | ExternalLumpHeader(offset=6047164, length=19508, version=0, fourCC=0, filename='mp_rise.bsp.0077.bsp_lump', filesize=1157440)
-OBJ_REFS | ExternalLumpHeader(offset=6066672, length=19508, version=0, fourCC=0, filename='mp_rise.bsp.0078.bsp_lump', filesize=74634)
-OBJ_REF_BOUNDS | ExternalLumpHeader(offset=6086180, length=50736, version=0, fourCC=0, filename='mp_rise.bsp.0079.bsp_lump', filesize=1194144)
-UNKNOWN_122 | LumpHeader(offset=6136916, length=50736, version=0, fourCC=0)
-LEVEL_INFO | ExternalLumpHeader(offset=6187652, length=21176, version=0, fourCC=0, filename='mp_rise.bsp.007b.bsp_lump', filesize=28)
-SHADOW_MESH_OPAQUE_VERTS | ExternalLumpHeader(offset=6208828, length=26196, version=0, fourCC=0, filename='mp_rise.bsp.007c.bsp_lump', filesize=1223832)
-SHADOW_MESH_ALPHA_VERTS | ExternalLumpHeader(offset=6235024, length=51642, version=0, fourCC=0, filename='mp_rise.bsp.007d.bsp_lump', filesize=436260)
-SHADOW_MESH_INDICES | ExternalLumpHeader(offset=6286668, length=1157440, version=0, fourCC=0, filename='mp_rise.bsp.007e.bsp_lump', filesize=817602)
-SHADOW_MESH_MESHES | ExternalLumpHeader(offset=7444108, length=74634, version=0, fourCC=0, filename='mp_rise.bsp.007f.bsp_lump', filesize=264)
-ENTITIES_env | ENTITIES01
-ENTITIES_fx | ENTITIES01
-ENTITIES_script | ENTITIES01
-ENTITIES_snd | ENTITIES01
-ENTITIES_spawn | ENTITIES01
+| Lump | External | Offset | Size | Version | FourCC |
+| :--- | :------- | :----- | :--- | :------ | :----- |
+ENTITIES | :heavy_check_mark: | 11309360 | 287662 | 0 | 0 |
+PLANES | :heavy_check_mark: | 13392 | 661264 | 1 | 0 |
+TEXDATA | :heavy_check_mark: | 2064 | 5292 | 1 | 0 |
+VERTICES | :heavy_check_mark: | 35515668 | 8320320 | 0 | 0 |
+MODELS | :heavy_check_mark: | 5840128 | 3648 | 0 | 0 |
+ENTITY_PARTITIONS | :heavy_check_mark: | 11597024 | 28 | 0 | 0 |
+PHYS_COLLIDE | :heavy_check_mark: | 11597052 | 6364782 | 0 | 0 |
+VERTEX_NORMALS | :heavy_check_mark: | 148969228 | 19856676 | 0 | 0 |
+GAME_LUMP | :heavy_check_mark: | 172718200 | 1698704 | 0 | 0 |
+LEAF_WATERDATA | :heavy_check_mark: | 172646672 | 12 | 1 | 0 |
+PAKFILE | :heavy_check_mark: | 174416904 | 850854 | 0 | 0 |
+CUBEMAPS | :heavy_check_mark: | 172646684 | 16 | 0 | 0 |
+TEXDATA_STRING_DATA | :heavy_check_mark: | 7356 | 5446 | 0 | 0 |
+TEXDATA_STRING_TABLE | :heavy_check_mark: | 12804 | 588 | 0 | 0 |
+WORLDLIGHTS | :heavy_check_mark: | 172646700 | 71500 | 1 | 0 |
+PHYS_LEVEL | :x: | 17961836 | 0 | 16 | 0 |
+TRICOLL_TRIS | :heavy_check_mark: | 17961836 | 2766316 | 2 | 0 |
+TRICOLL_NODES | :heavy_check_mark: | 20728152 | 7383360 | 1 | 0 |
+TRICOLL_HEADERS | :heavy_check_mark: | 28111512 | 228756 | 1 | 0 |
+PHYSTRIS | :heavy_check_mark: | 32729152 | 1528883 | 0 | 0 |
+VERTS_UNLIT | :heavy_check_mark: | 43835988 | 114960 | 0 | 0 |
+VERTS_LIT_FLAT | :heavy_check_mark: | 43950948 | 900 | 1 | 0 |
+VERTS_LIT_BUMP | :heavy_check_mark: | 43951848 | 49130180 | 1 | 0 |
+VERTS_UNLIT_TS | :x: | 93082028 | 0 | 0 | 0 |
+VERTS_RESERVED_4 | :x: | 93082028 | 0 | 0 | 0 |
+MESH_INDICES | :heavy_check_mark: | 93082028 | 5833620 | 0 | 0 |
+MESHES | :heavy_check_mark: | 98915648 | 235648 | 0 | 0 |
+MESH_BOUNDS | :heavy_check_mark: | 99151296 | 269312 | 0 | 0 |
+MATERIAL_SORT | :heavy_check_mark: | 99420608 | 3348 | 0 | 0 |
+LIGHTMAP_HEADERS | :heavy_check_mark: | 99423956 | 56 | 1 | 0 |
+LIGHTMAP_DATA_DXT5 | :x: | 132454156 | 0 | 0 | 0 |
+CM_GRID | :heavy_check_mark: | 34258036 | 28 | 0 | 0 |
+CM_GRIDCELLS | :heavy_check_mark: | 34258152 | 44300 | 0 | 0 |
+CM_GEO_SETS | :heavy_check_mark: | 35028836 | 363192 | 0 | 0 |
+CM_GEO_SET_BOUNDS | :heavy_check_mark: | 34302452 | 726384 | 0 | 0 |
+CM_PRIMS | :heavy_check_mark: | 35490940 | 24728 | 0 | 0 |
+CM_PRIM_BOUNDS | :heavy_check_mark: | 35392028 | 98912 | 0 | 0 |
+CM_UNIQUE_CONTENTS | :heavy_check_mark: | 34258064 | 88 | 0 | 0 |
+CM_BRUSHES | :heavy_check_mark: | 674656 | 376832 | 0 | 0 |
+CM_BRUSH_SIDE_PLANE_OFFSETS | :heavy_check_mark: | 1051488 | 132574 | 0 | 0 |
+CM_BRUSH_SIDE_PROPS | :heavy_check_mark: | 1184064 | 273886 | 0 | 0 |
+CM_BRUSH_TEX_VECS | :heavy_check_mark: | 1457952 | 4382176 | 0 | 0 |
+TRICOLL_BEVEL_STARTS | :heavy_check_mark: | 28340268 | 1383158 | 0 | 0 |
+TRICOLL_BEVEL_INDICES | :heavy_check_mark: | 29723428 | 3005724 | 0 | 0 |
+LIGHTMAP_DATA_SKY | :heavy_check_mark: | 99424012 | 33030144 | 0 | 0 |
+CSM_AABB_NODES | :heavy_check_mark: | 11190876 | 107104 | 0 | 0 |
+CSM_OBJ_REFS | :heavy_check_mark: | 11297980 | 11380 | 0 | 0 |
+LIGHTPROBES | :heavy_check_mark: | 170377080 | 2191056 | 0 | 0 |
+STATIC_PROP_LIGHTPROBE_INDEX | :heavy_check_mark: | 172568136 | 78536 | 0 | 0 |
+LIGHTPROBE_TREE | :heavy_check_mark: | 168825904 | 333048 | 0 | 0 |
+LIGHTPROBE_REFS | :heavy_check_mark: | 169158952 | 1218128 | 0 | 0 |
+LIGHTMAP_DATA_REAL_TIME_LIGHTS | :heavy_check_mark: | 132454156 | 16515072 | 0 | 0 |
+CELL_BSP_NODES | :heavy_check_mark: | 5843776 | 23528 | 0 | 0 |
+CELLS | :heavy_check_mark: | 5867304 | 4200 | 0 | 0 |
+PORTALS | :heavy_check_mark: | 5871504 | 57720 | 0 | 0 |
+PORTAL_VERTS | :heavy_check_mark: | 5929224 | 46008 | 0 | 0 |
+PORTAL_EDGES | :heavy_check_mark: | 5975232 | 10588 | 0 | 0 |
+PORTAL_VERT_EDGES | :heavy_check_mark: | 5985820 | 61344 | 0 | 0 |
+PORTAL_VERT_REFS | :heavy_check_mark: | 6047164 | 19508 | 0 | 0 |
+PORTAL_EDGE_REFS | :heavy_check_mark: | 6066672 | 19508 | 0 | 0 |
+PORTAL_EDGE_ISECT_EDGE | :heavy_check_mark: | 6086180 | 50736 | 0 | 0 |
+PORTAL_EDGE_ISECT_AT_VERT | :heavy_check_mark: | 6136916 | 50736 | 0 | 0 |
+PORTAL_EDGE_ISECT_HEADER | :heavy_check_mark: | 6187652 | 21176 | 0 | 0 |
+OCCLUSION_MESH_VERTS | :heavy_check_mark: | 6208828 | 26196 | 0 | 0 |
+OCCLUSION_MESH_INDICES | :heavy_check_mark: | 6235024 | 51642 | 0 | 0 |
+CELL_AABB_NODES | :heavy_check_mark: | 6286668 | 1157440 | 0 | 0 |
+OBJ_REFS | :heavy_check_mark: | 7444108 | 74634 | 0 | 0 |
+OBJ_REF_BOUNDS | :heavy_check_mark: | 7518744 | 1194144 | 0 | 0 |
+LEVEL_INFO | :heavy_check_mark: | 8712888 | 28 | 0 | 0 |
+SHADOW_MESH_OPAQUE_VERTS | :heavy_check_mark: | 8712916 | 1223832 | 0 | 0 |
+SHADOW_MESH_ALPHA_VERTS | :heavy_check_mark: | 9936748 | 436260 | 0 | 0 |
+SHADOW_MESH_INDICES | :heavy_check_mark: | 10373008 | 817602 | 0 | 0 |
+SHADOW_MESH_MESHES | :heavy_check_mark: | 11190612 | 264 | 0 | 0 |
 </details>
 
 ### RUNOFF
 <details>
   <summary>Click to expand</summary>
 
-| Lump | Header |
-| :--- | :----- |
-ENTITIES | ExternalLumpHeader(offset=8844956, length=311205, version=0, fourCC=0, filename='mp_runoff.bsp.0000.bsp_lump', filesize=311205)
-PLANES | ExternalLumpHeader(offset=20936, length=187568, version=1, fourCC=0, filename='mp_runoff.bsp.0001.bsp_lump', filesize=187568)
-TEXDATA | ExternalLumpHeader(offset=2064, length=8820, version=1, fourCC=0, filename='mp_runoff.bsp.0002.bsp_lump', filesize=8820)
-VERTICES | ExternalLumpHeader(offset=29955260, length=8621772, version=0, fourCC=0, filename='mp_runoff.bsp.0003.bsp_lump', filesize=8621772)
-VISIBILITY | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-NODES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TEXINFO | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-FACES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_8 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_9 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_10 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_11 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_12 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_13 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-MODELS | ExternalLumpHeader(offset=3954368, length=1920, version=0, fourCC=0, filename='mp_runoff.bsp.000e.bsp_lump', filesize=1920)
-UNUSED_16 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_17 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_18 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_19 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_20 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_21 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_22 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_23 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-ENTITY_PARTITIONS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_runoff.bsp.0018.bsp_lump', filesize=28)
-UNKNOWN_25 | LumpHeader(offset=9156164, length=28, version=0, fourCC=0)
-UNKNOWN_26 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_27 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_28 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PHYS_COLLIDE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_runoff.bsp.001d.bsp_lump', filesize=5244712)
-VERTEX_NORMALS | ExternalLumpHeader(offset=9156192, length=5244712, version=0, fourCC=0, filename='mp_runoff.bsp.001e.bsp_lump', filesize=21209604)
-UNKNOWN_31 | LumpHeader(offset=182197196, length=21209604, version=0, fourCC=0)
-UNKNOWN_32 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_33 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_34 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-GAME_LUMP | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_runoff.bsp.0023.bsp_lump', filesize=877484)
-LEAF_WATERDATA | ExternalLumpHeader(offset=208820364, length=877484, version=0, fourCC=0, filename='mp_runoff.bsp.0024.bsp_lump', filesize=12)
-UNKNOWN_37 | LumpHeader(offset=208728236, length=12, version=1, fourCC=0)
-UNKNOWN_38 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_39 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PAKFILE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_runoff.bsp.0028.bsp_lump', filesize=513953)
-UNKNOWN_41 | LumpHeader(offset=209697848, length=513953, version=0, fourCC=0)
-CUBEMAPS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_runoff.bsp.002a.bsp_lump', filesize=16)
-TEXDATA_STRING_DATA | ExternalLumpHeader(offset=208728248, length=16, version=0, fourCC=0, filename='mp_runoff.bsp.002b.bsp_lump', filesize=9069)
-TEXDATA_STRING_TABLE | ExternalLumpHeader(offset=10884, length=9069, version=0, fourCC=0, filename='mp_runoff.bsp.002c.bsp_lump', filesize=980)
-UNKNOWN_45 | LumpHeader(offset=19956, length=980, version=0, fourCC=0)
-UNKNOWN_46 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_47 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_48 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_49 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_50 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_51 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_52 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_53 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-WORLDLIGHTS_HDR | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_runoff.bsp.0036.bsp_lump', filesize=92100)
-UNKNOWN_59 | LumpHeader(offset=208728264, length=92100, version=1, fourCC=0)
-PHYS_LEVEL | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_63 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_64 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_65 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_TRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_runoff.bsp.0042.bsp_lump', filesize=2369516)
-UNKNOWN_67 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_NODES | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_runoff.bsp.0044.bsp_lump', filesize=6310592)
-TRICOLL_HEADERS | ExternalLumpHeader(offset=14400904, length=0, version=16, fourCC=0, filename='mp_runoff.bsp.0045.bsp_lump', filesize=335324)
-PHYSTRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_runoff.bsp.0046.bsp_lump', filesize=1362544)
-VERTS_UNLIT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_runoff.bsp.0047.bsp_lump', filesize=103160)
-VERTS_LIT_FLAT | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_LIT_BUMP | ExternalLumpHeader(offset=14400904, length=2369516, version=2, fourCC=0, filename='mp_runoff.bsp.0049.bsp_lump', filesize=54851324)
-VERTS_UNLIT_TS | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_BLINN_PHONG | LumpHeader(offset=16770420, length=6310592, version=1, fourCC=0)
-VERTS_RESERVED_5 | LumpHeader(offset=23081012, length=335324, version=1, fourCC=0)
-VERTS_RESERVED_6 | LumpHeader(offset=27086276, length=1362544, version=0, fourCC=0)
-VERTS_RESERVED_7 | LumpHeader(offset=38577032, length=103160, version=0, fourCC=0)
-MESH_INDICES | ExternalLumpHeader(offset=38680192, length=0, version=1, fourCC=0, filename='mp_runoff.bsp.004f.bsp_lump', filesize=6195192)
-MESHES | ExternalLumpHeader(offset=38680192, length=54851324, version=1, fourCC=0, filename='mp_runoff.bsp.0050.bsp_lump', filesize=315392)
-MESH_BOUNDS | ExternalLumpHeader(offset=93531516, length=0, version=0, fourCC=0, filename='mp_runoff.bsp.0051.bsp_lump', filesize=360448)
-MATERIAL_SORT | ExternalLumpHeader(offset=93531516, length=0, version=0, fourCC=0, filename='mp_runoff.bsp.0052.bsp_lump', filesize=5664)
-LIGHTMAP_HEADERS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_runoff.bsp.0053.bsp_lump', filesize=56)
-LIGHTMAP_DATA_DXT5 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-CM_GRID | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_runoff.bsp.0055.bsp_lump', filesize=28)
-CM_GRIDCELLS | ExternalLumpHeader(offset=93531516, length=6195192, version=0, fourCC=0, filename='mp_runoff.bsp.0056.bsp_lump', filesize=41652)
-CM_GEO_SETS | ExternalLumpHeader(offset=99726708, length=315392, version=0, fourCC=0, filename='mp_runoff.bsp.0057.bsp_lump', filesize=422648)
-CM_GEO_SET_BOUNDS | ExternalLumpHeader(offset=100042100, length=360448, version=0, fourCC=0, filename='mp_runoff.bsp.0058.bsp_lump', filesize=845296)
-CM_PRIMS | ExternalLumpHeader(offset=100402548, length=5664, version=0, fourCC=0, filename='mp_runoff.bsp.0059.bsp_lump', filesize=39340)
-CM_PRIM_BOUNDS | ExternalLumpHeader(offset=100408212, length=56, version=1, fourCC=0, filename='mp_runoff.bsp.005a.bsp_lump', filesize=157360)
-CM_UNIQUE_CONTENTS | ExternalLumpHeader(offset=154934220, length=0, version=0, fourCC=0, filename='mp_runoff.bsp.005b.bsp_lump', filesize=116)
-CM_BRUSHES | ExternalLumpHeader(offset=28448820, length=28, version=0, fourCC=0, filename='mp_runoff.bsp.005c.bsp_lump', filesize=414528)
-CM_BRUSH_SIDE_PLANE_OFFSETS | ExternalLumpHeader(offset=28448964, length=41652, version=0, fourCC=0, filename='mp_runoff.bsp.005d.bsp_lump', filesize=38262)
-CM_BRUSH_SIDE_PROPS | ExternalLumpHeader(offset=29335912, length=422648, version=0, fourCC=0, filename='mp_runoff.bsp.005e.bsp_lump', filesize=193710)
-CM_BRUSH_TEX_VECS | ExternalLumpHeader(offset=28490616, length=845296, version=0, fourCC=0, filename='mp_runoff.bsp.005f.bsp_lump', filesize=3099360)
-TRICOLL_BEVEL_STARTS | ExternalLumpHeader(offset=29915920, length=39340, version=0, fourCC=0, filename='mp_runoff.bsp.0060.bsp_lump', filesize=1184758)
-TRICOLL_BEVEL_INDICES | ExternalLumpHeader(offset=29758560, length=157360, version=0, fourCC=0, filename='mp_runoff.bsp.0061.bsp_lump', filesize=2485180)
-LIGHTMAP_DATA_SKY | ExternalLumpHeader(offset=28448848, length=116, version=0, fourCC=0, filename='mp_runoff.bsp.0062.bsp_lump', filesize=54525952)
-CSM_AABB_NODES | ExternalLumpHeader(offset=208504, length=414528, version=0, fourCC=0, filename='mp_runoff.bsp.0063.bsp_lump', filesize=82112)
-CSM_OBJ_REFS | ExternalLumpHeader(offset=623032, length=38262, version=0, fourCC=0, filename='mp_runoff.bsp.0064.bsp_lump', filesize=7854)
-LIGHTPROBES | ExternalLumpHeader(offset=661296, length=193710, version=0, fourCC=0, filename='mp_runoff.bsp.0065.bsp_lump', filesize=2616480)
-STATIC_PROP_LIGHTPROBE_INDEX | ExternalLumpHeader(offset=855008, length=3099360, version=0, fourCC=0, filename='mp_runoff.bsp.0066.bsp_lump', filesize=39156)
-LIGHTPROBE_TREE | ExternalLumpHeader(offset=23416336, length=1184758, version=0, fourCC=0, filename='mp_runoff.bsp.0067.bsp_lump', filesize=541720)
-LIGHTPROBE_REFS | ExternalLumpHeader(offset=24601096, length=2485180, version=0, fourCC=0, filename='mp_runoff.bsp.0068.bsp_lump', filesize=2124080)
-LIGHTMAP_DATA_REAL_TIME_LIGHTS | ExternalLumpHeader(offset=100408268, length=54525952, version=0, fourCC=0, filename='mp_runoff.bsp.0069.bsp_lump', filesize=27262976)
-CELL_BSP_NODES | ExternalLumpHeader(offset=8754988, length=82112, version=0, fourCC=0, filename='mp_runoff.bsp.006a.bsp_lump', filesize=4200)
-CELLS | ExternalLumpHeader(offset=8837100, length=7854, version=0, fourCC=0, filename='mp_runoff.bsp.006b.bsp_lump', filesize=1312)
-PORTALS | ExternalLumpHeader(offset=206072600, length=2616480, version=0, fourCC=0, filename='mp_runoff.bsp.006c.bsp_lump', filesize=18708)
-PORTAL_VERTS | ExternalLumpHeader(offset=208689080, length=39156, version=0, fourCC=0, filename='mp_runoff.bsp.006d.bsp_lump', filesize=16176)
-PORTAL_EDGES | ExternalLumpHeader(offset=203406800, length=541720, version=0, fourCC=0, filename='mp_runoff.bsp.006e.bsp_lump', filesize=3308)
-PORTAL_VERT_EDGES | ExternalLumpHeader(offset=203948520, length=2124080, version=0, fourCC=0, filename='mp_runoff.bsp.006f.bsp_lump', filesize=21568)
-PORTAL_VERT_REFS | ExternalLumpHeader(offset=154934220, length=27262976, version=0, fourCC=0, filename='mp_runoff.bsp.0070.bsp_lump', filesize=6642)
-PORTAL_EDGE_REFS | ExternalLumpHeader(offset=3956288, length=4200, version=0, fourCC=0, filename='mp_runoff.bsp.0071.bsp_lump', filesize=6642)
-PORTAL_EDGE_ISECT_EDGE | ExternalLumpHeader(offset=3960488, length=1312, version=0, fourCC=0, filename='mp_runoff.bsp.0072.bsp_lump', filesize=16080)
-PORTAL_EDGE_ISECT_AT_VERT | ExternalLumpHeader(offset=3961800, length=18708, version=0, fourCC=0, filename='mp_runoff.bsp.0073.bsp_lump', filesize=16080)
-PORTAL_EDGE_ISECT_HEADER | ExternalLumpHeader(offset=3980508, length=16176, version=0, fourCC=0, filename='mp_runoff.bsp.0074.bsp_lump', filesize=6616)
-OCCLUSION_MESH_VERTS | ExternalLumpHeader(offset=3996684, length=3308, version=0, fourCC=0, filename='mp_runoff.bsp.0075.bsp_lump', filesize=11124)
-OCCLUSION_MESH_INDICES | ExternalLumpHeader(offset=3999992, length=21568, version=0, fourCC=0, filename='mp_runoff.bsp.0076.bsp_lump', filesize=11520)
-CELL_AABB_NODES | ExternalLumpHeader(offset=4021560, length=6642, version=0, fourCC=0, filename='mp_runoff.bsp.0077.bsp_lump', filesize=669120)
-OBJ_REFS | ExternalLumpHeader(offset=4028204, length=6642, version=0, fourCC=0, filename='mp_runoff.bsp.0078.bsp_lump', filesize=52960)
-OBJ_REF_BOUNDS | ExternalLumpHeader(offset=4034848, length=16080, version=0, fourCC=0, filename='mp_runoff.bsp.0079.bsp_lump', filesize=847360)
-UNKNOWN_122 | LumpHeader(offset=4050928, length=16080, version=0, fourCC=0)
-LEVEL_INFO | ExternalLumpHeader(offset=4067008, length=6616, version=0, fourCC=0, filename='mp_runoff.bsp.007b.bsp_lump', filesize=28)
-SHADOW_MESH_OPAQUE_VERTS | ExternalLumpHeader(offset=4073624, length=11124, version=0, fourCC=0, filename='mp_runoff.bsp.007c.bsp_lump', filesize=1913652)
-SHADOW_MESH_ALPHA_VERTS | ExternalLumpHeader(offset=4084748, length=11520, version=0, fourCC=0, filename='mp_runoff.bsp.007d.bsp_lump', filesize=52320)
-SHADOW_MESH_INDICES | ExternalLumpHeader(offset=4096268, length=669120, version=0, fourCC=0, filename='mp_runoff.bsp.007e.bsp_lump', filesize=1122966)
-SHADOW_MESH_MESHES | ExternalLumpHeader(offset=4765388, length=52960, version=0, fourCC=0, filename='mp_runoff.bsp.007f.bsp_lump', filesize=312)
-ENTITIES_env | ENTITIES01
-ENTITIES_fx | ENTITIES01
-ENTITIES_script | ENTITIES01
-ENTITIES_snd | ENTITIES01
-ENTITIES_spawn | ENTITIES01
+| Lump | External | Offset | Size | Version | FourCC |
+| :--- | :------- | :----- | :--- | :------ | :----- |
+ENTITIES | :heavy_check_mark: | 8844956 | 311205 | 0 | 0 |
+PLANES | :heavy_check_mark: | 20936 | 187568 | 1 | 0 |
+TEXDATA | :heavy_check_mark: | 2064 | 8820 | 1 | 0 |
+VERTICES | :heavy_check_mark: | 29955260 | 8621772 | 0 | 0 |
+MODELS | :heavy_check_mark: | 3954368 | 1920 | 0 | 0 |
+ENTITY_PARTITIONS | :heavy_check_mark: | 9156164 | 28 | 0 | 0 |
+PHYS_COLLIDE | :heavy_check_mark: | 9156192 | 5244712 | 0 | 0 |
+VERTEX_NORMALS | :heavy_check_mark: | 182197196 | 21209604 | 0 | 0 |
+GAME_LUMP | :heavy_check_mark: | 208820364 | 877484 | 0 | 0 |
+LEAF_WATERDATA | :heavy_check_mark: | 208728236 | 12 | 1 | 0 |
+PAKFILE | :heavy_check_mark: | 209697848 | 513953 | 0 | 0 |
+CUBEMAPS | :heavy_check_mark: | 208728248 | 16 | 0 | 0 |
+TEXDATA_STRING_DATA | :heavy_check_mark: | 10884 | 9069 | 0 | 0 |
+TEXDATA_STRING_TABLE | :heavy_check_mark: | 19956 | 980 | 0 | 0 |
+WORLDLIGHTS | :heavy_check_mark: | 208728264 | 92100 | 1 | 0 |
+PHYS_LEVEL | :x: | 14400904 | 0 | 16 | 0 |
+TRICOLL_TRIS | :heavy_check_mark: | 14400904 | 2369516 | 2 | 0 |
+TRICOLL_NODES | :heavy_check_mark: | 16770420 | 6310592 | 1 | 0 |
+TRICOLL_HEADERS | :heavy_check_mark: | 23081012 | 335324 | 1 | 0 |
+PHYSTRIS | :heavy_check_mark: | 27086276 | 1362544 | 0 | 0 |
+VERTS_UNLIT | :heavy_check_mark: | 38577032 | 103160 | 0 | 0 |
+VERTS_LIT_FLAT | :x: | 38680192 | 0 | 1 | 0 |
+VERTS_LIT_BUMP | :heavy_check_mark: | 38680192 | 54851324 | 1 | 0 |
+VERTS_UNLIT_TS | :x: | 93531516 | 0 | 0 | 0 |
+VERTS_RESERVED_4 | :x: | 93531516 | 0 | 0 | 0 |
+MESH_INDICES | :heavy_check_mark: | 93531516 | 6195192 | 0 | 0 |
+MESHES | :heavy_check_mark: | 99726708 | 315392 | 0 | 0 |
+MESH_BOUNDS | :heavy_check_mark: | 100042100 | 360448 | 0 | 0 |
+MATERIAL_SORT | :heavy_check_mark: | 100402548 | 5664 | 0 | 0 |
+LIGHTMAP_HEADERS | :heavy_check_mark: | 100408212 | 56 | 1 | 0 |
+LIGHTMAP_DATA_DXT5 | :x: | 154934220 | 0 | 0 | 0 |
+CM_GRID | :heavy_check_mark: | 28448820 | 28 | 0 | 0 |
+CM_GRIDCELLS | :heavy_check_mark: | 28448964 | 41652 | 0 | 0 |
+CM_GEO_SETS | :heavy_check_mark: | 29335912 | 422648 | 0 | 0 |
+CM_GEO_SET_BOUNDS | :heavy_check_mark: | 28490616 | 845296 | 0 | 0 |
+CM_PRIMS | :heavy_check_mark: | 29915920 | 39340 | 0 | 0 |
+CM_PRIM_BOUNDS | :heavy_check_mark: | 29758560 | 157360 | 0 | 0 |
+CM_UNIQUE_CONTENTS | :heavy_check_mark: | 28448848 | 116 | 0 | 0 |
+CM_BRUSHES | :heavy_check_mark: | 208504 | 414528 | 0 | 0 |
+CM_BRUSH_SIDE_PLANE_OFFSETS | :heavy_check_mark: | 623032 | 38262 | 0 | 0 |
+CM_BRUSH_SIDE_PROPS | :heavy_check_mark: | 661296 | 193710 | 0 | 0 |
+CM_BRUSH_TEX_VECS | :heavy_check_mark: | 855008 | 3099360 | 0 | 0 |
+TRICOLL_BEVEL_STARTS | :heavy_check_mark: | 23416336 | 1184758 | 0 | 0 |
+TRICOLL_BEVEL_INDICES | :heavy_check_mark: | 24601096 | 2485180 | 0 | 0 |
+LIGHTMAP_DATA_SKY | :heavy_check_mark: | 100408268 | 54525952 | 0 | 0 |
+CSM_AABB_NODES | :heavy_check_mark: | 8754988 | 82112 | 0 | 0 |
+CSM_OBJ_REFS | :heavy_check_mark: | 8837100 | 7854 | 0 | 0 |
+LIGHTPROBES | :heavy_check_mark: | 206072600 | 2616480 | 0 | 0 |
+STATIC_PROP_LIGHTPROBE_INDEX | :heavy_check_mark: | 208689080 | 39156 | 0 | 0 |
+LIGHTPROBE_TREE | :heavy_check_mark: | 203406800 | 541720 | 0 | 0 |
+LIGHTPROBE_REFS | :heavy_check_mark: | 203948520 | 2124080 | 0 | 0 |
+LIGHTMAP_DATA_REAL_TIME_LIGHTS | :heavy_check_mark: | 154934220 | 27262976 | 0 | 0 |
+CELL_BSP_NODES | :heavy_check_mark: | 3956288 | 4200 | 0 | 0 |
+CELLS | :heavy_check_mark: | 3960488 | 1312 | 0 | 0 |
+PORTALS | :heavy_check_mark: | 3961800 | 18708 | 0 | 0 |
+PORTAL_VERTS | :heavy_check_mark: | 3980508 | 16176 | 0 | 0 |
+PORTAL_EDGES | :heavy_check_mark: | 3996684 | 3308 | 0 | 0 |
+PORTAL_VERT_EDGES | :heavy_check_mark: | 3999992 | 21568 | 0 | 0 |
+PORTAL_VERT_REFS | :heavy_check_mark: | 4021560 | 6642 | 0 | 0 |
+PORTAL_EDGE_REFS | :heavy_check_mark: | 4028204 | 6642 | 0 | 0 |
+PORTAL_EDGE_ISECT_EDGE | :heavy_check_mark: | 4034848 | 16080 | 0 | 0 |
+PORTAL_EDGE_ISECT_AT_VERT | :heavy_check_mark: | 4050928 | 16080 | 0 | 0 |
+PORTAL_EDGE_ISECT_HEADER | :heavy_check_mark: | 4067008 | 6616 | 0 | 0 |
+OCCLUSION_MESH_VERTS | :heavy_check_mark: | 4073624 | 11124 | 0 | 0 |
+OCCLUSION_MESH_INDICES | :heavy_check_mark: | 4084748 | 11520 | 0 | 0 |
+CELL_AABB_NODES | :heavy_check_mark: | 4096268 | 669120 | 0 | 0 |
+OBJ_REFS | :heavy_check_mark: | 4765388 | 52960 | 0 | 0 |
+OBJ_REF_BOUNDS | :heavy_check_mark: | 4818348 | 847360 | 0 | 0 |
+LEVEL_INFO | :heavy_check_mark: | 5665708 | 28 | 0 | 0 |
+SHADOW_MESH_OPAQUE_VERTS | :heavy_check_mark: | 5665736 | 1913652 | 0 | 0 |
+SHADOW_MESH_ALPHA_VERTS | :heavy_check_mark: | 7579388 | 52320 | 0 | 0 |
+SHADOW_MESH_INDICES | :heavy_check_mark: | 7631708 | 1122966 | 0 | 0 |
+SHADOW_MESH_MESHES | :heavy_check_mark: | 8754676 | 312 | 0 | 0 |
 </details>
 
 ### SANDTRAP
 <details>
   <summary>Click to expand</summary>
 
-| Lump | Header |
-| :--- | :----- |
-ENTITIES | ExternalLumpHeader(offset=5145228, length=329490, version=0, fourCC=0, filename='mp_sandtrap.bsp.0000.bsp_lump', filesize=329490)
-PLANES | ExternalLumpHeader(offset=16400, length=133104, version=1, fourCC=0, filename='mp_sandtrap.bsp.0001.bsp_lump', filesize=133104)
-TEXDATA | ExternalLumpHeader(offset=2064, length=6696, version=1, fourCC=0, filename='mp_sandtrap.bsp.0002.bsp_lump', filesize=6696)
-VERTICES | ExternalLumpHeader(offset=18089936, length=3527436, version=0, fourCC=0, filename='mp_sandtrap.bsp.0003.bsp_lump', filesize=3527436)
-VISIBILITY | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-NODES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TEXINFO | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-FACES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_8 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_9 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_10 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_11 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_12 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_13 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-MODELS | ExternalLumpHeader(offset=2176352, length=1536, version=0, fourCC=0, filename='mp_sandtrap.bsp.000e.bsp_lump', filesize=1536)
-UNUSED_16 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_17 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_18 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_19 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_20 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_21 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_22 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_23 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-ENTITY_PARTITIONS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_sandtrap.bsp.0018.bsp_lump', filesize=28)
-UNKNOWN_25 | LumpHeader(offset=5474720, length=28, version=0, fourCC=0)
-UNKNOWN_26 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_27 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_28 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PHYS_COLLIDE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_sandtrap.bsp.001d.bsp_lump', filesize=2859905)
-VERTEX_NORMALS | ExternalLumpHeader(offset=5474748, length=2859905, version=0, fourCC=0, filename='mp_sandtrap.bsp.001e.bsp_lump', filesize=7390740)
-UNKNOWN_31 | LumpHeader(offset=97451624, length=7390740, version=0, fourCC=0)
-UNKNOWN_32 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_33 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_34 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-GAME_LUMP | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_sandtrap.bsp.0023.bsp_lump', filesize=849720)
-LEAF_WATERDATA | LumpHeader(offset=109066172, length=849720, version=0, fourCC=0)
-UNKNOWN_37 | LumpHeader(offset=108965556, length=0, version=1, fourCC=0)
-UNKNOWN_38 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_39 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PAKFILE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_sandtrap.bsp.0028.bsp_lump', filesize=500372)
-UNKNOWN_41 | LumpHeader(offset=109915892, length=500372, version=0, fourCC=0)
-CUBEMAPS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_sandtrap.bsp.002a.bsp_lump', filesize=16)
-TEXDATA_STRING_DATA | ExternalLumpHeader(offset=108965556, length=16, version=0, fourCC=0, filename='mp_sandtrap.bsp.002b.bsp_lump', filesize=6893)
-TEXDATA_STRING_TABLE | ExternalLumpHeader(offset=8760, length=6893, version=0, fourCC=0, filename='mp_sandtrap.bsp.002c.bsp_lump', filesize=744)
-UNKNOWN_45 | LumpHeader(offset=15656, length=744, version=0, fourCC=0)
-UNKNOWN_46 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_47 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_48 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_49 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_50 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_51 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_52 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_53 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-WORLDLIGHTS_HDR | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_sandtrap.bsp.0036.bsp_lump', filesize=100600)
-UNKNOWN_59 | LumpHeader(offset=108965572, length=100600, version=1, fourCC=0)
-PHYS_LEVEL | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_63 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_64 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_65 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_TRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_sandtrap.bsp.0042.bsp_lump', filesize=1408180)
-UNKNOWN_67 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_NODES | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_sandtrap.bsp.0044.bsp_lump', filesize=3744256)
-TRICOLL_HEADERS | ExternalLumpHeader(offset=8334656, length=0, version=16, fourCC=0, filename='mp_sandtrap.bsp.0045.bsp_lump', filesize=331980)
-PHYSTRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_sandtrap.bsp.0046.bsp_lump', filesize=941469)
-VERTS_UNLIT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_sandtrap.bsp.0047.bsp_lump', filesize=92280)
-VERTS_LIT_FLAT | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_LIT_BUMP | ExternalLumpHeader(offset=8334656, length=1408180, version=2, fourCC=0, filename='mp_sandtrap.bsp.0049.bsp_lump', filesize=19494992)
-VERTS_UNLIT_TS | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_BLINN_PHONG | LumpHeader(offset=9742836, length=3744256, version=1, fourCC=0)
-VERTS_RESERVED_5 | LumpHeader(offset=13487092, length=331980, version=1, fourCC=0)
-VERTS_RESERVED_6 | LumpHeader(offset=15961736, length=941469, version=0, fourCC=0)
-VERTS_RESERVED_7 | LumpHeader(offset=21617372, length=92280, version=0, fourCC=0)
-MESH_INDICES | ExternalLumpHeader(offset=21709652, length=0, version=1, fourCC=0, filename='mp_sandtrap.bsp.004f.bsp_lump', filesize=2247240)
-MESHES | ExternalLumpHeader(offset=21709652, length=19494992, version=1, fourCC=0, filename='mp_sandtrap.bsp.0050.bsp_lump', filesize=241780)
-MESH_BOUNDS | ExternalLumpHeader(offset=41204644, length=0, version=0, fourCC=0, filename='mp_sandtrap.bsp.0051.bsp_lump', filesize=276320)
-MATERIAL_SORT | ExternalLumpHeader(offset=41204644, length=0, version=0, fourCC=0, filename='mp_sandtrap.bsp.0052.bsp_lump', filesize=4224)
-LIGHTMAP_HEADERS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_sandtrap.bsp.0053.bsp_lump', filesize=40)
-LIGHTMAP_DATA_DXT5 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-CM_GRID | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_sandtrap.bsp.0055.bsp_lump', filesize=28)
-CM_GRIDCELLS | ExternalLumpHeader(offset=41204644, length=2247240, version=0, fourCC=0, filename='mp_sandtrap.bsp.0056.bsp_lump', filesize=49480)
-CM_GEO_SETS | ExternalLumpHeader(offset=43451884, length=241780, version=0, fourCC=0, filename='mp_sandtrap.bsp.0057.bsp_lump', filesize=353760)
-CM_GEO_SET_BOUNDS | ExternalLumpHeader(offset=43693664, length=276320, version=0, fourCC=0, filename='mp_sandtrap.bsp.0058.bsp_lump', filesize=707520)
-CM_PRIMS | ExternalLumpHeader(offset=43969984, length=4224, version=0, fourCC=0, filename='mp_sandtrap.bsp.0059.bsp_lump', filesize=15176)
-CM_PRIM_BOUNDS | ExternalLumpHeader(offset=43974208, length=40, version=1, fourCC=0, filename='mp_sandtrap.bsp.005a.bsp_lump', filesize=60704)
-CM_UNIQUE_CONTENTS | ExternalLumpHeader(offset=79625832, length=0, version=0, fourCC=0, filename='mp_sandtrap.bsp.005b.bsp_lump', filesize=60)
-CM_BRUSHES | ExternalLumpHeader(offset=16903208, length=28, version=0, fourCC=0, filename='mp_sandtrap.bsp.005c.bsp_lump', filesize=192512)
-CM_BRUSH_SIDE_PLANE_OFFSETS | ExternalLumpHeader(offset=16903296, length=49480, version=0, fourCC=0, filename='mp_sandtrap.bsp.005d.bsp_lump', filesize=33726)
-CM_BRUSH_SIDE_PROPS | ExternalLumpHeader(offset=17660296, length=353760, version=0, fourCC=0, filename='mp_sandtrap.bsp.005e.bsp_lump', filesize=105918)
-CM_BRUSH_TEX_VECS | ExternalLumpHeader(offset=16952776, length=707520, version=0, fourCC=0, filename='mp_sandtrap.bsp.005f.bsp_lump', filesize=1694688)
-TRICOLL_BEVEL_STARTS | ExternalLumpHeader(offset=18074760, length=15176, version=0, fourCC=0, filename='mp_sandtrap.bsp.0060.bsp_lump', filesize=704090)
-TRICOLL_BEVEL_INDICES | ExternalLumpHeader(offset=18014056, length=60704, version=0, fourCC=0, filename='mp_sandtrap.bsp.0061.bsp_lump', filesize=1438572)
-LIGHTMAP_DATA_SKY | ExternalLumpHeader(offset=16903236, length=60, version=0, fourCC=0, filename='mp_sandtrap.bsp.0062.bsp_lump', filesize=35651584)
-CSM_AABB_NODES | ExternalLumpHeader(offset=149504, length=192512, version=0, fourCC=0, filename='mp_sandtrap.bsp.0063.bsp_lump', filesize=79776)
-CSM_OBJ_REFS | ExternalLumpHeader(offset=342016, length=33726, version=0, fourCC=0, filename='mp_sandtrap.bsp.0064.bsp_lump', filesize=5352)
-LIGHTPROBES | ExternalLumpHeader(offset=375744, length=105918, version=0, fourCC=0, filename='mp_sandtrap.bsp.0065.bsp_lump', filesize=2047920)
-STATIC_PROP_LIGHTPROBE_INDEX | ExternalLumpHeader(offset=481664, length=1694688, version=0, fourCC=0, filename='mp_sandtrap.bsp.0066.bsp_lump', filesize=37840)
-LIGHTPROBE_TREE | ExternalLumpHeader(offset=13819072, length=704090, version=0, fourCC=0, filename='mp_sandtrap.bsp.0067.bsp_lump', filesize=414824)
-LIGHTPROBE_REFS | ExternalLumpHeader(offset=14523164, length=1438572, version=0, fourCC=0, filename='mp_sandtrap.bsp.0068.bsp_lump', filesize=1622608)
-LIGHTMAP_DATA_REAL_TIME_LIGHTS | ExternalLumpHeader(offset=43974248, length=35651584, version=0, fourCC=0, filename='mp_sandtrap.bsp.0069.bsp_lump', filesize=17825792)
-CELL_BSP_NODES | ExternalLumpHeader(offset=5060100, length=79776, version=0, fourCC=0, filename='mp_sandtrap.bsp.006a.bsp_lump', filesize=9480)
-CELLS | ExternalLumpHeader(offset=5139876, length=5352, version=0, fourCC=0, filename='mp_sandtrap.bsp.006b.bsp_lump', filesize=1864)
-PORTALS | ExternalLumpHeader(offset=106879796, length=2047920, version=0, fourCC=0, filename='mp_sandtrap.bsp.006c.bsp_lump', filesize=24864)
-PORTAL_VERTS | ExternalLumpHeader(offset=108927716, length=37840, version=0, fourCC=0, filename='mp_sandtrap.bsp.006d.bsp_lump', filesize=19380)
-PORTAL_EDGES | ExternalLumpHeader(offset=104842364, length=414824, version=0, fourCC=0, filename='mp_sandtrap.bsp.006e.bsp_lump', filesize=4420)
-PORTAL_VERT_EDGES | ExternalLumpHeader(offset=105257188, length=1622608, version=0, fourCC=0, filename='mp_sandtrap.bsp.006f.bsp_lump', filesize=25840)
-PORTAL_VERT_REFS | ExternalLumpHeader(offset=79625832, length=17825792, version=0, fourCC=0, filename='mp_sandtrap.bsp.0070.bsp_lump', filesize=8280)
-PORTAL_EDGE_REFS | ExternalLumpHeader(offset=2177888, length=9480, version=0, fourCC=0, filename='mp_sandtrap.bsp.0071.bsp_lump', filesize=8280)
-PORTAL_EDGE_ISECT_EDGE | ExternalLumpHeader(offset=2187368, length=1864, version=0, fourCC=0, filename='mp_sandtrap.bsp.0072.bsp_lump', filesize=21328)
-PORTAL_EDGE_ISECT_AT_VERT | ExternalLumpHeader(offset=2189232, length=24864, version=0, fourCC=0, filename='mp_sandtrap.bsp.0073.bsp_lump', filesize=21328)
-PORTAL_EDGE_ISECT_HEADER | ExternalLumpHeader(offset=2214096, length=19380, version=0, fourCC=0, filename='mp_sandtrap.bsp.0074.bsp_lump', filesize=8840)
-OCCLUSION_MESH_VERTS | ExternalLumpHeader(offset=2233476, length=4420, version=0, fourCC=0, filename='mp_sandtrap.bsp.0075.bsp_lump', filesize=9636)
-OCCLUSION_MESH_INDICES | ExternalLumpHeader(offset=2237896, length=25840, version=0, fourCC=0, filename='mp_sandtrap.bsp.0076.bsp_lump', filesize=20328)
-CELL_AABB_NODES | ExternalLumpHeader(offset=2263736, length=8280, version=0, fourCC=0, filename='mp_sandtrap.bsp.0077.bsp_lump', filesize=566208)
-OBJ_REFS | ExternalLumpHeader(offset=2272016, length=8280, version=0, fourCC=0, filename='mp_sandtrap.bsp.0078.bsp_lump', filesize=41958)
-OBJ_REF_BOUNDS | ExternalLumpHeader(offset=2280296, length=21328, version=0, fourCC=0, filename='mp_sandtrap.bsp.0079.bsp_lump', filesize=671328)
-UNKNOWN_122 | LumpHeader(offset=2301624, length=21328, version=0, fourCC=0)
-LEVEL_INFO | ExternalLumpHeader(offset=2322952, length=8840, version=0, fourCC=0, filename='mp_sandtrap.bsp.007b.bsp_lump', filesize=28)
-SHADOW_MESH_OPAQUE_VERTS | ExternalLumpHeader(offset=2331792, length=9636, version=0, fourCC=0, filename='mp_sandtrap.bsp.007c.bsp_lump', filesize=825972)
-SHADOW_MESH_ALPHA_VERTS | ExternalLumpHeader(offset=2341428, length=20328, version=0, fourCC=0, filename='mp_sandtrap.bsp.007d.bsp_lump', filesize=28840)
-SHADOW_MESH_INDICES | ExternalLumpHeader(offset=2361756, length=566208, version=0, fourCC=0, filename='mp_sandtrap.bsp.007e.bsp_lump', filesize=563766)
-SHADOW_MESH_MESHES | ExternalLumpHeader(offset=2927964, length=41958, version=0, fourCC=0, filename='mp_sandtrap.bsp.007f.bsp_lump', filesize=240)
-ENTITIES_env | ENTITIES01
-ENTITIES_fx | ENTITIES01
-ENTITIES_script | ENTITIES01
-ENTITIES_snd | ENTITIES01
-ENTITIES_spawn | ENTITIES01
+| Lump | External | Offset | Size | Version | FourCC |
+| :--- | :------- | :----- | :--- | :------ | :----- |
+ENTITIES | :heavy_check_mark: | 5145228 | 329490 | 0 | 0 |
+PLANES | :heavy_check_mark: | 16400 | 133104 | 1 | 0 |
+TEXDATA | :heavy_check_mark: | 2064 | 6696 | 1 | 0 |
+VERTICES | :heavy_check_mark: | 18089936 | 3527436 | 0 | 0 |
+MODELS | :heavy_check_mark: | 2176352 | 1536 | 0 | 0 |
+ENTITY_PARTITIONS | :heavy_check_mark: | 5474720 | 28 | 0 | 0 |
+PHYS_COLLIDE | :heavy_check_mark: | 5474748 | 2859905 | 0 | 0 |
+VERTEX_NORMALS | :heavy_check_mark: | 97451624 | 7390740 | 0 | 0 |
+GAME_LUMP | :heavy_check_mark: | 109066172 | 849720 | 0 | 0 |
+LEAF_WATERDATA | :x: | 108965556 | 0 | 1 | 0 |
+PAKFILE | :heavy_check_mark: | 109915892 | 500372 | 0 | 0 |
+CUBEMAPS | :heavy_check_mark: | 108965556 | 16 | 0 | 0 |
+TEXDATA_STRING_DATA | :heavy_check_mark: | 8760 | 6893 | 0 | 0 |
+TEXDATA_STRING_TABLE | :heavy_check_mark: | 15656 | 744 | 0 | 0 |
+WORLDLIGHTS | :heavy_check_mark: | 108965572 | 100600 | 1 | 0 |
+PHYS_LEVEL | :x: | 8334656 | 0 | 16 | 0 |
+TRICOLL_TRIS | :heavy_check_mark: | 8334656 | 1408180 | 2 | 0 |
+TRICOLL_NODES | :heavy_check_mark: | 9742836 | 3744256 | 1 | 0 |
+TRICOLL_HEADERS | :heavy_check_mark: | 13487092 | 331980 | 1 | 0 |
+PHYSTRIS | :heavy_check_mark: | 15961736 | 941469 | 0 | 0 |
+VERTS_UNLIT | :heavy_check_mark: | 21617372 | 92280 | 0 | 0 |
+VERTS_LIT_FLAT | :x: | 21709652 | 0 | 1 | 0 |
+VERTS_LIT_BUMP | :heavy_check_mark: | 21709652 | 19494992 | 1 | 0 |
+VERTS_UNLIT_TS | :x: | 41204644 | 0 | 0 | 0 |
+VERTS_RESERVED_4 | :x: | 41204644 | 0 | 0 | 0 |
+MESH_INDICES | :heavy_check_mark: | 41204644 | 2247240 | 0 | 0 |
+MESHES | :heavy_check_mark: | 43451884 | 241780 | 0 | 0 |
+MESH_BOUNDS | :heavy_check_mark: | 43693664 | 276320 | 0 | 0 |
+MATERIAL_SORT | :heavy_check_mark: | 43969984 | 4224 | 0 | 0 |
+LIGHTMAP_HEADERS | :heavy_check_mark: | 43974208 | 40 | 1 | 0 |
+LIGHTMAP_DATA_DXT5 | :x: | 79625832 | 0 | 0 | 0 |
+CM_GRID | :heavy_check_mark: | 16903208 | 28 | 0 | 0 |
+CM_GRIDCELLS | :heavy_check_mark: | 16903296 | 49480 | 0 | 0 |
+CM_GEO_SETS | :heavy_check_mark: | 17660296 | 353760 | 0 | 0 |
+CM_GEO_SET_BOUNDS | :heavy_check_mark: | 16952776 | 707520 | 0 | 0 |
+CM_PRIMS | :heavy_check_mark: | 18074760 | 15176 | 0 | 0 |
+CM_PRIM_BOUNDS | :heavy_check_mark: | 18014056 | 60704 | 0 | 0 |
+CM_UNIQUE_CONTENTS | :heavy_check_mark: | 16903236 | 60 | 0 | 0 |
+CM_BRUSHES | :heavy_check_mark: | 149504 | 192512 | 0 | 0 |
+CM_BRUSH_SIDE_PLANE_OFFSETS | :heavy_check_mark: | 342016 | 33726 | 0 | 0 |
+CM_BRUSH_SIDE_PROPS | :heavy_check_mark: | 375744 | 105918 | 0 | 0 |
+CM_BRUSH_TEX_VECS | :heavy_check_mark: | 481664 | 1694688 | 0 | 0 |
+TRICOLL_BEVEL_STARTS | :heavy_check_mark: | 13819072 | 704090 | 0 | 0 |
+TRICOLL_BEVEL_INDICES | :heavy_check_mark: | 14523164 | 1438572 | 0 | 0 |
+LIGHTMAP_DATA_SKY | :heavy_check_mark: | 43974248 | 35651584 | 0 | 0 |
+CSM_AABB_NODES | :heavy_check_mark: | 5060100 | 79776 | 0 | 0 |
+CSM_OBJ_REFS | :heavy_check_mark: | 5139876 | 5352 | 0 | 0 |
+LIGHTPROBES | :heavy_check_mark: | 106879796 | 2047920 | 0 | 0 |
+STATIC_PROP_LIGHTPROBE_INDEX | :heavy_check_mark: | 108927716 | 37840 | 0 | 0 |
+LIGHTPROBE_TREE | :heavy_check_mark: | 104842364 | 414824 | 0 | 0 |
+LIGHTPROBE_REFS | :heavy_check_mark: | 105257188 | 1622608 | 0 | 0 |
+LIGHTMAP_DATA_REAL_TIME_LIGHTS | :heavy_check_mark: | 79625832 | 17825792 | 0 | 0 |
+CELL_BSP_NODES | :heavy_check_mark: | 2177888 | 9480 | 0 | 0 |
+CELLS | :heavy_check_mark: | 2187368 | 1864 | 0 | 0 |
+PORTALS | :heavy_check_mark: | 2189232 | 24864 | 0 | 0 |
+PORTAL_VERTS | :heavy_check_mark: | 2214096 | 19380 | 0 | 0 |
+PORTAL_EDGES | :heavy_check_mark: | 2233476 | 4420 | 0 | 0 |
+PORTAL_VERT_EDGES | :heavy_check_mark: | 2237896 | 25840 | 0 | 0 |
+PORTAL_VERT_REFS | :heavy_check_mark: | 2263736 | 8280 | 0 | 0 |
+PORTAL_EDGE_REFS | :heavy_check_mark: | 2272016 | 8280 | 0 | 0 |
+PORTAL_EDGE_ISECT_EDGE | :heavy_check_mark: | 2280296 | 21328 | 0 | 0 |
+PORTAL_EDGE_ISECT_AT_VERT | :heavy_check_mark: | 2301624 | 21328 | 0 | 0 |
+PORTAL_EDGE_ISECT_HEADER | :heavy_check_mark: | 2322952 | 8840 | 0 | 0 |
+OCCLUSION_MESH_VERTS | :heavy_check_mark: | 2331792 | 9636 | 0 | 0 |
+OCCLUSION_MESH_INDICES | :heavy_check_mark: | 2341428 | 20328 | 0 | 0 |
+CELL_AABB_NODES | :heavy_check_mark: | 2361756 | 566208 | 0 | 0 |
+OBJ_REFS | :heavy_check_mark: | 2927964 | 41958 | 0 | 0 |
+OBJ_REF_BOUNDS | :heavy_check_mark: | 2969924 | 671328 | 0 | 0 |
+LEVEL_INFO | :heavy_check_mark: | 3641252 | 28 | 0 | 0 |
+SHADOW_MESH_OPAQUE_VERTS | :heavy_check_mark: | 3641280 | 825972 | 0 | 0 |
+SHADOW_MESH_ALPHA_VERTS | :heavy_check_mark: | 4467252 | 28840 | 0 | 0 |
+SHADOW_MESH_INDICES | :heavy_check_mark: | 4496092 | 563766 | 0 | 0 |
+SHADOW_MESH_MESHES | :heavy_check_mark: | 5059860 | 240 | 0 | 0 |
 </details>
 
 ### SMUGGLERS COVE
 <details>
   <summary>Click to expand</summary>
 
-| Lump | Header |
-| :--- | :----- |
-ENTITIES | ExternalLumpHeader(offset=8085396, length=235570, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0000.bsp_lump', filesize=235570)
-PLANES | ExternalLumpHeader(offset=27816, length=460032, version=1, fourCC=0, filename='mp_smugglers_cove.bsp.0001.bsp_lump', filesize=460032)
-TEXDATA | ExternalLumpHeader(offset=2064, length=12168, version=1, fourCC=0, filename='mp_smugglers_cove.bsp.0002.bsp_lump', filesize=12168)
-VERTICES | ExternalLumpHeader(offset=24735448, length=4089852, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0003.bsp_lump', filesize=4089852)
-VISIBILITY | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-NODES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TEXINFO | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-FACES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_8 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_9 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_10 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_11 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_12 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_13 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-MODELS | ExternalLumpHeader(offset=5060828, length=1600, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.000e.bsp_lump', filesize=1600)
-UNUSED_16 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_17 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_18 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_19 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_20 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_21 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_22 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_23 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-ENTITY_PARTITIONS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0018.bsp_lump', filesize=28)
-UNKNOWN_25 | LumpHeader(offset=8320968, length=28, version=0, fourCC=0)
-UNKNOWN_26 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_27 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_28 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PHYS_COLLIDE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.001d.bsp_lump', filesize=4650355)
-VERTEX_NORMALS | ExternalLumpHeader(offset=8320996, length=4650355, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.001e.bsp_lump', filesize=9636900)
-UNKNOWN_31 | LumpHeader(offset=108445916, length=9636900, version=0, fourCC=0)
-UNKNOWN_32 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_33 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_34 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-GAME_LUMP | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0023.bsp_lump', filesize=1024292)
-LEAF_WATERDATA | ExternalLumpHeader(offset=122073968, length=1024292, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0024.bsp_lump', filesize=12)
-UNKNOWN_37 | LumpHeader(offset=122020740, length=12, version=1, fourCC=0)
-UNKNOWN_38 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_39 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PAKFILE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0028.bsp_lump', filesize=698669)
-UNKNOWN_41 | LumpHeader(offset=123098260, length=698669, version=0, fourCC=0)
-CUBEMAPS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.002a.bsp_lump', filesize=16)
-TEXDATA_STRING_DATA | ExternalLumpHeader(offset=122020752, length=16, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.002b.bsp_lump', filesize=12230)
-TEXDATA_STRING_TABLE | ExternalLumpHeader(offset=14232, length=12230, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.002c.bsp_lump', filesize=1352)
-UNKNOWN_45 | LumpHeader(offset=26464, length=1352, version=0, fourCC=0)
-UNKNOWN_46 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_47 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_48 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_49 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_50 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_51 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_52 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_53 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-WORLDLIGHTS_HDR | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0036.bsp_lump', filesize=53200)
-UNKNOWN_59 | LumpHeader(offset=122020768, length=53200, version=1, fourCC=0)
-PHYS_LEVEL | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_63 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_64 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_65 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_TRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0042.bsp_lump', filesize=1682592)
-UNKNOWN_67 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_NODES | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0044.bsp_lump', filesize=4488448)
-TRICOLL_HEADERS | ExternalLumpHeader(offset=12971352, length=0, version=16, fourCC=0, filename='mp_smugglers_cove.bsp.0045.bsp_lump', filesize=175560)
-PHYSTRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0046.bsp_lump', filesize=1062857)
-VERTS_UNLIT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0047.bsp_lump', filesize=42940)
-VERTS_LIT_FLAT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0048.bsp_lump', filesize=1836)
-VERTS_LIT_BUMP | ExternalLumpHeader(offset=12971352, length=1682592, version=2, fourCC=0, filename='mp_smugglers_cove.bsp.0049.bsp_lump', filesize=24408032)
-VERTS_UNLIT_TS | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_BLINN_PHONG | LumpHeader(offset=14653944, length=4488448, version=1, fourCC=0)
-VERTS_RESERVED_5 | LumpHeader(offset=19142392, length=175560, version=1, fourCC=0)
-VERTS_RESERVED_6 | LumpHeader(offset=22436172, length=1062857, version=0, fourCC=0)
-VERTS_RESERVED_7 | LumpHeader(offset=28825300, length=42940, version=0, fourCC=0)
-MESH_INDICES | ExternalLumpHeader(offset=28868240, length=1836, version=1, fourCC=0, filename='mp_smugglers_cove.bsp.004f.bsp_lump', filesize=2858028)
-MESHES | ExternalLumpHeader(offset=28870076, length=24408032, version=1, fourCC=0, filename='mp_smugglers_cove.bsp.0050.bsp_lump', filesize=185472)
-MESH_BOUNDS | ExternalLumpHeader(offset=53278108, length=0, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0051.bsp_lump', filesize=211968)
-MATERIAL_SORT | ExternalLumpHeader(offset=53278108, length=0, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0052.bsp_lump', filesize=7788)
-LIGHTMAP_HEADERS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0053.bsp_lump', filesize=40)
-LIGHTMAP_DATA_DXT5 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-CM_GRID | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0055.bsp_lump', filesize=28)
-CM_GRIDCELLS | ExternalLumpHeader(offset=53278108, length=2858028, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0056.bsp_lump', filesize=48512)
-CM_GEO_SETS | ExternalLumpHeader(offset=56136136, length=185472, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0057.bsp_lump', filesize=354640)
-CM_GEO_SET_BOUNDS | ExternalLumpHeader(offset=56321608, length=211968, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0058.bsp_lump', filesize=709280)
-CM_PRIMS | ExternalLumpHeader(offset=56533576, length=7788, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0059.bsp_lump', filesize=24776)
-CM_PRIM_BOUNDS | ExternalLumpHeader(offset=56541364, length=40, version=1, fourCC=0, filename='mp_smugglers_cove.bsp.005a.bsp_lump', filesize=99104)
-CM_UNIQUE_CONTENTS | ExternalLumpHeader(offset=91144412, length=0, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.005b.bsp_lump', filesize=76)
-CM_BRUSHES | ExternalLumpHeader(offset=23499032, length=28, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.005c.bsp_lump', filesize=386912)
-CM_BRUSH_SIDE_PLANE_OFFSETS | ExternalLumpHeader(offset=23499136, length=48512, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.005d.bsp_lump', filesize=95528)
-CM_BRUSH_SIDE_PROPS | ExternalLumpHeader(offset=24256928, length=354640, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.005e.bsp_lump', filesize=240620)
-CM_BRUSH_TEX_VECS | ExternalLumpHeader(offset=23547648, length=709280, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.005f.bsp_lump', filesize=3849920)
-TRICOLL_BEVEL_STARTS | ExternalLumpHeader(offset=24710672, length=24776, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0060.bsp_lump', filesize=841296)
-TRICOLL_BEVEL_INDICES | ExternalLumpHeader(offset=24611568, length=99104, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0061.bsp_lump', filesize=2276924)
-LIGHTMAP_DATA_SKY | ExternalLumpHeader(offset=23499060, length=76, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0062.bsp_lump', filesize=34603008)
-CSM_AABB_NODES | ExternalLumpHeader(offset=487848, length=386912, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0063.bsp_lump', filesize=82720)
-CSM_OBJ_REFS | ExternalLumpHeader(offset=874760, length=95528, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0064.bsp_lump', filesize=6360)
-LIGHTPROBES | ExternalLumpHeader(offset=970288, length=240620, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0065.bsp_lump', filesize=1979280)
-STATIC_PROP_LIGHTPROBE_INDEX | ExternalLumpHeader(offset=1210908, length=3849920, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0066.bsp_lump', filesize=45324)
-LIGHTPROBE_TREE | ExternalLumpHeader(offset=19317952, length=841296, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0067.bsp_lump', filesize=399720)
-LIGHTPROBE_REFS | ExternalLumpHeader(offset=20159248, length=2276924, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0068.bsp_lump', filesize=1513600)
-LIGHTMAP_DATA_REAL_TIME_LIGHTS | ExternalLumpHeader(offset=56541404, length=34603008, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0069.bsp_lump', filesize=17301504)
-CELL_BSP_NODES | ExternalLumpHeader(offset=7996316, length=82720, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.006a.bsp_lump', filesize=1224)
-CELLS | ExternalLumpHeader(offset=8079036, length=6360, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.006b.bsp_lump', filesize=520)
-PORTALS | ExternalLumpHeader(offset=119996136, length=1979280, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.006c.bsp_lump', filesize=5028)
-PORTAL_VERTS | ExternalLumpHeader(offset=121975416, length=45324, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.006d.bsp_lump', filesize=3876)
-PORTAL_EDGES | ExternalLumpHeader(offset=118082816, length=399720, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.006e.bsp_lump', filesize=928)
-PORTAL_VERT_EDGES | ExternalLumpHeader(offset=118482536, length=1513600, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.006f.bsp_lump', filesize=5168)
-PORTAL_VERT_REFS | ExternalLumpHeader(offset=91144412, length=17301504, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0070.bsp_lump', filesize=1812)
-PORTAL_EDGE_REFS | ExternalLumpHeader(offset=5062428, length=1224, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0071.bsp_lump', filesize=1812)
-PORTAL_EDGE_ISECT_EDGE | ExternalLumpHeader(offset=5063652, length=520, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0072.bsp_lump', filesize=4208)
-PORTAL_EDGE_ISECT_AT_VERT | ExternalLumpHeader(offset=5064172, length=5028, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0073.bsp_lump', filesize=4208)
-PORTAL_EDGE_ISECT_HEADER | ExternalLumpHeader(offset=5069200, length=3876, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0074.bsp_lump', filesize=1856)
-OCCLUSION_MESH_VERTS | ExternalLumpHeader(offset=5073076, length=928, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0075.bsp_lump', filesize=1656)
-OCCLUSION_MESH_INDICES | ExternalLumpHeader(offset=5074004, length=5168, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0076.bsp_lump', filesize=1572)
-CELL_AABB_NODES | ExternalLumpHeader(offset=5079172, length=1812, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0077.bsp_lump', filesize=327520)
-OBJ_REFS | ExternalLumpHeader(offset=5080984, length=1812, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0078.bsp_lump', filesize=41498)
-OBJ_REF_BOUNDS | ExternalLumpHeader(offset=5082796, length=4208, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.0079.bsp_lump', filesize=663968)
-UNKNOWN_122 | LumpHeader(offset=5087004, length=4208, version=0, fourCC=0)
-LEVEL_INFO | ExternalLumpHeader(offset=5091212, length=1856, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.007b.bsp_lump', filesize=28)
-SHADOW_MESH_OPAQUE_VERTS | ExternalLumpHeader(offset=5093068, length=1656, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.007c.bsp_lump', filesize=1168308)
-SHADOW_MESH_ALPHA_VERTS | ExternalLumpHeader(offset=5094724, length=1572, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.007d.bsp_lump', filesize=7020)
-SHADOW_MESH_INDICES | ExternalLumpHeader(offset=5096296, length=327520, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.007e.bsp_lump', filesize=691494)
-SHADOW_MESH_MESHES | ExternalLumpHeader(offset=5423816, length=41498, version=0, fourCC=0, filename='mp_smugglers_cove.bsp.007f.bsp_lump', filesize=180)
-ENTITIES_env | ENTITIES01
-ENTITIES_fx | ENTITIES01
-ENTITIES_script | ENTITIES01
-ENTITIES_snd | ENTITIES01
-ENTITIES_spawn | ENTITIES01
+| Lump | External | Offset | Size | Version | FourCC |
+| :--- | :------- | :----- | :--- | :------ | :----- |
+ENTITIES | :heavy_check_mark: | 8085396 | 235570 | 0 | 0 |
+PLANES | :heavy_check_mark: | 27816 | 460032 | 1 | 0 |
+TEXDATA | :heavy_check_mark: | 2064 | 12168 | 1 | 0 |
+VERTICES | :heavy_check_mark: | 24735448 | 4089852 | 0 | 0 |
+MODELS | :heavy_check_mark: | 5060828 | 1600 | 0 | 0 |
+ENTITY_PARTITIONS | :heavy_check_mark: | 8320968 | 28 | 0 | 0 |
+PHYS_COLLIDE | :heavy_check_mark: | 8320996 | 4650355 | 0 | 0 |
+VERTEX_NORMALS | :heavy_check_mark: | 108445916 | 9636900 | 0 | 0 |
+GAME_LUMP | :heavy_check_mark: | 122073968 | 1024292 | 0 | 0 |
+LEAF_WATERDATA | :heavy_check_mark: | 122020740 | 12 | 1 | 0 |
+PAKFILE | :heavy_check_mark: | 123098260 | 698669 | 0 | 0 |
+CUBEMAPS | :heavy_check_mark: | 122020752 | 16 | 0 | 0 |
+TEXDATA_STRING_DATA | :heavy_check_mark: | 14232 | 12230 | 0 | 0 |
+TEXDATA_STRING_TABLE | :heavy_check_mark: | 26464 | 1352 | 0 | 0 |
+WORLDLIGHTS | :heavy_check_mark: | 122020768 | 53200 | 1 | 0 |
+PHYS_LEVEL | :x: | 12971352 | 0 | 16 | 0 |
+TRICOLL_TRIS | :heavy_check_mark: | 12971352 | 1682592 | 2 | 0 |
+TRICOLL_NODES | :heavy_check_mark: | 14653944 | 4488448 | 1 | 0 |
+TRICOLL_HEADERS | :heavy_check_mark: | 19142392 | 175560 | 1 | 0 |
+PHYSTRIS | :heavy_check_mark: | 22436172 | 1062857 | 0 | 0 |
+VERTS_UNLIT | :heavy_check_mark: | 28825300 | 42940 | 0 | 0 |
+VERTS_LIT_FLAT | :heavy_check_mark: | 28868240 | 1836 | 1 | 0 |
+VERTS_LIT_BUMP | :heavy_check_mark: | 28870076 | 24408032 | 1 | 0 |
+VERTS_UNLIT_TS | :x: | 53278108 | 0 | 0 | 0 |
+VERTS_RESERVED_4 | :x: | 53278108 | 0 | 0 | 0 |
+MESH_INDICES | :heavy_check_mark: | 53278108 | 2858028 | 0 | 0 |
+MESHES | :heavy_check_mark: | 56136136 | 185472 | 0 | 0 |
+MESH_BOUNDS | :heavy_check_mark: | 56321608 | 211968 | 0 | 0 |
+MATERIAL_SORT | :heavy_check_mark: | 56533576 | 7788 | 0 | 0 |
+LIGHTMAP_HEADERS | :heavy_check_mark: | 56541364 | 40 | 1 | 0 |
+LIGHTMAP_DATA_DXT5 | :x: | 91144412 | 0 | 0 | 0 |
+CM_GRID | :heavy_check_mark: | 23499032 | 28 | 0 | 0 |
+CM_GRIDCELLS | :heavy_check_mark: | 23499136 | 48512 | 0 | 0 |
+CM_GEO_SETS | :heavy_check_mark: | 24256928 | 354640 | 0 | 0 |
+CM_GEO_SET_BOUNDS | :heavy_check_mark: | 23547648 | 709280 | 0 | 0 |
+CM_PRIMS | :heavy_check_mark: | 24710672 | 24776 | 0 | 0 |
+CM_PRIM_BOUNDS | :heavy_check_mark: | 24611568 | 99104 | 0 | 0 |
+CM_UNIQUE_CONTENTS | :heavy_check_mark: | 23499060 | 76 | 0 | 0 |
+CM_BRUSHES | :heavy_check_mark: | 487848 | 386912 | 0 | 0 |
+CM_BRUSH_SIDE_PLANE_OFFSETS | :heavy_check_mark: | 874760 | 95528 | 0 | 0 |
+CM_BRUSH_SIDE_PROPS | :heavy_check_mark: | 970288 | 240620 | 0 | 0 |
+CM_BRUSH_TEX_VECS | :heavy_check_mark: | 1210908 | 3849920 | 0 | 0 |
+TRICOLL_BEVEL_STARTS | :heavy_check_mark: | 19317952 | 841296 | 0 | 0 |
+TRICOLL_BEVEL_INDICES | :heavy_check_mark: | 20159248 | 2276924 | 0 | 0 |
+LIGHTMAP_DATA_SKY | :heavy_check_mark: | 56541404 | 34603008 | 0 | 0 |
+CSM_AABB_NODES | :heavy_check_mark: | 7996316 | 82720 | 0 | 0 |
+CSM_OBJ_REFS | :heavy_check_mark: | 8079036 | 6360 | 0 | 0 |
+LIGHTPROBES | :heavy_check_mark: | 119996136 | 1979280 | 0 | 0 |
+STATIC_PROP_LIGHTPROBE_INDEX | :heavy_check_mark: | 121975416 | 45324 | 0 | 0 |
+LIGHTPROBE_TREE | :heavy_check_mark: | 118082816 | 399720 | 0 | 0 |
+LIGHTPROBE_REFS | :heavy_check_mark: | 118482536 | 1513600 | 0 | 0 |
+LIGHTMAP_DATA_REAL_TIME_LIGHTS | :heavy_check_mark: | 91144412 | 17301504 | 0 | 0 |
+CELL_BSP_NODES | :heavy_check_mark: | 5062428 | 1224 | 0 | 0 |
+CELLS | :heavy_check_mark: | 5063652 | 520 | 0 | 0 |
+PORTALS | :heavy_check_mark: | 5064172 | 5028 | 0 | 0 |
+PORTAL_VERTS | :heavy_check_mark: | 5069200 | 3876 | 0 | 0 |
+PORTAL_EDGES | :heavy_check_mark: | 5073076 | 928 | 0 | 0 |
+PORTAL_VERT_EDGES | :heavy_check_mark: | 5074004 | 5168 | 0 | 0 |
+PORTAL_VERT_REFS | :heavy_check_mark: | 5079172 | 1812 | 0 | 0 |
+PORTAL_EDGE_REFS | :heavy_check_mark: | 5080984 | 1812 | 0 | 0 |
+PORTAL_EDGE_ISECT_EDGE | :heavy_check_mark: | 5082796 | 4208 | 0 | 0 |
+PORTAL_EDGE_ISECT_AT_VERT | :heavy_check_mark: | 5087004 | 4208 | 0 | 0 |
+PORTAL_EDGE_ISECT_HEADER | :heavy_check_mark: | 5091212 | 1856 | 0 | 0 |
+OCCLUSION_MESH_VERTS | :heavy_check_mark: | 5093068 | 1656 | 0 | 0 |
+OCCLUSION_MESH_INDICES | :heavy_check_mark: | 5094724 | 1572 | 0 | 0 |
+CELL_AABB_NODES | :heavy_check_mark: | 5096296 | 327520 | 0 | 0 |
+OBJ_REFS | :heavy_check_mark: | 5423816 | 41498 | 0 | 0 |
+OBJ_REF_BOUNDS | :heavy_check_mark: | 5465316 | 663968 | 0 | 0 |
+LEVEL_INFO | :heavy_check_mark: | 6129284 | 28 | 0 | 0 |
+SHADOW_MESH_OPAQUE_VERTS | :heavy_check_mark: | 6129312 | 1168308 | 0 | 0 |
+SHADOW_MESH_ALPHA_VERTS | :heavy_check_mark: | 7297620 | 7020 | 0 | 0 |
+SHADOW_MESH_INDICES | :heavy_check_mark: | 7304640 | 691494 | 0 | 0 |
+SHADOW_MESH_MESHES | :heavy_check_mark: | 7996136 | 180 | 0 | 0 |
 </details>
 
 ### SWAMPLAND
 <details>
   <summary>Click to expand</summary>
 
-| Lump | Header |
-| :--- | :----- |
-ENTITIES | ExternalLumpHeader(offset=7231932, length=173951, version=0, fourCC=0, filename='mp_swampland.bsp.0000.bsp_lump', filesize=173951)
-PLANES | ExternalLumpHeader(offset=14716, length=229392, version=1, fourCC=0, filename='mp_swampland.bsp.0001.bsp_lump', filesize=229392)
-TEXDATA | ExternalLumpHeader(offset=2064, length=5976, version=1, fourCC=0, filename='mp_swampland.bsp.0002.bsp_lump', filesize=5976)
-VERTICES | ExternalLumpHeader(offset=29435752, length=5767584, version=0, fourCC=0, filename='mp_swampland.bsp.0003.bsp_lump', filesize=5767584)
-VISIBILITY | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-NODES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TEXINFO | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-FACES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_8 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_9 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_10 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_11 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_12 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_13 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-MODELS | ExternalLumpHeader(offset=2344552, length=1024, version=0, fourCC=0, filename='mp_swampland.bsp.000e.bsp_lump', filesize=1024)
-UNUSED_16 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_17 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_18 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_19 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_20 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_21 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_22 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_23 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-ENTITY_PARTITIONS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_swampland.bsp.0018.bsp_lump', filesize=28)
-UNKNOWN_25 | LumpHeader(offset=7405884, length=28, version=0, fourCC=0)
-UNKNOWN_26 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_27 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_28 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PHYS_COLLIDE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_swampland.bsp.001d.bsp_lump', filesize=2773085)
-VERTEX_NORMALS | ExternalLumpHeader(offset=7405912, length=2773085, version=0, fourCC=0, filename='mp_swampland.bsp.001e.bsp_lump', filesize=15463368)
-UNKNOWN_31 | LumpHeader(offset=107935924, length=15463368, version=0, fourCC=0)
-UNKNOWN_32 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_33 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_34 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-GAME_LUMP | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_swampland.bsp.0023.bsp_lump', filesize=1761996)
-LEAF_WATERDATA | ExternalLumpHeader(offset=128832876, length=1761996, version=0, fourCC=0, filename='mp_swampland.bsp.0024.bsp_lump', filesize=24)
-UNKNOWN_37 | LumpHeader(offset=128786136, length=24, version=1, fourCC=0)
-UNKNOWN_38 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_39 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PAKFILE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_swampland.bsp.0028.bsp_lump', filesize=748867)
-UNKNOWN_41 | LumpHeader(offset=130594872, length=748867, version=0, fourCC=0)
-CUBEMAPS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_swampland.bsp.002a.bsp_lump', filesize=16)
-TEXDATA_STRING_DATA | ExternalLumpHeader(offset=128786160, length=16, version=0, fourCC=0, filename='mp_swampland.bsp.002b.bsp_lump', filesize=6010)
-TEXDATA_STRING_TABLE | ExternalLumpHeader(offset=8040, length=6010, version=0, fourCC=0, filename='mp_swampland.bsp.002c.bsp_lump', filesize=664)
-UNKNOWN_45 | LumpHeader(offset=14052, length=664, version=0, fourCC=0)
-UNKNOWN_46 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_47 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_48 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_49 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_50 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_51 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_52 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_53 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-WORLDLIGHTS_HDR | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_swampland.bsp.0036.bsp_lump', filesize=46700)
-UNKNOWN_59 | LumpHeader(offset=128786176, length=46700, version=1, fourCC=0)
-PHYS_LEVEL | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_63 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_64 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_65 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_TRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_swampland.bsp.0042.bsp_lump', filesize=2818472)
-UNKNOWN_67 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_NODES | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_swampland.bsp.0044.bsp_lump', filesize=7513152)
-TRICOLL_HEADERS | ExternalLumpHeader(offset=10179000, length=0, version=16, fourCC=0, filename='mp_swampland.bsp.0045.bsp_lump', filesize=163724)
-PHYSTRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_swampland.bsp.0046.bsp_lump', filesize=1285884)
-VERTS_UNLIT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_swampland.bsp.0047.bsp_lump', filesize=140080)
-VERTS_LIT_FLAT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_swampland.bsp.0048.bsp_lump', filesize=2772)
-VERTS_LIT_BUMP | ExternalLumpHeader(offset=10179000, length=2818472, version=2, fourCC=0, filename='mp_swampland.bsp.0049.bsp_lump', filesize=25649668)
-VERTS_UNLIT_TS | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_BLINN_PHONG | LumpHeader(offset=12997472, length=7513152, version=1, fourCC=0)
-VERTS_RESERVED_5 | LumpHeader(offset=20510624, length=163724, version=1, fourCC=0)
-VERTS_RESERVED_6 | LumpHeader(offset=26714748, length=1285884, version=0, fourCC=0)
-VERTS_RESERVED_7 | LumpHeader(offset=35203336, length=140080, version=0, fourCC=0)
-MESH_INDICES | ExternalLumpHeader(offset=35343416, length=2772, version=1, fourCC=0, filename='mp_swampland.bsp.004f.bsp_lump', filesize=4166976)
-MESHES | ExternalLumpHeader(offset=35346188, length=25649668, version=1, fourCC=0, filename='mp_swampland.bsp.0050.bsp_lump', filesize=140924)
-MESH_BOUNDS | ExternalLumpHeader(offset=60995856, length=0, version=0, fourCC=0, filename='mp_swampland.bsp.0051.bsp_lump', filesize=161056)
-MATERIAL_SORT | ExternalLumpHeader(offset=60995856, length=0, version=0, fourCC=0, filename='mp_swampland.bsp.0052.bsp_lump', filesize=3744)
-LIGHTMAP_HEADERS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_swampland.bsp.0053.bsp_lump', filesize=40)
-LIGHTMAP_DATA_DXT5 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-CM_GRID | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_swampland.bsp.0055.bsp_lump', filesize=28)
-CM_GRIDCELLS | ExternalLumpHeader(offset=60995856, length=4166976, version=0, fourCC=0, filename='mp_swampland.bsp.0056.bsp_lump', filesize=44568)
-CM_GEO_SETS | ExternalLumpHeader(offset=65162832, length=140924, version=0, fourCC=0, filename='mp_swampland.bsp.0057.bsp_lump', filesize=444416)
-CM_GEO_SET_BOUNDS | ExternalLumpHeader(offset=65303756, length=161056, version=0, fourCC=0, filename='mp_swampland.bsp.0058.bsp_lump', filesize=888832)
-CM_PRIMS | ExternalLumpHeader(offset=65464812, length=3744, version=0, fourCC=0, filename='mp_swampland.bsp.0059.bsp_lump', filesize=11436)
-CM_PRIM_BOUNDS | ExternalLumpHeader(offset=65468556, length=40, version=1, fourCC=0, filename='mp_swampland.bsp.005a.bsp_lump', filesize=45744)
-CM_UNIQUE_CONTENTS | ExternalLumpHeader(offset=93780148, length=0, version=0, fourCC=0, filename='mp_swampland.bsp.005b.bsp_lump', filesize=96)
-CM_BRUSHES | ExternalLumpHeader(offset=28000632, length=28, version=0, fourCC=0, filename='mp_swampland.bsp.005c.bsp_lump', filesize=187296)
-CM_BRUSH_SIDE_PLANE_OFFSETS | ExternalLumpHeader(offset=28000756, length=44568, version=0, fourCC=0, filename='mp_swampland.bsp.005d.bsp_lump', filesize=39952)
-CM_BRUSH_SIDE_PROPS | ExternalLumpHeader(offset=28934156, length=444416, version=0, fourCC=0, filename='mp_swampland.bsp.005e.bsp_lump', filesize=110188)
-CM_BRUSH_TEX_VECS | ExternalLumpHeader(offset=28045324, length=888832, version=0, fourCC=0, filename='mp_swampland.bsp.005f.bsp_lump', filesize=1763008)
-TRICOLL_BEVEL_STARTS | ExternalLumpHeader(offset=29424316, length=11436, version=0, fourCC=0, filename='mp_swampland.bsp.0060.bsp_lump', filesize=1409236)
-TRICOLL_BEVEL_INDICES | ExternalLumpHeader(offset=29378572, length=45744, version=0, fourCC=0, filename='mp_swampland.bsp.0061.bsp_lump', filesize=4631164)
-LIGHTMAP_DATA_SKY | ExternalLumpHeader(offset=28000660, length=96, version=0, fourCC=0, filename='mp_swampland.bsp.0062.bsp_lump', filesize=28311552)
-CSM_AABB_NODES | ExternalLumpHeader(offset=244108, length=187296, version=0, fourCC=0, filename='mp_swampland.bsp.0063.bsp_lump', filesize=226464)
-CSM_OBJ_REFS | ExternalLumpHeader(offset=431404, length=39952, version=0, fourCC=0, filename='mp_swampland.bsp.0064.bsp_lump', filesize=23252)
-LIGHTPROBES | ExternalLumpHeader(offset=471356, length=110188, version=0, fourCC=0, filename='mp_swampland.bsp.0065.bsp_lump', filesize=3092736)
-STATIC_PROP_LIGHTPROBE_INDEX | ExternalLumpHeader(offset=581544, length=1763008, version=0, fourCC=0, filename='mp_swampland.bsp.0066.bsp_lump', filesize=81556)
-LIGHTPROBE_TREE | ExternalLumpHeader(offset=20674348, length=1409236, version=0, fourCC=0, filename='mp_swampland.bsp.0067.bsp_lump', filesize=471240)
-LIGHTPROBE_REFS | ExternalLumpHeader(offset=22083584, length=4631164, version=0, fourCC=0, filename='mp_swampland.bsp.0068.bsp_lump', filesize=1741312)
-LIGHTMAP_DATA_REAL_TIME_LIGHTS | ExternalLumpHeader(offset=65468596, length=28311552, version=0, fourCC=0, filename='mp_swampland.bsp.0069.bsp_lump', filesize=14155776)
-CELL_BSP_NODES | ExternalLumpHeader(offset=6982216, length=226464, version=0, fourCC=0, filename='mp_swampland.bsp.006a.bsp_lump', filesize=2824)
-CELLS | ExternalLumpHeader(offset=7208680, length=23252, version=0, fourCC=0, filename='mp_swampland.bsp.006b.bsp_lump', filesize=944)
-PORTALS | ExternalLumpHeader(offset=125611844, length=3092736, version=0, fourCC=0, filename='mp_swampland.bsp.006c.bsp_lump', filesize=9552)
-PORTAL_VERTS | ExternalLumpHeader(offset=128704580, length=81556, version=0, fourCC=0, filename='mp_swampland.bsp.006d.bsp_lump', filesize=7884)
-PORTAL_EDGES | ExternalLumpHeader(offset=123399292, length=471240, version=0, fourCC=0, filename='mp_swampland.bsp.006e.bsp_lump', filesize=1992)
-PORTAL_VERT_EDGES | ExternalLumpHeader(offset=123870532, length=1741312, version=0, fourCC=0, filename='mp_swampland.bsp.006f.bsp_lump', filesize=10512)
-PORTAL_VERT_REFS | ExternalLumpHeader(offset=93780148, length=14155776, version=0, fourCC=0, filename='mp_swampland.bsp.0070.bsp_lump', filesize=3304)
-PORTAL_EDGE_REFS | ExternalLumpHeader(offset=2345576, length=2824, version=0, fourCC=0, filename='mp_swampland.bsp.0071.bsp_lump', filesize=3304)
-PORTAL_EDGE_ISECT_EDGE | ExternalLumpHeader(offset=2348400, length=944, version=0, fourCC=0, filename='mp_swampland.bsp.0072.bsp_lump', filesize=8880)
-PORTAL_EDGE_ISECT_AT_VERT | ExternalLumpHeader(offset=2349344, length=9552, version=0, fourCC=0, filename='mp_swampland.bsp.0073.bsp_lump', filesize=8880)
-PORTAL_EDGE_ISECT_HEADER | ExternalLumpHeader(offset=2358896, length=7884, version=0, fourCC=0, filename='mp_swampland.bsp.0074.bsp_lump', filesize=3984)
-OCCLUSION_MESH_VERTS | ExternalLumpHeader(offset=2366780, length=1992, version=0, fourCC=0, filename='mp_swampland.bsp.0075.bsp_lump', filesize=7260)
-OCCLUSION_MESH_INDICES | ExternalLumpHeader(offset=2368772, length=10512, version=0, fourCC=0, filename='mp_swampland.bsp.0076.bsp_lump', filesize=7428)
-CELL_AABB_NODES | ExternalLumpHeader(offset=2379284, length=3304, version=0, fourCC=0, filename='mp_swampland.bsp.0077.bsp_lump', filesize=685408)
-OBJ_REFS | ExternalLumpHeader(offset=2382588, length=3304, version=0, fourCC=0, filename='mp_swampland.bsp.0078.bsp_lump', filesize=66150)
-OBJ_REF_BOUNDS | ExternalLumpHeader(offset=2385892, length=8880, version=0, fourCC=0, filename='mp_swampland.bsp.0079.bsp_lump', filesize=1058400)
-UNKNOWN_122 | LumpHeader(offset=2394772, length=8880, version=0, fourCC=0)
-LEVEL_INFO | ExternalLumpHeader(offset=2403652, length=3984, version=0, fourCC=0, filename='mp_swampland.bsp.007b.bsp_lump', filesize=28)
-SHADOW_MESH_OPAQUE_VERTS | ExternalLumpHeader(offset=2407636, length=7260, version=0, fourCC=0, filename='mp_swampland.bsp.007c.bsp_lump', filesize=1592328)
-SHADOW_MESH_ALPHA_VERTS | ExternalLumpHeader(offset=2414896, length=7428, version=0, fourCC=0, filename='mp_swampland.bsp.007d.bsp_lump', filesize=26280)
-SHADOW_MESH_INDICES | ExternalLumpHeader(offset=2422324, length=685408, version=0, fourCC=0, filename='mp_swampland.bsp.007e.bsp_lump', filesize=1131066)
-SHADOW_MESH_MESHES | ExternalLumpHeader(offset=3107732, length=66150, version=0, fourCC=0, filename='mp_swampland.bsp.007f.bsp_lump', filesize=228)
-ENTITIES_env | ENTITIES01
-ENTITIES_fx | ENTITIES01
-ENTITIES_script | ENTITIES01
-ENTITIES_snd | ENTITIES01
-ENTITIES_spawn | ENTITIES01
+| Lump | External | Offset | Size | Version | FourCC |
+| :--- | :------- | :----- | :--- | :------ | :----- |
+ENTITIES | :heavy_check_mark: | 7231932 | 173951 | 0 | 0 |
+PLANES | :heavy_check_mark: | 14716 | 229392 | 1 | 0 |
+TEXDATA | :heavy_check_mark: | 2064 | 5976 | 1 | 0 |
+VERTICES | :heavy_check_mark: | 29435752 | 5767584 | 0 | 0 |
+MODELS | :heavy_check_mark: | 2344552 | 1024 | 0 | 0 |
+ENTITY_PARTITIONS | :heavy_check_mark: | 7405884 | 28 | 0 | 0 |
+PHYS_COLLIDE | :heavy_check_mark: | 7405912 | 2773085 | 0 | 0 |
+VERTEX_NORMALS | :heavy_check_mark: | 107935924 | 15463368 | 0 | 0 |
+GAME_LUMP | :heavy_check_mark: | 128832876 | 1761996 | 0 | 0 |
+LEAF_WATERDATA | :heavy_check_mark: | 128786136 | 24 | 1 | 0 |
+PAKFILE | :heavy_check_mark: | 130594872 | 748867 | 0 | 0 |
+CUBEMAPS | :heavy_check_mark: | 128786160 | 16 | 0 | 0 |
+TEXDATA_STRING_DATA | :heavy_check_mark: | 8040 | 6010 | 0 | 0 |
+TEXDATA_STRING_TABLE | :heavy_check_mark: | 14052 | 664 | 0 | 0 |
+WORLDLIGHTS | :heavy_check_mark: | 128786176 | 46700 | 1 | 0 |
+PHYS_LEVEL | :x: | 10179000 | 0 | 16 | 0 |
+TRICOLL_TRIS | :heavy_check_mark: | 10179000 | 2818472 | 2 | 0 |
+TRICOLL_NODES | :heavy_check_mark: | 12997472 | 7513152 | 1 | 0 |
+TRICOLL_HEADERS | :heavy_check_mark: | 20510624 | 163724 | 1 | 0 |
+PHYSTRIS | :heavy_check_mark: | 26714748 | 1285884 | 0 | 0 |
+VERTS_UNLIT | :heavy_check_mark: | 35203336 | 140080 | 0 | 0 |
+VERTS_LIT_FLAT | :heavy_check_mark: | 35343416 | 2772 | 1 | 0 |
+VERTS_LIT_BUMP | :heavy_check_mark: | 35346188 | 25649668 | 1 | 0 |
+VERTS_UNLIT_TS | :x: | 60995856 | 0 | 0 | 0 |
+VERTS_RESERVED_4 | :x: | 60995856 | 0 | 0 | 0 |
+MESH_INDICES | :heavy_check_mark: | 60995856 | 4166976 | 0 | 0 |
+MESHES | :heavy_check_mark: | 65162832 | 140924 | 0 | 0 |
+MESH_BOUNDS | :heavy_check_mark: | 65303756 | 161056 | 0 | 0 |
+MATERIAL_SORT | :heavy_check_mark: | 65464812 | 3744 | 0 | 0 |
+LIGHTMAP_HEADERS | :heavy_check_mark: | 65468556 | 40 | 1 | 0 |
+LIGHTMAP_DATA_DXT5 | :x: | 93780148 | 0 | 0 | 0 |
+CM_GRID | :heavy_check_mark: | 28000632 | 28 | 0 | 0 |
+CM_GRIDCELLS | :heavy_check_mark: | 28000756 | 44568 | 0 | 0 |
+CM_GEO_SETS | :heavy_check_mark: | 28934156 | 444416 | 0 | 0 |
+CM_GEO_SET_BOUNDS | :heavy_check_mark: | 28045324 | 888832 | 0 | 0 |
+CM_PRIMS | :heavy_check_mark: | 29424316 | 11436 | 0 | 0 |
+CM_PRIM_BOUNDS | :heavy_check_mark: | 29378572 | 45744 | 0 | 0 |
+CM_UNIQUE_CONTENTS | :heavy_check_mark: | 28000660 | 96 | 0 | 0 |
+CM_BRUSHES | :heavy_check_mark: | 244108 | 187296 | 0 | 0 |
+CM_BRUSH_SIDE_PLANE_OFFSETS | :heavy_check_mark: | 431404 | 39952 | 0 | 0 |
+CM_BRUSH_SIDE_PROPS | :heavy_check_mark: | 471356 | 110188 | 0 | 0 |
+CM_BRUSH_TEX_VECS | :heavy_check_mark: | 581544 | 1763008 | 0 | 0 |
+TRICOLL_BEVEL_STARTS | :heavy_check_mark: | 20674348 | 1409236 | 0 | 0 |
+TRICOLL_BEVEL_INDICES | :heavy_check_mark: | 22083584 | 4631164 | 0 | 0 |
+LIGHTMAP_DATA_SKY | :heavy_check_mark: | 65468596 | 28311552 | 0 | 0 |
+CSM_AABB_NODES | :heavy_check_mark: | 6982216 | 226464 | 0 | 0 |
+CSM_OBJ_REFS | :heavy_check_mark: | 7208680 | 23252 | 0 | 0 |
+LIGHTPROBES | :heavy_check_mark: | 125611844 | 3092736 | 0 | 0 |
+STATIC_PROP_LIGHTPROBE_INDEX | :heavy_check_mark: | 128704580 | 81556 | 0 | 0 |
+LIGHTPROBE_TREE | :heavy_check_mark: | 123399292 | 471240 | 0 | 0 |
+LIGHTPROBE_REFS | :heavy_check_mark: | 123870532 | 1741312 | 0 | 0 |
+LIGHTMAP_DATA_REAL_TIME_LIGHTS | :heavy_check_mark: | 93780148 | 14155776 | 0 | 0 |
+CELL_BSP_NODES | :heavy_check_mark: | 2345576 | 2824 | 0 | 0 |
+CELLS | :heavy_check_mark: | 2348400 | 944 | 0 | 0 |
+PORTALS | :heavy_check_mark: | 2349344 | 9552 | 0 | 0 |
+PORTAL_VERTS | :heavy_check_mark: | 2358896 | 7884 | 0 | 0 |
+PORTAL_EDGES | :heavy_check_mark: | 2366780 | 1992 | 0 | 0 |
+PORTAL_VERT_EDGES | :heavy_check_mark: | 2368772 | 10512 | 0 | 0 |
+PORTAL_VERT_REFS | :heavy_check_mark: | 2379284 | 3304 | 0 | 0 |
+PORTAL_EDGE_REFS | :heavy_check_mark: | 2382588 | 3304 | 0 | 0 |
+PORTAL_EDGE_ISECT_EDGE | :heavy_check_mark: | 2385892 | 8880 | 0 | 0 |
+PORTAL_EDGE_ISECT_AT_VERT | :heavy_check_mark: | 2394772 | 8880 | 0 | 0 |
+PORTAL_EDGE_ISECT_HEADER | :heavy_check_mark: | 2403652 | 3984 | 0 | 0 |
+OCCLUSION_MESH_VERTS | :heavy_check_mark: | 2407636 | 7260 | 0 | 0 |
+OCCLUSION_MESH_INDICES | :heavy_check_mark: | 2414896 | 7428 | 0 | 0 |
+CELL_AABB_NODES | :heavy_check_mark: | 2422324 | 685408 | 0 | 0 |
+OBJ_REFS | :heavy_check_mark: | 3107732 | 66150 | 0 | 0 |
+OBJ_REF_BOUNDS | :heavy_check_mark: | 3173884 | 1058400 | 0 | 0 |
+LEVEL_INFO | :heavy_check_mark: | 4232284 | 28 | 0 | 0 |
+SHADOW_MESH_OPAQUE_VERTS | :heavy_check_mark: | 4232312 | 1592328 | 0 | 0 |
+SHADOW_MESH_ALPHA_VERTS | :heavy_check_mark: | 5824640 | 26280 | 0 | 0 |
+SHADOW_MESH_INDICES | :heavy_check_mark: | 5850920 | 1131066 | 0 | 0 |
+SHADOW_MESH_MESHES | :heavy_check_mark: | 6981988 | 228 | 0 | 0 |
 </details>
 
 ### SWITCHBACK
 <details>
   <summary>Click to expand</summary>
 
-| Lump | Header |
-| :--- | :----- |
-ENTITIES | ExternalLumpHeader(offset=6256028, length=223224, version=0, fourCC=0, filename='mp_switchback.bsp.0000.bsp_lump', filesize=223224)
-PLANES | ExternalLumpHeader(offset=18556, length=76640, version=1, fourCC=0, filename='mp_switchback.bsp.0001.bsp_lump', filesize=76640)
-TEXDATA | ExternalLumpHeader(offset=2064, length=7740, version=1, fourCC=0, filename='mp_switchback.bsp.0002.bsp_lump', filesize=7740)
-VERTICES | ExternalLumpHeader(offset=21701188, length=4933752, version=0, fourCC=0, filename='mp_switchback.bsp.0003.bsp_lump', filesize=4933752)
-VISIBILITY | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-NODES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TEXINFO | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-FACES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_8 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_9 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_10 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_11 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_12 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_13 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-MODELS | ExternalLumpHeader(offset=2175436, length=1824, version=0, fourCC=0, filename='mp_switchback.bsp.000e.bsp_lump', filesize=1824)
-UNUSED_16 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_17 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_18 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_19 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_20 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_21 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_22 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_23 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-ENTITY_PARTITIONS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_switchback.bsp.0018.bsp_lump', filesize=28)
-UNKNOWN_25 | LumpHeader(offset=6479252, length=28, version=0, fourCC=0)
-UNKNOWN_26 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_27 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_28 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PHYS_COLLIDE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_switchback.bsp.001d.bsp_lump', filesize=2223246)
-VERTEX_NORMALS | ExternalLumpHeader(offset=6479280, length=2223246, version=0, fourCC=0, filename='mp_switchback.bsp.001e.bsp_lump', filesize=12234396)
-UNKNOWN_31 | LumpHeader(offset=102440052, length=12234396, version=0, fourCC=0)
-UNKNOWN_32 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_33 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_34 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-GAME_LUMP | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_switchback.bsp.0023.bsp_lump', filesize=1461836)
-LEAF_WATERDATA | ExternalLumpHeader(offset=118210300, length=1461836, version=0, fourCC=0, filename='mp_switchback.bsp.0024.bsp_lump', filesize=12)
-UNKNOWN_37 | LumpHeader(offset=118150572, length=12, version=1, fourCC=0)
-UNKNOWN_38 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_39 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PAKFILE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_switchback.bsp.0028.bsp_lump', filesize=664093)
-UNKNOWN_41 | LumpHeader(offset=119672136, length=664093, version=0, fourCC=0)
-CUBEMAPS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_switchback.bsp.002a.bsp_lump', filesize=16)
-TEXDATA_STRING_DATA | ExternalLumpHeader(offset=118150584, length=16, version=0, fourCC=0, filename='mp_switchback.bsp.002b.bsp_lump', filesize=7891)
-TEXDATA_STRING_TABLE | ExternalLumpHeader(offset=9804, length=7891, version=0, fourCC=0, filename='mp_switchback.bsp.002c.bsp_lump', filesize=860)
-UNKNOWN_45 | LumpHeader(offset=17696, length=860, version=0, fourCC=0)
-UNKNOWN_46 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_47 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_48 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_49 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_50 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_51 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_52 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_53 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-WORLDLIGHTS_HDR | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_switchback.bsp.0036.bsp_lump', filesize=59700)
-UNKNOWN_59 | LumpHeader(offset=118150600, length=59700, version=1, fourCC=0)
-PHYS_LEVEL | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_63 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_64 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_65 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_TRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_switchback.bsp.0042.bsp_lump', filesize=2027852)
-UNKNOWN_67 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_NODES | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_switchback.bsp.0044.bsp_lump', filesize=5401088)
-TRICOLL_HEADERS | ExternalLumpHeader(offset=8702528, length=0, version=16, fourCC=0, filename='mp_switchback.bsp.0045.bsp_lump', filesize=195360)
-PHYSTRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_switchback.bsp.0046.bsp_lump', filesize=863553)
-VERTS_UNLIT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_switchback.bsp.0047.bsp_lump', filesize=60940)
-VERTS_LIT_FLAT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_switchback.bsp.0048.bsp_lump', filesize=2304)
-VERTS_LIT_BUMP | ExternalLumpHeader(offset=8702528, length=2027852, version=2, fourCC=0, filename='mp_switchback.bsp.0049.bsp_lump', filesize=28772128)
-VERTS_UNLIT_TS | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_BLINN_PHONG | LumpHeader(offset=10730380, length=5401088, version=1, fourCC=0)
-VERTS_RESERVED_5 | LumpHeader(offset=16131468, length=195360, version=1, fourCC=0)
-VERTS_RESERVED_6 | LumpHeader(offset=19762152, length=863553, version=0, fourCC=0)
-VERTS_RESERVED_7 | LumpHeader(offset=26634940, length=60940, version=0, fourCC=0)
-MESH_INDICES | ExternalLumpHeader(offset=26695880, length=2304, version=1, fourCC=0, filename='mp_switchback.bsp.004f.bsp_lump', filesize=3361848)
-MESHES | ExternalLumpHeader(offset=26698184, length=28772128, version=1, fourCC=0, filename='mp_switchback.bsp.0050.bsp_lump', filesize=162988)
-MESH_BOUNDS | ExternalLumpHeader(offset=55470312, length=0, version=0, fourCC=0, filename='mp_switchback.bsp.0051.bsp_lump', filesize=186272)
-MATERIAL_SORT | ExternalLumpHeader(offset=55470312, length=0, version=0, fourCC=0, filename='mp_switchback.bsp.0052.bsp_lump', filesize=4824)
-LIGHTMAP_HEADERS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_switchback.bsp.0053.bsp_lump', filesize=48)
-LIGHTMAP_DATA_DXT5 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-CM_GRID | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_switchback.bsp.0055.bsp_lump', filesize=28)
-CM_GRIDCELLS | ExternalLumpHeader(offset=55470312, length=3361848, version=0, fourCC=0, filename='mp_switchback.bsp.0056.bsp_lump', filesize=31512)
-CM_GEO_SETS | ExternalLumpHeader(offset=58832160, length=162988, version=0, fourCC=0, filename='mp_switchback.bsp.0057.bsp_lump', filesize=319408)
-CM_GEO_SET_BOUNDS | ExternalLumpHeader(offset=58995148, length=186272, version=0, fourCC=0, filename='mp_switchback.bsp.0058.bsp_lump', filesize=638816)
-CM_PRIMS | ExternalLumpHeader(offset=59181420, length=4824, version=0, fourCC=0, filename='mp_switchback.bsp.0059.bsp_lump', filesize=17120)
-CM_PRIM_BOUNDS | ExternalLumpHeader(offset=59186244, length=48, version=1, fourCC=0, filename='mp_switchback.bsp.005a.bsp_lump', filesize=68480)
-CM_UNIQUE_CONTENTS | ExternalLumpHeader(offset=88022132, length=0, version=0, fourCC=0, filename='mp_switchback.bsp.005b.bsp_lump', filesize=116)
-CM_BRUSHES | ExternalLumpHeader(offset=20625708, length=28, version=0, fourCC=0, filename='mp_switchback.bsp.005c.bsp_lump', filesize=235776)
-CM_BRUSH_SIDE_PLANE_OFFSETS | ExternalLumpHeader(offset=20625852, length=31512, version=0, fourCC=0, filename='mp_switchback.bsp.005d.bsp_lump', filesize=18966)
-CM_BRUSH_SIDE_PROPS | ExternalLumpHeader(offset=21296180, length=319408, version=0, fourCC=0, filename='mp_switchback.bsp.005e.bsp_lump', filesize=107382)
-CM_BRUSH_TEX_VECS | ExternalLumpHeader(offset=20657364, length=638816, version=0, fourCC=0, filename='mp_switchback.bsp.005f.bsp_lump', filesize=1718112)
-TRICOLL_BEVEL_STARTS | ExternalLumpHeader(offset=21684068, length=17120, version=0, fourCC=0, filename='mp_switchback.bsp.0060.bsp_lump', filesize=1013926)
-TRICOLL_BEVEL_INDICES | ExternalLumpHeader(offset=21615588, length=68480, version=0, fourCC=0, filename='mp_switchback.bsp.0061.bsp_lump', filesize=2421396)
-LIGHTMAP_DATA_SKY | ExternalLumpHeader(offset=20625736, length=116, version=0, fourCC=0, filename='mp_switchback.bsp.0062.bsp_lump', filesize=28835840)
-CSM_AABB_NODES | ExternalLumpHeader(offset=95196, length=235776, version=0, fourCC=0, filename='mp_switchback.bsp.0063.bsp_lump', filesize=142656)
-CSM_OBJ_REFS | ExternalLumpHeader(offset=330972, length=18966, version=0, fourCC=0, filename='mp_switchback.bsp.0064.bsp_lump', filesize=12456)
-LIGHTPROBES | ExternalLumpHeader(offset=349940, length=107382, version=0, fourCC=0, filename='mp_switchback.bsp.0065.bsp_lump', filesize=2044080)
-STATIC_PROP_LIGHTPROBE_INDEX | ExternalLumpHeader(offset=457324, length=1718112, version=0, fourCC=0, filename='mp_switchback.bsp.0066.bsp_lump', filesize=64404)
-LIGHTPROBE_TREE | ExternalLumpHeader(offset=16326828, length=1013926, version=0, fourCC=0, filename='mp_switchback.bsp.0067.bsp_lump', filesize=283080)
-LIGHTPROBE_REFS | ExternalLumpHeader(offset=17340756, length=2421396, version=0, fourCC=0, filename='mp_switchback.bsp.0068.bsp_lump', filesize=1084560)
-LIGHTMAP_DATA_REAL_TIME_LIGHTS | ExternalLumpHeader(offset=59186292, length=28835840, version=0, fourCC=0, filename='mp_switchback.bsp.0069.bsp_lump', filesize=14417920)
-CELL_BSP_NODES | ExternalLumpHeader(offset=6100916, length=142656, version=0, fourCC=0, filename='mp_switchback.bsp.006a.bsp_lump', filesize=15224)
-CELLS | ExternalLumpHeader(offset=6243572, length=12456, version=0, fourCC=0, filename='mp_switchback.bsp.006b.bsp_lump', filesize=2856)
-PORTALS | ExternalLumpHeader(offset=116042088, length=2044080, version=0, fourCC=0, filename='mp_switchback.bsp.006c.bsp_lump', filesize=35064)
-PORTAL_VERTS | ExternalLumpHeader(offset=118086168, length=64404, version=0, fourCC=0, filename='mp_switchback.bsp.006d.bsp_lump', filesize=27936)
-PORTAL_EDGES | ExternalLumpHeader(offset=114674448, length=283080, version=0, fourCC=0, filename='mp_switchback.bsp.006e.bsp_lump', filesize=6868)
-PORTAL_VERT_EDGES | ExternalLumpHeader(offset=114957528, length=1084560, version=0, fourCC=0, filename='mp_switchback.bsp.006f.bsp_lump', filesize=37248)
-PORTAL_VERT_REFS | ExternalLumpHeader(offset=88022132, length=14417920, version=0, fourCC=0, filename='mp_switchback.bsp.0070.bsp_lump', filesize=11680)
-PORTAL_EDGE_REFS | ExternalLumpHeader(offset=2177260, length=15224, version=0, fourCC=0, filename='mp_switchback.bsp.0071.bsp_lump', filesize=11680)
-PORTAL_EDGE_ISECT_EDGE | ExternalLumpHeader(offset=2192484, length=2856, version=0, fourCC=0, filename='mp_switchback.bsp.0072.bsp_lump', filesize=31936)
-PORTAL_EDGE_ISECT_AT_VERT | ExternalLumpHeader(offset=2195340, length=35064, version=0, fourCC=0, filename='mp_switchback.bsp.0073.bsp_lump', filesize=31936)
-PORTAL_EDGE_ISECT_HEADER | ExternalLumpHeader(offset=2230404, length=27936, version=0, fourCC=0, filename='mp_switchback.bsp.0074.bsp_lump', filesize=13736)
-OCCLUSION_MESH_VERTS | ExternalLumpHeader(offset=2258340, length=6868, version=0, fourCC=0, filename='mp_switchback.bsp.0075.bsp_lump', filesize=16932)
-OCCLUSION_MESH_INDICES | ExternalLumpHeader(offset=2265208, length=37248, version=0, fourCC=0, filename='mp_switchback.bsp.0076.bsp_lump', filesize=35574)
-CELL_AABB_NODES | ExternalLumpHeader(offset=2302456, length=11680, version=0, fourCC=0, filename='mp_switchback.bsp.0077.bsp_lump', filesize=940608)
-OBJ_REFS | ExternalLumpHeader(offset=2314136, length=11680, version=0, fourCC=0, filename='mp_switchback.bsp.0078.bsp_lump', filesize=62444)
-OBJ_REF_BOUNDS | ExternalLumpHeader(offset=2325816, length=31936, version=0, fourCC=0, filename='mp_switchback.bsp.0079.bsp_lump', filesize=999104)
-UNKNOWN_122 | LumpHeader(offset=2357752, length=31936, version=0, fourCC=0)
-LEVEL_INFO | ExternalLumpHeader(offset=2389688, length=13736, version=0, fourCC=0, filename='mp_switchback.bsp.007b.bsp_lump', filesize=28)
-SHADOW_MESH_OPAQUE_VERTS | ExternalLumpHeader(offset=2403424, length=16932, version=0, fourCC=0, filename='mp_switchback.bsp.007c.bsp_lump', filesize=1009128)
-SHADOW_MESH_ALPHA_VERTS | ExternalLumpHeader(offset=2420356, length=35574, version=0, fourCC=0, filename='mp_switchback.bsp.007d.bsp_lump', filesize=15400)
-SHADOW_MESH_INDICES | ExternalLumpHeader(offset=2455932, length=940608, version=0, fourCC=0, filename='mp_switchback.bsp.007e.bsp_lump', filesize=618042)
-SHADOW_MESH_MESHES | ExternalLumpHeader(offset=3396540, length=62444, version=0, fourCC=0, filename='mp_switchback.bsp.007f.bsp_lump', filesize=228)
-ENTITIES_env | ENTITIES01
-ENTITIES_fx | ENTITIES01
-ENTITIES_script | ENTITIES01
-ENTITIES_snd | ENTITIES01
-ENTITIES_spawn | ENTITIES01
+| Lump | External | Offset | Size | Version | FourCC |
+| :--- | :------- | :----- | :--- | :------ | :----- |
+ENTITIES | :heavy_check_mark: | 6256028 | 223224 | 0 | 0 |
+PLANES | :heavy_check_mark: | 18556 | 76640 | 1 | 0 |
+TEXDATA | :heavy_check_mark: | 2064 | 7740 | 1 | 0 |
+VERTICES | :heavy_check_mark: | 21701188 | 4933752 | 0 | 0 |
+MODELS | :heavy_check_mark: | 2175436 | 1824 | 0 | 0 |
+ENTITY_PARTITIONS | :heavy_check_mark: | 6479252 | 28 | 0 | 0 |
+PHYS_COLLIDE | :heavy_check_mark: | 6479280 | 2223246 | 0 | 0 |
+VERTEX_NORMALS | :heavy_check_mark: | 102440052 | 12234396 | 0 | 0 |
+GAME_LUMP | :heavy_check_mark: | 118210300 | 1461836 | 0 | 0 |
+LEAF_WATERDATA | :heavy_check_mark: | 118150572 | 12 | 1 | 0 |
+PAKFILE | :heavy_check_mark: | 119672136 | 664093 | 0 | 0 |
+CUBEMAPS | :heavy_check_mark: | 118150584 | 16 | 0 | 0 |
+TEXDATA_STRING_DATA | :heavy_check_mark: | 9804 | 7891 | 0 | 0 |
+TEXDATA_STRING_TABLE | :heavy_check_mark: | 17696 | 860 | 0 | 0 |
+WORLDLIGHTS | :heavy_check_mark: | 118150600 | 59700 | 1 | 0 |
+PHYS_LEVEL | :x: | 8702528 | 0 | 16 | 0 |
+TRICOLL_TRIS | :heavy_check_mark: | 8702528 | 2027852 | 2 | 0 |
+TRICOLL_NODES | :heavy_check_mark: | 10730380 | 5401088 | 1 | 0 |
+TRICOLL_HEADERS | :heavy_check_mark: | 16131468 | 195360 | 1 | 0 |
+PHYSTRIS | :heavy_check_mark: | 19762152 | 863553 | 0 | 0 |
+VERTS_UNLIT | :heavy_check_mark: | 26634940 | 60940 | 0 | 0 |
+VERTS_LIT_FLAT | :heavy_check_mark: | 26695880 | 2304 | 1 | 0 |
+VERTS_LIT_BUMP | :heavy_check_mark: | 26698184 | 28772128 | 1 | 0 |
+VERTS_UNLIT_TS | :x: | 55470312 | 0 | 0 | 0 |
+VERTS_RESERVED_4 | :x: | 55470312 | 0 | 0 | 0 |
+MESH_INDICES | :heavy_check_mark: | 55470312 | 3361848 | 0 | 0 |
+MESHES | :heavy_check_mark: | 58832160 | 162988 | 0 | 0 |
+MESH_BOUNDS | :heavy_check_mark: | 58995148 | 186272 | 0 | 0 |
+MATERIAL_SORT | :heavy_check_mark: | 59181420 | 4824 | 0 | 0 |
+LIGHTMAP_HEADERS | :heavy_check_mark: | 59186244 | 48 | 1 | 0 |
+LIGHTMAP_DATA_DXT5 | :x: | 88022132 | 0 | 0 | 0 |
+CM_GRID | :heavy_check_mark: | 20625708 | 28 | 0 | 0 |
+CM_GRIDCELLS | :heavy_check_mark: | 20625852 | 31512 | 0 | 0 |
+CM_GEO_SETS | :heavy_check_mark: | 21296180 | 319408 | 0 | 0 |
+CM_GEO_SET_BOUNDS | :heavy_check_mark: | 20657364 | 638816 | 0 | 0 |
+CM_PRIMS | :heavy_check_mark: | 21684068 | 17120 | 0 | 0 |
+CM_PRIM_BOUNDS | :heavy_check_mark: | 21615588 | 68480 | 0 | 0 |
+CM_UNIQUE_CONTENTS | :heavy_check_mark: | 20625736 | 116 | 0 | 0 |
+CM_BRUSHES | :heavy_check_mark: | 95196 | 235776 | 0 | 0 |
+CM_BRUSH_SIDE_PLANE_OFFSETS | :heavy_check_mark: | 330972 | 18966 | 0 | 0 |
+CM_BRUSH_SIDE_PROPS | :heavy_check_mark: | 349940 | 107382 | 0 | 0 |
+CM_BRUSH_TEX_VECS | :heavy_check_mark: | 457324 | 1718112 | 0 | 0 |
+TRICOLL_BEVEL_STARTS | :heavy_check_mark: | 16326828 | 1013926 | 0 | 0 |
+TRICOLL_BEVEL_INDICES | :heavy_check_mark: | 17340756 | 2421396 | 0 | 0 |
+LIGHTMAP_DATA_SKY | :heavy_check_mark: | 59186292 | 28835840 | 0 | 0 |
+CSM_AABB_NODES | :heavy_check_mark: | 6100916 | 142656 | 0 | 0 |
+CSM_OBJ_REFS | :heavy_check_mark: | 6243572 | 12456 | 0 | 0 |
+LIGHTPROBES | :heavy_check_mark: | 116042088 | 2044080 | 0 | 0 |
+STATIC_PROP_LIGHTPROBE_INDEX | :heavy_check_mark: | 118086168 | 64404 | 0 | 0 |
+LIGHTPROBE_TREE | :heavy_check_mark: | 114674448 | 283080 | 0 | 0 |
+LIGHTPROBE_REFS | :heavy_check_mark: | 114957528 | 1084560 | 0 | 0 |
+LIGHTMAP_DATA_REAL_TIME_LIGHTS | :heavy_check_mark: | 88022132 | 14417920 | 0 | 0 |
+CELL_BSP_NODES | :heavy_check_mark: | 2177260 | 15224 | 0 | 0 |
+CELLS | :heavy_check_mark: | 2192484 | 2856 | 0 | 0 |
+PORTALS | :heavy_check_mark: | 2195340 | 35064 | 0 | 0 |
+PORTAL_VERTS | :heavy_check_mark: | 2230404 | 27936 | 0 | 0 |
+PORTAL_EDGES | :heavy_check_mark: | 2258340 | 6868 | 0 | 0 |
+PORTAL_VERT_EDGES | :heavy_check_mark: | 2265208 | 37248 | 0 | 0 |
+PORTAL_VERT_REFS | :heavy_check_mark: | 2302456 | 11680 | 0 | 0 |
+PORTAL_EDGE_REFS | :heavy_check_mark: | 2314136 | 11680 | 0 | 0 |
+PORTAL_EDGE_ISECT_EDGE | :heavy_check_mark: | 2325816 | 31936 | 0 | 0 |
+PORTAL_EDGE_ISECT_AT_VERT | :heavy_check_mark: | 2357752 | 31936 | 0 | 0 |
+PORTAL_EDGE_ISECT_HEADER | :heavy_check_mark: | 2389688 | 13736 | 0 | 0 |
+OCCLUSION_MESH_VERTS | :heavy_check_mark: | 2403424 | 16932 | 0 | 0 |
+OCCLUSION_MESH_INDICES | :heavy_check_mark: | 2420356 | 35574 | 0 | 0 |
+CELL_AABB_NODES | :heavy_check_mark: | 2455932 | 940608 | 0 | 0 |
+OBJ_REFS | :heavy_check_mark: | 3396540 | 62444 | 0 | 0 |
+OBJ_REF_BOUNDS | :heavy_check_mark: | 3458984 | 999104 | 0 | 0 |
+LEVEL_INFO | :heavy_check_mark: | 4458088 | 28 | 0 | 0 |
+SHADOW_MESH_OPAQUE_VERTS | :heavy_check_mark: | 4458116 | 1009128 | 0 | 0 |
+SHADOW_MESH_ALPHA_VERTS | :heavy_check_mark: | 5467244 | 15400 | 0 | 0 |
+SHADOW_MESH_INDICES | :heavy_check_mark: | 5482644 | 618042 | 0 | 0 |
+SHADOW_MESH_MESHES | :heavy_check_mark: | 6100688 | 228 | 0 | 0 |
 </details>
 
 ### TRAINING GROUND
 <details>
   <summary>Click to expand</summary>
 
-| Lump | Header |
-| :--- | :----- |
-ENTITIES | ExternalLumpHeader(offset=12517448, length=280173, version=0, fourCC=0, filename='mp_training_ground.bsp.0000.bsp_lump', filesize=280173)
-PLANES | ExternalLumpHeader(offset=17344, length=505248, version=1, fourCC=0, filename='mp_training_ground.bsp.0001.bsp_lump', filesize=505248)
-TEXDATA | ExternalLumpHeader(offset=2064, length=7308, version=1, fourCC=0, filename='mp_training_ground.bsp.0002.bsp_lump', filesize=7308)
-VERTICES | ExternalLumpHeader(offset=32183552, length=5085708, version=0, fourCC=0, filename='mp_training_ground.bsp.0003.bsp_lump', filesize=5085708)
-VISIBILITY | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-NODES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TEXINFO | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-FACES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_8 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_9 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_10 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_11 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_12 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_13 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-MODELS | ExternalLumpHeader(offset=7877628, length=1632, version=0, fourCC=0, filename='mp_training_ground.bsp.000e.bsp_lump', filesize=1632)
-UNUSED_16 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_17 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_18 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_19 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_20 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_21 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_22 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_23 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-ENTITY_PARTITIONS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_training_ground.bsp.0018.bsp_lump', filesize=28)
-UNKNOWN_25 | LumpHeader(offset=12797624, length=28, version=0, fourCC=0)
-UNKNOWN_26 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_27 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_28 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PHYS_COLLIDE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_training_ground.bsp.001d.bsp_lump', filesize=10652118)
-VERTEX_NORMALS | ExternalLumpHeader(offset=12797652, length=10652118, version=0, fourCC=0, filename='mp_training_ground.bsp.001e.bsp_lump', filesize=4935096)
-UNKNOWN_31 | LumpHeader(offset=141435840, length=4935096, version=0, fourCC=0)
-UNKNOWN_32 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_33 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_34 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-GAME_LUMP | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_training_ground.bsp.0023.bsp_lump', filesize=2069208)
-LEAF_WATERDATA | ExternalLumpHeader(offset=151484640, length=2069208, version=0, fourCC=0, filename='mp_training_ground.bsp.0024.bsp_lump', filesize=12)
-UNKNOWN_37 | LumpHeader(offset=151425312, length=12, version=1, fourCC=0)
-UNKNOWN_38 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_39 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PAKFILE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_training_ground.bsp.0028.bsp_lump', filesize=969383)
-UNKNOWN_41 | LumpHeader(offset=153553848, length=969383, version=0, fourCC=0)
-CUBEMAPS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_training_ground.bsp.002a.bsp_lump', filesize=16)
-TEXDATA_STRING_DATA | ExternalLumpHeader(offset=151425324, length=16, version=0, fourCC=0, filename='mp_training_ground.bsp.002b.bsp_lump', filesize=7158)
-TEXDATA_STRING_TABLE | ExternalLumpHeader(offset=9372, length=7158, version=0, fourCC=0, filename='mp_training_ground.bsp.002c.bsp_lump', filesize=812)
-UNKNOWN_45 | LumpHeader(offset=16532, length=812, version=0, fourCC=0)
-UNKNOWN_46 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_47 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_48 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_49 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_50 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_51 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_52 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_53 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-WORLDLIGHTS_HDR | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_training_ground.bsp.0036.bsp_lump', filesize=59300)
-UNKNOWN_59 | LumpHeader(offset=151425340, length=59300, version=1, fourCC=0)
-PHYS_LEVEL | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_63 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_64 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_65 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_TRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_training_ground.bsp.0042.bsp_lump', filesize=1222776)
-UNKNOWN_67 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_NODES | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_training_ground.bsp.0044.bsp_lump', filesize=3255616)
-TRICOLL_HEADERS | ExternalLumpHeader(offset=23449772, length=0, version=16, fourCC=0, filename='mp_training_ground.bsp.0045.bsp_lump', filesize=251240)
-PHYSTRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_training_ground.bsp.0046.bsp_lump', filesize=719923)
-VERTS_UNLIT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_training_ground.bsp.0047.bsp_lump', filesize=41760)
-VERTS_LIT_FLAT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_training_ground.bsp.0048.bsp_lump', filesize=288)
-VERTS_LIT_BUMP | ExternalLumpHeader(offset=23449772, length=1222776, version=2, fourCC=0, filename='mp_training_ground.bsp.0049.bsp_lump', filesize=34687928)
-VERTS_UNLIT_TS | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_BLINN_PHONG | LumpHeader(offset=24672548, length=3255616, version=1, fourCC=0)
-VERTS_RESERVED_5 | LumpHeader(offset=27928164, length=251240, version=1, fourCC=0)
-VERTS_RESERVED_6 | LumpHeader(offset=30030920, length=719923, version=0, fourCC=0)
-VERTS_RESERVED_7 | LumpHeader(offset=37269260, length=41760, version=0, fourCC=0)
-MESH_INDICES | ExternalLumpHeader(offset=37311020, length=288, version=1, fourCC=0, filename='mp_training_ground.bsp.004f.bsp_lump', filesize=3468216)
-MESHES | ExternalLumpHeader(offset=37311308, length=34687928, version=1, fourCC=0, filename='mp_training_ground.bsp.0050.bsp_lump', filesize=321944)
-MESH_BOUNDS | ExternalLumpHeader(offset=71999236, length=0, version=0, fourCC=0, filename='mp_training_ground.bsp.0051.bsp_lump', filesize=367936)
-MATERIAL_SORT | ExternalLumpHeader(offset=71999236, length=0, version=0, fourCC=0, filename='mp_training_ground.bsp.0052.bsp_lump', filesize=4596)
-LIGHTMAP_HEADERS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_training_ground.bsp.0053.bsp_lump', filesize=56)
-LIGHTMAP_DATA_DXT5 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-CM_GRID | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_training_ground.bsp.0055.bsp_lump', filesize=28)
-CM_GRIDCELLS | ExternalLumpHeader(offset=71999236, length=3468216, version=0, fourCC=0, filename='mp_training_ground.bsp.0056.bsp_lump', filesize=38052)
-CM_GEO_SETS | ExternalLumpHeader(offset=75467452, length=321944, version=0, fourCC=0, filename='mp_training_ground.bsp.0057.bsp_lump', filesize=378832)
-CM_GEO_SET_BOUNDS | ExternalLumpHeader(offset=75789396, length=367936, version=0, fourCC=0, filename='mp_training_ground.bsp.0058.bsp_lump', filesize=757664)
-CM_PRIMS | ExternalLumpHeader(offset=76157332, length=4596, version=0, fourCC=0, filename='mp_training_ground.bsp.0059.bsp_lump', filesize=51612)
-CM_PRIM_BOUNDS | ExternalLumpHeader(offset=76161928, length=56, version=1, fourCC=0, filename='mp_training_ground.bsp.005a.bsp_lump', filesize=206448)
-CM_UNIQUE_CONTENTS | ExternalLumpHeader(offset=119677888, length=0, version=0, fourCC=0, filename='mp_training_ground.bsp.005b.bsp_lump', filesize=72)
-CM_BRUSHES | ExternalLumpHeader(offset=30750844, length=28, version=0, fourCC=0, filename='mp_training_ground.bsp.005c.bsp_lump', filesize=727456)
-CM_BRUSH_SIDE_PLANE_OFFSETS | ExternalLumpHeader(offset=30750944, length=38052, version=0, fourCC=0, filename='mp_training_ground.bsp.005d.bsp_lump', filesize=110558)
-CM_BRUSH_SIDE_PROPS | ExternalLumpHeader(offset=31546660, length=378832, version=0, fourCC=0, filename='mp_training_ground.bsp.005e.bsp_lump', filesize=383354)
-CM_BRUSH_TEX_VECS | ExternalLumpHeader(offset=30788996, length=757664, version=0, fourCC=0, filename='mp_training_ground.bsp.005f.bsp_lump', filesize=6133664)
-TRICOLL_BEVEL_STARTS | ExternalLumpHeader(offset=32131940, length=51612, version=0, fourCC=0, filename='mp_training_ground.bsp.0060.bsp_lump', filesize=611388)
-TRICOLL_BEVEL_INDICES | ExternalLumpHeader(offset=31925492, length=206448, version=0, fourCC=0, filename='mp_training_ground.bsp.0061.bsp_lump', filesize=1240128)
-LIGHTMAP_DATA_SKY | ExternalLumpHeader(offset=30750872, length=72, version=0, fourCC=0, filename='mp_training_ground.bsp.0062.bsp_lump', filesize=43515904)
-CSM_AABB_NODES | ExternalLumpHeader(offset=522592, length=727456, version=0, fourCC=0, filename='mp_training_ground.bsp.0063.bsp_lump', filesize=114976)
-CSM_OBJ_REFS | ExternalLumpHeader(offset=1250048, length=110558, version=0, fourCC=0, filename='mp_training_ground.bsp.0064.bsp_lump', filesize=8510)
-LIGHTPROBES | ExternalLumpHeader(offset=1360608, length=383354, version=0, fourCC=0, filename='mp_training_ground.bsp.0065.bsp_lump', filesize=2681424)
-STATIC_PROP_LIGHTPROBE_INDEX | ExternalLumpHeader(offset=1743964, length=6133664, version=0, fourCC=0, filename='mp_training_ground.bsp.0066.bsp_lump', filesize=96240)
-LIGHTPROBE_TREE | ExternalLumpHeader(offset=28179404, length=611388, version=0, fourCC=0, filename='mp_training_ground.bsp.0067.bsp_lump', filesize=480808)
-LIGHTPROBE_REFS | ExternalLumpHeader(offset=28790792, length=1240128, version=0, fourCC=0, filename='mp_training_ground.bsp.0068.bsp_lump', filesize=1795904)
-LIGHTMAP_DATA_REAL_TIME_LIGHTS | ExternalLumpHeader(offset=76161984, length=43515904, version=0, fourCC=0, filename='mp_training_ground.bsp.0069.bsp_lump', filesize=21757952)
-CELL_BSP_NODES | ExternalLumpHeader(offset=12393960, length=114976, version=0, fourCC=0, filename='mp_training_ground.bsp.006a.bsp_lump', filesize=2872)
-CELLS | ExternalLumpHeader(offset=12508936, length=8510, version=0, fourCC=0, filename='mp_training_ground.bsp.006b.bsp_lump', filesize=1056)
-PORTALS | ExternalLumpHeader(offset=148647648, length=2681424, version=0, fourCC=0, filename='mp_training_ground.bsp.006c.bsp_lump', filesize=17580)
-PORTAL_VERTS | ExternalLumpHeader(offset=151329072, length=96240, version=0, fourCC=0, filename='mp_training_ground.bsp.006d.bsp_lump', filesize=13680)
-PORTAL_EDGES | ExternalLumpHeader(offset=146370936, length=480808, version=0, fourCC=0, filename='mp_training_ground.bsp.006e.bsp_lump', filesize=2968)
-PORTAL_VERT_EDGES | ExternalLumpHeader(offset=146851744, length=1795904, version=0, fourCC=0, filename='mp_training_ground.bsp.006f.bsp_lump', filesize=18240)
-PORTAL_VERT_REFS | ExternalLumpHeader(offset=119677888, length=21757952, version=0, fourCC=0, filename='mp_training_ground.bsp.0070.bsp_lump', filesize=6072)
-PORTAL_EDGE_REFS | ExternalLumpHeader(offset=7879260, length=2872, version=0, fourCC=0, filename='mp_training_ground.bsp.0071.bsp_lump', filesize=6072)
-PORTAL_EDGE_ISECT_EDGE | ExternalLumpHeader(offset=7882132, length=1056, version=0, fourCC=0, filename='mp_training_ground.bsp.0072.bsp_lump', filesize=14192)
-PORTAL_EDGE_ISECT_AT_VERT | ExternalLumpHeader(offset=7883188, length=17580, version=0, fourCC=0, filename='mp_training_ground.bsp.0073.bsp_lump', filesize=14192)
-PORTAL_EDGE_ISECT_HEADER | ExternalLumpHeader(offset=7900768, length=13680, version=0, fourCC=0, filename='mp_training_ground.bsp.0074.bsp_lump', filesize=5936)
-OCCLUSION_MESH_VERTS | ExternalLumpHeader(offset=7914448, length=2968, version=0, fourCC=0, filename='mp_training_ground.bsp.0075.bsp_lump', filesize=8196)
-OCCLUSION_MESH_INDICES | ExternalLumpHeader(offset=7917416, length=18240, version=0, fourCC=0, filename='mp_training_ground.bsp.0076.bsp_lump', filesize=8364)
-CELL_AABB_NODES | ExternalLumpHeader(offset=7935656, length=6072, version=0, fourCC=0, filename='mp_training_ground.bsp.0077.bsp_lump', filesize=955488)
-OBJ_REFS | ExternalLumpHeader(offset=7941728, length=6072, version=0, fourCC=0, filename='mp_training_ground.bsp.0078.bsp_lump', filesize=88272)
-OBJ_REF_BOUNDS | ExternalLumpHeader(offset=7947800, length=14192, version=0, fourCC=0, filename='mp_training_ground.bsp.0079.bsp_lump', filesize=1412352)
-UNKNOWN_122 | LumpHeader(offset=7961992, length=14192, version=0, fourCC=0)
-LEVEL_INFO | ExternalLumpHeader(offset=7976184, length=5936, version=0, fourCC=0, filename='mp_training_ground.bsp.007b.bsp_lump', filesize=28)
-SHADOW_MESH_OPAQUE_VERTS | ExternalLumpHeader(offset=7982120, length=8196, version=0, fourCC=0, filename='mp_training_ground.bsp.007c.bsp_lump', filesize=1193076)
-SHADOW_MESH_ALPHA_VERTS | ExternalLumpHeader(offset=7990316, length=8364, version=0, fourCC=0, filename='mp_training_ground.bsp.007d.bsp_lump', filesize=26800)
-SHADOW_MESH_INDICES | ExternalLumpHeader(offset=7998680, length=955488, version=0, fourCC=0, filename='mp_training_ground.bsp.007e.bsp_lump', filesize=719082)
-SHADOW_MESH_MESHES | ExternalLumpHeader(offset=8954168, length=88272, version=0, fourCC=0, filename='mp_training_ground.bsp.007f.bsp_lump', filesize=180)
-ENTITIES_env | ENTITIES01
-ENTITIES_fx | ENTITIES01
-ENTITIES_script | ENTITIES01
-ENTITIES_snd | ENTITIES01
-ENTITIES_spawn | ENTITIES01
+| Lump | External | Offset | Size | Version | FourCC |
+| :--- | :------- | :----- | :--- | :------ | :----- |
+ENTITIES | :heavy_check_mark: | 12517448 | 280173 | 0 | 0 |
+PLANES | :heavy_check_mark: | 17344 | 505248 | 1 | 0 |
+TEXDATA | :heavy_check_mark: | 2064 | 7308 | 1 | 0 |
+VERTICES | :heavy_check_mark: | 32183552 | 5085708 | 0 | 0 |
+MODELS | :heavy_check_mark: | 7877628 | 1632 | 0 | 0 |
+ENTITY_PARTITIONS | :heavy_check_mark: | 12797624 | 28 | 0 | 0 |
+PHYS_COLLIDE | :heavy_check_mark: | 12797652 | 10652118 | 0 | 0 |
+VERTEX_NORMALS | :heavy_check_mark: | 141435840 | 4935096 | 0 | 0 |
+GAME_LUMP | :heavy_check_mark: | 151484640 | 2069208 | 0 | 0 |
+LEAF_WATERDATA | :heavy_check_mark: | 151425312 | 12 | 1 | 0 |
+PAKFILE | :heavy_check_mark: | 153553848 | 969383 | 0 | 0 |
+CUBEMAPS | :heavy_check_mark: | 151425324 | 16 | 0 | 0 |
+TEXDATA_STRING_DATA | :heavy_check_mark: | 9372 | 7158 | 0 | 0 |
+TEXDATA_STRING_TABLE | :heavy_check_mark: | 16532 | 812 | 0 | 0 |
+WORLDLIGHTS | :heavy_check_mark: | 151425340 | 59300 | 1 | 0 |
+PHYS_LEVEL | :x: | 23449772 | 0 | 16 | 0 |
+TRICOLL_TRIS | :heavy_check_mark: | 23449772 | 1222776 | 2 | 0 |
+TRICOLL_NODES | :heavy_check_mark: | 24672548 | 3255616 | 1 | 0 |
+TRICOLL_HEADERS | :heavy_check_mark: | 27928164 | 251240 | 1 | 0 |
+PHYSTRIS | :heavy_check_mark: | 30030920 | 719923 | 0 | 0 |
+VERTS_UNLIT | :heavy_check_mark: | 37269260 | 41760 | 0 | 0 |
+VERTS_LIT_FLAT | :heavy_check_mark: | 37311020 | 288 | 1 | 0 |
+VERTS_LIT_BUMP | :heavy_check_mark: | 37311308 | 34687928 | 1 | 0 |
+VERTS_UNLIT_TS | :x: | 71999236 | 0 | 0 | 0 |
+VERTS_RESERVED_4 | :x: | 71999236 | 0 | 0 | 0 |
+MESH_INDICES | :heavy_check_mark: | 71999236 | 3468216 | 0 | 0 |
+MESHES | :heavy_check_mark: | 75467452 | 321944 | 0 | 0 |
+MESH_BOUNDS | :heavy_check_mark: | 75789396 | 367936 | 0 | 0 |
+MATERIAL_SORT | :heavy_check_mark: | 76157332 | 4596 | 0 | 0 |
+LIGHTMAP_HEADERS | :heavy_check_mark: | 76161928 | 56 | 1 | 0 |
+LIGHTMAP_DATA_DXT5 | :x: | 119677888 | 0 | 0 | 0 |
+CM_GRID | :heavy_check_mark: | 30750844 | 28 | 0 | 0 |
+CM_GRIDCELLS | :heavy_check_mark: | 30750944 | 38052 | 0 | 0 |
+CM_GEO_SETS | :heavy_check_mark: | 31546660 | 378832 | 0 | 0 |
+CM_GEO_SET_BOUNDS | :heavy_check_mark: | 30788996 | 757664 | 0 | 0 |
+CM_PRIMS | :heavy_check_mark: | 32131940 | 51612 | 0 | 0 |
+CM_PRIM_BOUNDS | :heavy_check_mark: | 31925492 | 206448 | 0 | 0 |
+CM_UNIQUE_CONTENTS | :heavy_check_mark: | 30750872 | 72 | 0 | 0 |
+CM_BRUSHES | :heavy_check_mark: | 522592 | 727456 | 0 | 0 |
+CM_BRUSH_SIDE_PLANE_OFFSETS | :heavy_check_mark: | 1250048 | 110558 | 0 | 0 |
+CM_BRUSH_SIDE_PROPS | :heavy_check_mark: | 1360608 | 383354 | 0 | 0 |
+CM_BRUSH_TEX_VECS | :heavy_check_mark: | 1743964 | 6133664 | 0 | 0 |
+TRICOLL_BEVEL_STARTS | :heavy_check_mark: | 28179404 | 611388 | 0 | 0 |
+TRICOLL_BEVEL_INDICES | :heavy_check_mark: | 28790792 | 1240128 | 0 | 0 |
+LIGHTMAP_DATA_SKY | :heavy_check_mark: | 76161984 | 43515904 | 0 | 0 |
+CSM_AABB_NODES | :heavy_check_mark: | 12393960 | 114976 | 0 | 0 |
+CSM_OBJ_REFS | :heavy_check_mark: | 12508936 | 8510 | 0 | 0 |
+LIGHTPROBES | :heavy_check_mark: | 148647648 | 2681424 | 0 | 0 |
+STATIC_PROP_LIGHTPROBE_INDEX | :heavy_check_mark: | 151329072 | 96240 | 0 | 0 |
+LIGHTPROBE_TREE | :heavy_check_mark: | 146370936 | 480808 | 0 | 0 |
+LIGHTPROBE_REFS | :heavy_check_mark: | 146851744 | 1795904 | 0 | 0 |
+LIGHTMAP_DATA_REAL_TIME_LIGHTS | :heavy_check_mark: | 119677888 | 21757952 | 0 | 0 |
+CELL_BSP_NODES | :heavy_check_mark: | 7879260 | 2872 | 0 | 0 |
+CELLS | :heavy_check_mark: | 7882132 | 1056 | 0 | 0 |
+PORTALS | :heavy_check_mark: | 7883188 | 17580 | 0 | 0 |
+PORTAL_VERTS | :heavy_check_mark: | 7900768 | 13680 | 0 | 0 |
+PORTAL_EDGES | :heavy_check_mark: | 7914448 | 2968 | 0 | 0 |
+PORTAL_VERT_EDGES | :heavy_check_mark: | 7917416 | 18240 | 0 | 0 |
+PORTAL_VERT_REFS | :heavy_check_mark: | 7935656 | 6072 | 0 | 0 |
+PORTAL_EDGE_REFS | :heavy_check_mark: | 7941728 | 6072 | 0 | 0 |
+PORTAL_EDGE_ISECT_EDGE | :heavy_check_mark: | 7947800 | 14192 | 0 | 0 |
+PORTAL_EDGE_ISECT_AT_VERT | :heavy_check_mark: | 7961992 | 14192 | 0 | 0 |
+PORTAL_EDGE_ISECT_HEADER | :heavy_check_mark: | 7976184 | 5936 | 0 | 0 |
+OCCLUSION_MESH_VERTS | :heavy_check_mark: | 7982120 | 8196 | 0 | 0 |
+OCCLUSION_MESH_INDICES | :heavy_check_mark: | 7990316 | 8364 | 0 | 0 |
+CELL_AABB_NODES | :heavy_check_mark: | 7998680 | 955488 | 0 | 0 |
+OBJ_REFS | :heavy_check_mark: | 8954168 | 88272 | 0 | 0 |
+OBJ_REF_BOUNDS | :heavy_check_mark: | 9042440 | 1412352 | 0 | 0 |
+LEVEL_INFO | :heavy_check_mark: | 10454792 | 28 | 0 | 0 |
+SHADOW_MESH_OPAQUE_VERTS | :heavy_check_mark: | 10454820 | 1193076 | 0 | 0 |
+SHADOW_MESH_ALPHA_VERTS | :heavy_check_mark: | 11647896 | 26800 | 0 | 0 |
+SHADOW_MESH_INDICES | :heavy_check_mark: | 11674696 | 719082 | 0 | 0 |
+SHADOW_MESH_MESHES | :heavy_check_mark: | 12393780 | 180 | 0 | 0 |
 </details>
 
 ### WARGAMES
 <details>
   <summary>Click to expand</summary>
 
-| Lump | Header |
-| :--- | :----- |
-ENTITIES | ExternalLumpHeader(offset=7111460, length=455339, version=0, fourCC=0, filename='mp_wargames.bsp.0000.bsp_lump', filesize=455339)
-PLANES | ExternalLumpHeader(offset=26884, length=281072, version=1, fourCC=0, filename='mp_wargames.bsp.0001.bsp_lump', filesize=281072)
-TEXDATA | ExternalLumpHeader(offset=2064, length=11808, version=1, fourCC=0, filename='mp_wargames.bsp.0002.bsp_lump', filesize=11808)
-VERTICES | ExternalLumpHeader(offset=20705140, length=2764524, version=0, fourCC=0, filename='mp_wargames.bsp.0003.bsp_lump', filesize=2764524)
-VISIBILITY | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-NODES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TEXINFO | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-FACES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_8 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_9 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_10 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_11 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_12 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_13 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-MODELS | ExternalLumpHeader(offset=4513260, length=992, version=0, fourCC=0, filename='mp_wargames.bsp.000e.bsp_lump', filesize=992)
-UNUSED_16 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_17 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_18 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_19 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_20 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_21 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_22 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_23 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-ENTITY_PARTITIONS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_wargames.bsp.0018.bsp_lump', filesize=28)
-UNKNOWN_25 | LumpHeader(offset=7566800, length=28, version=0, fourCC=0)
-UNKNOWN_26 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_27 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_28 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PHYS_COLLIDE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_wargames.bsp.001d.bsp_lump', filesize=6184804)
-VERTEX_NORMALS | ExternalLumpHeader(offset=7566828, length=6184804, version=0, fourCC=0, filename='mp_wargames.bsp.001e.bsp_lump', filesize=4043604)
-UNKNOWN_31 | LumpHeader(offset=67966868, length=4043604, version=0, fourCC=0)
-UNKNOWN_32 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_33 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_34 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-GAME_LUMP | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_wargames.bsp.0023.bsp_lump', filesize=840088)
-LEAF_WATERDATA | LumpHeader(offset=74886856, length=840088, version=0, fourCC=0)
-UNKNOWN_37 | LumpHeader(offset=74769840, length=0, version=1, fourCC=0)
-UNKNOWN_38 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_39 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PAKFILE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_wargames.bsp.0028.bsp_lump', filesize=511639)
-UNKNOWN_41 | LumpHeader(offset=75726944, length=511639, version=0, fourCC=0)
-CUBEMAPS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_wargames.bsp.002a.bsp_lump', filesize=16)
-TEXDATA_STRING_DATA | ExternalLumpHeader(offset=74769840, length=16, version=0, fourCC=0, filename='mp_wargames.bsp.002b.bsp_lump', filesize=11699)
-TEXDATA_STRING_TABLE | ExternalLumpHeader(offset=13872, length=11699, version=0, fourCC=0, filename='mp_wargames.bsp.002c.bsp_lump', filesize=1312)
-UNKNOWN_45 | LumpHeader(offset=25572, length=1312, version=0, fourCC=0)
-UNKNOWN_46 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_47 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_48 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_49 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_50 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_51 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_52 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_53 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-WORLDLIGHTS_HDR | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_wargames.bsp.0036.bsp_lump', filesize=117000)
-UNKNOWN_59 | LumpHeader(offset=74769856, length=117000, version=1, fourCC=0)
-PHYS_LEVEL | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_63 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_64 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_65 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_TRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_wargames.bsp.0042.bsp_lump', filesize=897940)
-UNKNOWN_67 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_NODES | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_wargames.bsp.0044.bsp_lump', filesize=2397440)
-TRICOLL_HEADERS | ExternalLumpHeader(offset=13751632, length=0, version=16, fourCC=0, filename='mp_wargames.bsp.0045.bsp_lump', filesize=138028)
-PHYSTRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_wargames.bsp.0046.bsp_lump', filesize=1079470)
-VERTS_UNLIT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_wargames.bsp.0047.bsp_lump', filesize=252180)
-VERTS_LIT_FLAT | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_LIT_BUMP | ExternalLumpHeader(offset=13751632, length=897940, version=2, fourCC=0, filename='mp_wargames.bsp.0049.bsp_lump', filesize=14001064)
-VERTS_UNLIT_TS | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_BLINN_PHONG | LumpHeader(offset=14649572, length=2397440, version=1, fourCC=0)
-VERTS_RESERVED_5 | LumpHeader(offset=17047012, length=138028, version=1, fourCC=0)
-VERTS_RESERVED_6 | LumpHeader(offset=18813988, length=1079470, version=0, fourCC=0)
-VERTS_RESERVED_7 | LumpHeader(offset=23469664, length=252180, version=0, fourCC=0)
-MESH_INDICES | ExternalLumpHeader(offset=23721844, length=0, version=1, fourCC=0, filename='mp_wargames.bsp.004f.bsp_lump', filesize=1676160)
-MESHES | ExternalLumpHeader(offset=23721844, length=14001064, version=1, fourCC=0, filename='mp_wargames.bsp.0050.bsp_lump', filesize=116088)
-MESH_BOUNDS | ExternalLumpHeader(offset=37722908, length=0, version=0, fourCC=0, filename='mp_wargames.bsp.0051.bsp_lump', filesize=132672)
-MATERIAL_SORT | ExternalLumpHeader(offset=37722908, length=0, version=0, fourCC=0, filename='mp_wargames.bsp.0052.bsp_lump', filesize=7464)
-LIGHTMAP_HEADERS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_wargames.bsp.0053.bsp_lump', filesize=24)
-LIGHTMAP_DATA_DXT5 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-CM_GRID | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_wargames.bsp.0055.bsp_lump', filesize=28)
-CM_GRIDCELLS | ExternalLumpHeader(offset=37722908, length=1676160, version=0, fourCC=0, filename='mp_wargames.bsp.0056.bsp_lump', filesize=8960)
-CM_GEO_SETS | ExternalLumpHeader(offset=39399068, length=116088, version=0, fourCC=0, filename='mp_wargames.bsp.0057.bsp_lump', filesize=211456)
-CM_GEO_SET_BOUNDS | ExternalLumpHeader(offset=39515156, length=132672, version=0, fourCC=0, filename='mp_wargames.bsp.0058.bsp_lump', filesize=422912)
-CM_PRIMS | ExternalLumpHeader(offset=39647828, length=7464, version=0, fourCC=0, filename='mp_wargames.bsp.0059.bsp_lump', filesize=33648)
-CM_PRIM_BOUNDS | ExternalLumpHeader(offset=39655292, length=24, version=1, fourCC=0, filename='mp_wargames.bsp.005a.bsp_lump', filesize=134592)
-CM_UNIQUE_CONTENTS | ExternalLumpHeader(offset=58529684, length=0, version=0, fourCC=0, filename='mp_wargames.bsp.005b.bsp_lump', filesize=84)
-CM_BRUSHES | ExternalLumpHeader(offset=19893460, length=28, version=0, fourCC=0, filename='mp_wargames.bsp.005c.bsp_lump', filesize=432000)
-CM_BRUSH_SIDE_PLANE_OFFSETS | ExternalLumpHeader(offset=19893572, length=8960, version=0, fourCC=0, filename='mp_wargames.bsp.005d.bsp_lump', filesize=56628)
-CM_BRUSH_SIDE_PROPS | ExternalLumpHeader(offset=20325444, length=211456, version=0, fourCC=0, filename='mp_wargames.bsp.005e.bsp_lump', filesize=218628)
-CM_BRUSH_TEX_VECS | ExternalLumpHeader(offset=19902532, length=422912, version=0, fourCC=0, filename='mp_wargames.bsp.005f.bsp_lump', filesize=3498048)
-TRICOLL_BEVEL_STARTS | ExternalLumpHeader(offset=20671492, length=33648, version=0, fourCC=0, filename='mp_wargames.bsp.0060.bsp_lump', filesize=448970)
-TRICOLL_BEVEL_INDICES | ExternalLumpHeader(offset=20536900, length=134592, version=0, fourCC=0, filename='mp_wargames.bsp.0061.bsp_lump', filesize=1179976)
-LIGHTMAP_DATA_SKY | ExternalLumpHeader(offset=19893488, length=84, version=0, fourCC=0, filename='mp_wargames.bsp.0062.bsp_lump', filesize=18874368)
-CSM_AABB_NODES | ExternalLumpHeader(offset=307956, length=432000, version=0, fourCC=0, filename='mp_wargames.bsp.0063.bsp_lump', filesize=63072)
-CSM_OBJ_REFS | ExternalLumpHeader(offset=739956, length=56628, version=0, fourCC=0, filename='mp_wargames.bsp.0064.bsp_lump', filesize=5754)
-LIGHTPROBES | ExternalLumpHeader(offset=796584, length=218628, version=0, fourCC=0, filename='mp_wargames.bsp.0065.bsp_lump', filesize=1808736)
-STATIC_PROP_LIGHTPROBE_INDEX | ExternalLumpHeader(offset=1015212, length=3498048, version=0, fourCC=0, filename='mp_wargames.bsp.0066.bsp_lump', filesize=35760)
-LIGHTPROBE_TREE | ExternalLumpHeader(offset=17185040, length=448970, version=0, fourCC=0, filename='mp_wargames.bsp.0067.bsp_lump', filesize=191496)
-LIGHTPROBE_REFS | ExternalLumpHeader(offset=17634012, length=1179976, version=0, fourCC=0, filename='mp_wargames.bsp.0068.bsp_lump', filesize=723376)
-LIGHTMAP_DATA_REAL_TIME_LIGHTS | ExternalLumpHeader(offset=39655316, length=18874368, version=0, fourCC=0, filename='mp_wargames.bsp.0069.bsp_lump', filesize=9437184)
-CELL_BSP_NODES | ExternalLumpHeader(offset=7042632, length=63072, version=0, fourCC=0, filename='mp_wargames.bsp.006a.bsp_lump', filesize=9848)
-CELLS | ExternalLumpHeader(offset=7105704, length=5754, version=0, fourCC=0, filename='mp_wargames.bsp.006b.bsp_lump', filesize=2088)
-PORTALS | ExternalLumpHeader(offset=72925344, length=1808736, version=0, fourCC=0, filename='mp_wargames.bsp.006c.bsp_lump', filesize=30012)
-PORTAL_VERTS | ExternalLumpHeader(offset=74734080, length=35760, version=0, fourCC=0, filename='mp_wargames.bsp.006d.bsp_lump', filesize=21924)
-PORTAL_EDGES | ExternalLumpHeader(offset=72010472, length=191496, version=0, fourCC=0, filename='mp_wargames.bsp.006e.bsp_lump', filesize=4980)
-PORTAL_VERT_EDGES | ExternalLumpHeader(offset=72201968, length=723376, version=0, fourCC=0, filename='mp_wargames.bsp.006f.bsp_lump', filesize=29232)
-PORTAL_VERT_REFS | ExternalLumpHeader(offset=58529684, length=9437184, version=0, fourCC=0, filename='mp_wargames.bsp.0070.bsp_lump', filesize=10110)
-PORTAL_EDGE_REFS | ExternalLumpHeader(offset=4514252, length=9848, version=0, fourCC=0, filename='mp_wargames.bsp.0071.bsp_lump', filesize=10110)
-PORTAL_EDGE_ISECT_EDGE | ExternalLumpHeader(offset=4524100, length=2088, version=0, fourCC=0, filename='mp_wargames.bsp.0072.bsp_lump', filesize=23744)
-PORTAL_EDGE_ISECT_AT_VERT | ExternalLumpHeader(offset=4526188, length=30012, version=0, fourCC=0, filename='mp_wargames.bsp.0073.bsp_lump', filesize=23744)
-PORTAL_EDGE_ISECT_HEADER | ExternalLumpHeader(offset=4556200, length=21924, version=0, fourCC=0, filename='mp_wargames.bsp.0074.bsp_lump', filesize=9960)
-OCCLUSION_MESH_VERTS | ExternalLumpHeader(offset=4578124, length=4980, version=0, fourCC=0, filename='mp_wargames.bsp.0075.bsp_lump', filesize=9660)
-OCCLUSION_MESH_INDICES | ExternalLumpHeader(offset=4583104, length=29232, version=0, fourCC=0, filename='mp_wargames.bsp.0076.bsp_lump', filesize=19404)
-CELL_AABB_NODES | ExternalLumpHeader(offset=4612336, length=10110, version=0, fourCC=0, filename='mp_wargames.bsp.0077.bsp_lump', filesize=494464)
-OBJ_REFS | ExternalLumpHeader(offset=4622448, length=10110, version=0, fourCC=0, filename='mp_wargames.bsp.0078.bsp_lump', filesize=32596)
-OBJ_REF_BOUNDS | ExternalLumpHeader(offset=4632560, length=23744, version=0, fourCC=0, filename='mp_wargames.bsp.0079.bsp_lump', filesize=521536)
-UNKNOWN_122 | LumpHeader(offset=4656304, length=23744, version=0, fourCC=0)
-LEVEL_INFO | ExternalLumpHeader(offset=4680048, length=9960, version=0, fourCC=0, filename='mp_wargames.bsp.007b.bsp_lump', filesize=28)
-SHADOW_MESH_OPAQUE_VERTS | ExternalLumpHeader(offset=4690008, length=9660, version=0, fourCC=0, filename='mp_wargames.bsp.007c.bsp_lump', filesize=734148)
-SHADOW_MESH_ALPHA_VERTS | ExternalLumpHeader(offset=4699668, length=19404, version=0, fourCC=0, filename='mp_wargames.bsp.007d.bsp_lump', filesize=17880)
-SHADOW_MESH_INDICES | ExternalLumpHeader(offset=4719072, length=494464, version=0, fourCC=0, filename='mp_wargames.bsp.007e.bsp_lump', filesize=522630)
-SHADOW_MESH_MESHES | ExternalLumpHeader(offset=5213536, length=32596, version=0, fourCC=0, filename='mp_wargames.bsp.007f.bsp_lump', filesize=276)
-ENTITIES_env | ENTITIES01
-ENTITIES_fx | ENTITIES01
-ENTITIES_script | ENTITIES01
-ENTITIES_snd | ENTITIES01
-ENTITIES_spawn | ENTITIES01
+| Lump | External | Offset | Size | Version | FourCC |
+| :--- | :------- | :----- | :--- | :------ | :----- |
+ENTITIES | :heavy_check_mark: | 7111460 | 455339 | 0 | 0 |
+PLANES | :heavy_check_mark: | 26884 | 281072 | 1 | 0 |
+TEXDATA | :heavy_check_mark: | 2064 | 11808 | 1 | 0 |
+VERTICES | :heavy_check_mark: | 20705140 | 2764524 | 0 | 0 |
+MODELS | :heavy_check_mark: | 4513260 | 992 | 0 | 0 |
+ENTITY_PARTITIONS | :heavy_check_mark: | 7566800 | 28 | 0 | 0 |
+PHYS_COLLIDE | :heavy_check_mark: | 7566828 | 6184804 | 0 | 0 |
+VERTEX_NORMALS | :heavy_check_mark: | 67966868 | 4043604 | 0 | 0 |
+GAME_LUMP | :heavy_check_mark: | 74886856 | 840088 | 0 | 0 |
+LEAF_WATERDATA | :x: | 74769840 | 0 | 1 | 0 |
+PAKFILE | :heavy_check_mark: | 75726944 | 511639 | 0 | 0 |
+CUBEMAPS | :heavy_check_mark: | 74769840 | 16 | 0 | 0 |
+TEXDATA_STRING_DATA | :heavy_check_mark: | 13872 | 11699 | 0 | 0 |
+TEXDATA_STRING_TABLE | :heavy_check_mark: | 25572 | 1312 | 0 | 0 |
+WORLDLIGHTS | :heavy_check_mark: | 74769856 | 117000 | 1 | 0 |
+PHYS_LEVEL | :x: | 13751632 | 0 | 16 | 0 |
+TRICOLL_TRIS | :heavy_check_mark: | 13751632 | 897940 | 2 | 0 |
+TRICOLL_NODES | :heavy_check_mark: | 14649572 | 2397440 | 1 | 0 |
+TRICOLL_HEADERS | :heavy_check_mark: | 17047012 | 138028 | 1 | 0 |
+PHYSTRIS | :heavy_check_mark: | 18813988 | 1079470 | 0 | 0 |
+VERTS_UNLIT | :heavy_check_mark: | 23469664 | 252180 | 0 | 0 |
+VERTS_LIT_FLAT | :x: | 23721844 | 0 | 1 | 0 |
+VERTS_LIT_BUMP | :heavy_check_mark: | 23721844 | 14001064 | 1 | 0 |
+VERTS_UNLIT_TS | :x: | 37722908 | 0 | 0 | 0 |
+VERTS_RESERVED_4 | :x: | 37722908 | 0 | 0 | 0 |
+MESH_INDICES | :heavy_check_mark: | 37722908 | 1676160 | 0 | 0 |
+MESHES | :heavy_check_mark: | 39399068 | 116088 | 0 | 0 |
+MESH_BOUNDS | :heavy_check_mark: | 39515156 | 132672 | 0 | 0 |
+MATERIAL_SORT | :heavy_check_mark: | 39647828 | 7464 | 0 | 0 |
+LIGHTMAP_HEADERS | :heavy_check_mark: | 39655292 | 24 | 1 | 0 |
+LIGHTMAP_DATA_DXT5 | :x: | 58529684 | 0 | 0 | 0 |
+CM_GRID | :heavy_check_mark: | 19893460 | 28 | 0 | 0 |
+CM_GRIDCELLS | :heavy_check_mark: | 19893572 | 8960 | 0 | 0 |
+CM_GEO_SETS | :heavy_check_mark: | 20325444 | 211456 | 0 | 0 |
+CM_GEO_SET_BOUNDS | :heavy_check_mark: | 19902532 | 422912 | 0 | 0 |
+CM_PRIMS | :heavy_check_mark: | 20671492 | 33648 | 0 | 0 |
+CM_PRIM_BOUNDS | :heavy_check_mark: | 20536900 | 134592 | 0 | 0 |
+CM_UNIQUE_CONTENTS | :heavy_check_mark: | 19893488 | 84 | 0 | 0 |
+CM_BRUSHES | :heavy_check_mark: | 307956 | 432000 | 0 | 0 |
+CM_BRUSH_SIDE_PLANE_OFFSETS | :heavy_check_mark: | 739956 | 56628 | 0 | 0 |
+CM_BRUSH_SIDE_PROPS | :heavy_check_mark: | 796584 | 218628 | 0 | 0 |
+CM_BRUSH_TEX_VECS | :heavy_check_mark: | 1015212 | 3498048 | 0 | 0 |
+TRICOLL_BEVEL_STARTS | :heavy_check_mark: | 17185040 | 448970 | 0 | 0 |
+TRICOLL_BEVEL_INDICES | :heavy_check_mark: | 17634012 | 1179976 | 0 | 0 |
+LIGHTMAP_DATA_SKY | :heavy_check_mark: | 39655316 | 18874368 | 0 | 0 |
+CSM_AABB_NODES | :heavy_check_mark: | 7042632 | 63072 | 0 | 0 |
+CSM_OBJ_REFS | :heavy_check_mark: | 7105704 | 5754 | 0 | 0 |
+LIGHTPROBES | :heavy_check_mark: | 72925344 | 1808736 | 0 | 0 |
+STATIC_PROP_LIGHTPROBE_INDEX | :heavy_check_mark: | 74734080 | 35760 | 0 | 0 |
+LIGHTPROBE_TREE | :heavy_check_mark: | 72010472 | 191496 | 0 | 0 |
+LIGHTPROBE_REFS | :heavy_check_mark: | 72201968 | 723376 | 0 | 0 |
+LIGHTMAP_DATA_REAL_TIME_LIGHTS | :heavy_check_mark: | 58529684 | 9437184 | 0 | 0 |
+CELL_BSP_NODES | :heavy_check_mark: | 4514252 | 9848 | 0 | 0 |
+CELLS | :heavy_check_mark: | 4524100 | 2088 | 0 | 0 |
+PORTALS | :heavy_check_mark: | 4526188 | 30012 | 0 | 0 |
+PORTAL_VERTS | :heavy_check_mark: | 4556200 | 21924 | 0 | 0 |
+PORTAL_EDGES | :heavy_check_mark: | 4578124 | 4980 | 0 | 0 |
+PORTAL_VERT_EDGES | :heavy_check_mark: | 4583104 | 29232 | 0 | 0 |
+PORTAL_VERT_REFS | :heavy_check_mark: | 4612336 | 10110 | 0 | 0 |
+PORTAL_EDGE_REFS | :heavy_check_mark: | 4622448 | 10110 | 0 | 0 |
+PORTAL_EDGE_ISECT_EDGE | :heavy_check_mark: | 4632560 | 23744 | 0 | 0 |
+PORTAL_EDGE_ISECT_AT_VERT | :heavy_check_mark: | 4656304 | 23744 | 0 | 0 |
+PORTAL_EDGE_ISECT_HEADER | :heavy_check_mark: | 4680048 | 9960 | 0 | 0 |
+OCCLUSION_MESH_VERTS | :heavy_check_mark: | 4690008 | 9660 | 0 | 0 |
+OCCLUSION_MESH_INDICES | :heavy_check_mark: | 4699668 | 19404 | 0 | 0 |
+CELL_AABB_NODES | :heavy_check_mark: | 4719072 | 494464 | 0 | 0 |
+OBJ_REFS | :heavy_check_mark: | 5213536 | 32596 | 0 | 0 |
+OBJ_REF_BOUNDS | :heavy_check_mark: | 5246132 | 521536 | 0 | 0 |
+LEVEL_INFO | :heavy_check_mark: | 5767668 | 28 | 0 | 0 |
+SHADOW_MESH_OPAQUE_VERTS | :heavy_check_mark: | 5767696 | 734148 | 0 | 0 |
+SHADOW_MESH_ALPHA_VERTS | :heavy_check_mark: | 6501844 | 17880 | 0 | 0 |
+SHADOW_MESH_INDICES | :heavy_check_mark: | 6519724 | 522630 | 0 | 0 |
+SHADOW_MESH_MESHES | :heavy_check_mark: | 7042356 | 276 | 0 | 0 |
 </details>
 
 ### ZONE 18
 <details>
   <summary>Click to expand</summary>
 
-| Lump | Header |
-| :--- | :----- |
-ENTITIES | ExternalLumpHeader(offset=5157164, length=228489, version=0, fourCC=0, filename='mp_zone_18.bsp.0000.bsp_lump', filesize=228489)
-PLANES | ExternalLumpHeader(offset=21600, length=96288, version=1, fourCC=0, filename='mp_zone_18.bsp.0001.bsp_lump', filesize=96288)
-TEXDATA | ExternalLumpHeader(offset=2064, length=9324, version=1, fourCC=0, filename='mp_zone_18.bsp.0002.bsp_lump', filesize=9324)
-VERTICES | ExternalLumpHeader(offset=16822384, length=2890968, version=0, fourCC=0, filename='mp_zone_18.bsp.0003.bsp_lump', filesize=2890968)
-VISIBILITY | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-NODES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TEXINFO | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-FACES | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_8 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_9 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_10 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_11 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_12 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_13 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-MODELS | ExternalLumpHeader(offset=2072744, length=1248, version=0, fourCC=0, filename='mp_zone_18.bsp.000e.bsp_lump', filesize=1248)
-UNUSED_16 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_17 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_18 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_19 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_20 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_21 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_22 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_23 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-ENTITY_PARTITIONS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_zone_18.bsp.0018.bsp_lump', filesize=28)
-UNKNOWN_25 | LumpHeader(offset=5385656, length=28, version=0, fourCC=0)
-UNKNOWN_26 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_27 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_28 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PHYS_COLLIDE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_zone_18.bsp.001d.bsp_lump', filesize=3747272)
-VERTEX_NORMALS | ExternalLumpHeader(offset=5385684, length=3747272, version=0, fourCC=0, filename='mp_zone_18.bsp.001e.bsp_lump', filesize=6350028)
-UNKNOWN_31 | LumpHeader(offset=64465016, length=6350028, version=0, fourCC=0)
-UNKNOWN_32 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_33 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_34 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-GAME_LUMP | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_zone_18.bsp.0023.bsp_lump', filesize=2124328)
-LEAF_WATERDATA | LumpHeader(offset=73830588, length=2124328, version=0, fourCC=0)
-UNKNOWN_37 | LumpHeader(offset=73768172, length=0, version=1, fourCC=0)
-UNKNOWN_38 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_39 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-PAKFILE | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_zone_18.bsp.0028.bsp_lump', filesize=865136)
-UNKNOWN_41 | LumpHeader(offset=75954916, length=865136, version=0, fourCC=0)
-CUBEMAPS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_zone_18.bsp.002a.bsp_lump', filesize=16)
-TEXDATA_STRING_DATA | ExternalLumpHeader(offset=73768172, length=16, version=0, fourCC=0, filename='mp_zone_18.bsp.002b.bsp_lump', filesize=9174)
-TEXDATA_STRING_TABLE | ExternalLumpHeader(offset=11388, length=9174, version=0, fourCC=0, filename='mp_zone_18.bsp.002c.bsp_lump', filesize=1036)
-UNKNOWN_45 | LumpHeader(offset=20564, length=1036, version=0, fourCC=0)
-UNKNOWN_46 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_47 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_48 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_49 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_50 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_51 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_52 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNUSED_53 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-WORLDLIGHTS_HDR | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_zone_18.bsp.0036.bsp_lump', filesize=62400)
-UNKNOWN_59 | LumpHeader(offset=73768188, length=62400, version=1, fourCC=0)
-PHYS_LEVEL | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_63 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_64 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-UNKNOWN_65 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_TRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_zone_18.bsp.0042.bsp_lump', filesize=1167800)
-UNKNOWN_67 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-TRICOLL_NODES | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_zone_18.bsp.0044.bsp_lump', filesize=3115584)
-TRICOLL_HEADERS | ExternalLumpHeader(offset=9132956, length=0, version=16, fourCC=0, filename='mp_zone_18.bsp.0045.bsp_lump', filesize=171732)
-PHYSTRIS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_zone_18.bsp.0046.bsp_lump', filesize=491732)
-VERTS_UNLIT | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_zone_18.bsp.0047.bsp_lump', filesize=65700)
-VERTS_LIT_FLAT | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_LIT_BUMP | ExternalLumpHeader(offset=9132956, length=1167800, version=2, fourCC=0, filename='mp_zone_18.bsp.0049.bsp_lump', filesize=15684460)
-VERTS_UNLIT_TS | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-VERTS_BLINN_PHONG | LumpHeader(offset=10300756, length=3115584, version=1, fourCC=0)
-VERTS_RESERVED_5 | LumpHeader(offset=13416340, length=171732, version=1, fourCC=0)
-VERTS_RESERVED_6 | LumpHeader(offset=15358452, length=491732, version=0, fourCC=0)
-VERTS_RESERVED_7 | LumpHeader(offset=19713352, length=65700, version=0, fourCC=0)
-MESH_INDICES | ExternalLumpHeader(offset=19779052, length=0, version=1, fourCC=0, filename='mp_zone_18.bsp.004f.bsp_lump', filesize=1925448)
-MESHES | ExternalLumpHeader(offset=19779052, length=15684460, version=1, fourCC=0, filename='mp_zone_18.bsp.0050.bsp_lump', filesize=154672)
-MESH_BOUNDS | ExternalLumpHeader(offset=35463512, length=0, version=0, fourCC=0, filename='mp_zone_18.bsp.0051.bsp_lump', filesize=176768)
-MATERIAL_SORT | ExternalLumpHeader(offset=35463512, length=0, version=0, fourCC=0, filename='mp_zone_18.bsp.0052.bsp_lump', filesize=5904)
-LIGHTMAP_HEADERS | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_zone_18.bsp.0053.bsp_lump', filesize=24)
-LIGHTMAP_DATA_DXT5 | LumpHeader(offset=0, length=0, version=0, fourCC=0)
-CM_GRID | ExternalLumpHeader(offset=0, length=0, version=0, fourCC=0, filename='mp_zone_18.bsp.0055.bsp_lump', filesize=28)
-CM_GRIDCELLS | ExternalLumpHeader(offset=35463512, length=1925448, version=0, fourCC=0, filename='mp_zone_18.bsp.0056.bsp_lump', filesize=46412)
-CM_GEO_SETS | ExternalLumpHeader(offset=37388960, length=154672, version=0, fourCC=0, filename='mp_zone_18.bsp.0057.bsp_lump', filesize=282712)
-CM_GEO_SET_BOUNDS | ExternalLumpHeader(offset=37543632, length=176768, version=0, fourCC=0, filename='mp_zone_18.bsp.0058.bsp_lump', filesize=565424)
-CM_PRIMS | ExternalLumpHeader(offset=37720400, length=5904, version=0, fourCC=0, filename='mp_zone_18.bsp.0059.bsp_lump', filesize=15508)
-CM_PRIM_BOUNDS | ExternalLumpHeader(offset=37726304, length=24, version=1, fourCC=0, filename='mp_zone_18.bsp.005a.bsp_lump', filesize=62032)
-CM_UNIQUE_CONTENTS | ExternalLumpHeader(offset=55552120, length=0, version=0, fourCC=0, filename='mp_zone_18.bsp.005b.bsp_lump', filesize=84)
-CM_BRUSHES | ExternalLumpHeader(offset=15850184, length=28, version=0, fourCC=0, filename='mp_zone_18.bsp.005c.bsp_lump', filesize=221504)
-CM_BRUSH_SIDE_PLANE_OFFSETS | ExternalLumpHeader(offset=15850296, length=46412, version=0, fourCC=0, filename='mp_zone_18.bsp.005d.bsp_lump', filesize=17848)
-CM_BRUSH_SIDE_PROPS | ExternalLumpHeader(offset=16462132, length=282712, version=0, fourCC=0, filename='mp_zone_18.bsp.005e.bsp_lump', filesize=100912)
-CM_BRUSH_TEX_VECS | ExternalLumpHeader(offset=15896708, length=565424, version=0, fourCC=0, filename='mp_zone_18.bsp.005f.bsp_lump', filesize=1614592)
-TRICOLL_BEVEL_STARTS | ExternalLumpHeader(offset=16806876, length=15508, version=0, fourCC=0, filename='mp_zone_18.bsp.0060.bsp_lump', filesize=583900)
-TRICOLL_BEVEL_INDICES | ExternalLumpHeader(offset=16744844, length=62032, version=0, fourCC=0, filename='mp_zone_18.bsp.0061.bsp_lump', filesize=1186480)
-LIGHTMAP_DATA_SKY | ExternalLumpHeader(offset=15850212, length=84, version=0, fourCC=0, filename='mp_zone_18.bsp.0062.bsp_lump', filesize=17825792)
-CSM_AABB_NODES | ExternalLumpHeader(offset=117888, length=221504, version=0, fourCC=0, filename='mp_zone_18.bsp.0063.bsp_lump', filesize=118688)
-CSM_OBJ_REFS | ExternalLumpHeader(offset=339392, length=17848, version=0, fourCC=0, filename='mp_zone_18.bsp.0064.bsp_lump', filesize=12066)
-LIGHTPROBES | ExternalLumpHeader(offset=357240, length=100912, version=0, fourCC=0, filename='mp_zone_18.bsp.0065.bsp_lump', filesize=1924704)
-STATIC_PROP_LIGHTPROBE_INDEX | ExternalLumpHeader(offset=458152, length=1614592, version=0, fourCC=0, filename='mp_zone_18.bsp.0066.bsp_lump', filesize=97920)
-LIGHTPROBE_TREE | ExternalLumpHeader(offset=13588072, length=583900, version=0, fourCC=0, filename='mp_zone_18.bsp.0067.bsp_lump', filesize=190504)
-LIGHTPROBE_REFS | ExternalLumpHeader(offset=14171972, length=1186480, version=0, fourCC=0, filename='mp_zone_18.bsp.0068.bsp_lump', filesize=740000)
-LIGHTMAP_DATA_REAL_TIME_LIGHTS | ExternalLumpHeader(offset=37726328, length=17825792, version=0, fourCC=0, filename='mp_zone_18.bsp.0069.bsp_lump', filesize=8912896)
-CELL_BSP_NODES | ExternalLumpHeader(offset=5026408, length=118688, version=0, fourCC=0, filename='mp_zone_18.bsp.006a.bsp_lump', filesize=1224)
-CELLS | ExternalLumpHeader(offset=5145096, length=12066, version=0, fourCC=0, filename='mp_zone_18.bsp.006b.bsp_lump', filesize=416)
-PORTALS | ExternalLumpHeader(offset=71745548, length=1924704, version=0, fourCC=0, filename='mp_zone_18.bsp.006c.bsp_lump', filesize=6516)
-PORTAL_VERTS | ExternalLumpHeader(offset=73670252, length=97920, version=0, fourCC=0, filename='mp_zone_18.bsp.006d.bsp_lump', filesize=6756)
-PORTAL_EDGES | ExternalLumpHeader(offset=70815044, length=190504, version=0, fourCC=0, filename='mp_zone_18.bsp.006e.bsp_lump', filesize=1568)
-PORTAL_VERT_EDGES | ExternalLumpHeader(offset=71005548, length=740000, version=0, fourCC=0, filename='mp_zone_18.bsp.006f.bsp_lump', filesize=9008)
-PORTAL_VERT_REFS | ExternalLumpHeader(offset=55552120, length=8912896, version=0, fourCC=0, filename='mp_zone_18.bsp.0070.bsp_lump', filesize=2488)
-PORTAL_EDGE_REFS | ExternalLumpHeader(offset=2073992, length=1224, version=0, fourCC=0, filename='mp_zone_18.bsp.0071.bsp_lump', filesize=2488)
-PORTAL_EDGE_ISECT_EDGE | ExternalLumpHeader(offset=2075216, length=416, version=0, fourCC=0, filename='mp_zone_18.bsp.0072.bsp_lump', filesize=6992)
-PORTAL_EDGE_ISECT_AT_VERT | ExternalLumpHeader(offset=2075632, length=6516, version=0, fourCC=0, filename='mp_zone_18.bsp.0073.bsp_lump', filesize=6992)
-PORTAL_EDGE_ISECT_HEADER | ExternalLumpHeader(offset=2082148, length=6756, version=0, fourCC=0, filename='mp_zone_18.bsp.0074.bsp_lump', filesize=3136)
-OCCLUSION_MESH_VERTS | ExternalLumpHeader(offset=2088904, length=1568, version=0, fourCC=0, filename='mp_zone_18.bsp.0075.bsp_lump', filesize=5328)
-OCCLUSION_MESH_INDICES | ExternalLumpHeader(offset=2090472, length=9008, version=0, fourCC=0, filename='mp_zone_18.bsp.0076.bsp_lump', filesize=5268)
-CELL_AABB_NODES | ExternalLumpHeader(offset=2099480, length=2488, version=0, fourCC=0, filename='mp_zone_18.bsp.0077.bsp_lump', filesize=541184)
-OBJ_REFS | ExternalLumpHeader(offset=2101968, length=2488, version=0, fourCC=0, filename='mp_zone_18.bsp.0078.bsp_lump', filesize=67700)
-OBJ_REF_BOUNDS | ExternalLumpHeader(offset=2104456, length=6992, version=0, fourCC=0, filename='mp_zone_18.bsp.0079.bsp_lump', filesize=1083200)
-UNKNOWN_122 | LumpHeader(offset=2111448, length=6992, version=0, fourCC=0)
-LEVEL_INFO | ExternalLumpHeader(offset=2118440, length=3136, version=0, fourCC=0, filename='mp_zone_18.bsp.007b.bsp_lump', filesize=28)
-SHADOW_MESH_OPAQUE_VERTS | ExternalLumpHeader(offset=2121576, length=5328, version=0, fourCC=0, filename='mp_zone_18.bsp.007c.bsp_lump', filesize=725472)
-SHADOW_MESH_ALPHA_VERTS | ExternalLumpHeader(offset=2126904, length=5268, version=0, fourCC=0, filename='mp_zone_18.bsp.007d.bsp_lump', filesize=5020)
-SHADOW_MESH_INDICES | ExternalLumpHeader(offset=2132172, length=541184, version=0, fourCC=0, filename='mp_zone_18.bsp.007e.bsp_lump', filesize=471474)
-SHADOW_MESH_MESHES | ExternalLumpHeader(offset=2673356, length=67700, version=0, fourCC=0, filename='mp_zone_18.bsp.007f.bsp_lump', filesize=156)
-ENTITIES_env | ENTITIES01
-ENTITIES_fx | ENTITIES01
-ENTITIES_script | ENTITIES01
-ENTITIES_snd | ENTITIES01
-ENTITIES_spawn | ENTITIES01
+| Lump | External | Offset | Size | Version | FourCC |
+| :--- | :------- | :----- | :--- | :------ | :----- |
+ENTITIES | :heavy_check_mark: | 5157164 | 228489 | 0 | 0 |
+PLANES | :heavy_check_mark: | 21600 | 96288 | 1 | 0 |
+TEXDATA | :heavy_check_mark: | 2064 | 9324 | 1 | 0 |
+VERTICES | :heavy_check_mark: | 16822384 | 2890968 | 0 | 0 |
+MODELS | :heavy_check_mark: | 2072744 | 1248 | 0 | 0 |
+ENTITY_PARTITIONS | :heavy_check_mark: | 5385656 | 28 | 0 | 0 |
+PHYS_COLLIDE | :heavy_check_mark: | 5385684 | 3747272 | 0 | 0 |
+VERTEX_NORMALS | :heavy_check_mark: | 64465016 | 6350028 | 0 | 0 |
+GAME_LUMP | :heavy_check_mark: | 73830588 | 2124328 | 0 | 0 |
+LEAF_WATERDATA | :x: | 73768172 | 0 | 1 | 0 |
+PAKFILE | :heavy_check_mark: | 75954916 | 865136 | 0 | 0 |
+CUBEMAPS | :heavy_check_mark: | 73768172 | 16 | 0 | 0 |
+TEXDATA_STRING_DATA | :heavy_check_mark: | 11388 | 9174 | 0 | 0 |
+TEXDATA_STRING_TABLE | :heavy_check_mark: | 20564 | 1036 | 0 | 0 |
+WORLDLIGHTS | :heavy_check_mark: | 73768188 | 62400 | 1 | 0 |
+PHYS_LEVEL | :x: | 9132956 | 0 | 16 | 0 |
+TRICOLL_TRIS | :heavy_check_mark: | 9132956 | 1167800 | 2 | 0 |
+TRICOLL_NODES | :heavy_check_mark: | 10300756 | 3115584 | 1 | 0 |
+TRICOLL_HEADERS | :heavy_check_mark: | 13416340 | 171732 | 1 | 0 |
+PHYSTRIS | :heavy_check_mark: | 15358452 | 491732 | 0 | 0 |
+VERTS_UNLIT | :heavy_check_mark: | 19713352 | 65700 | 0 | 0 |
+VERTS_LIT_FLAT | :x: | 19779052 | 0 | 1 | 0 |
+VERTS_LIT_BUMP | :heavy_check_mark: | 19779052 | 15684460 | 1 | 0 |
+VERTS_UNLIT_TS | :x: | 35463512 | 0 | 0 | 0 |
+VERTS_RESERVED_4 | :x: | 35463512 | 0 | 0 | 0 |
+MESH_INDICES | :heavy_check_mark: | 35463512 | 1925448 | 0 | 0 |
+MESHES | :heavy_check_mark: | 37388960 | 154672 | 0 | 0 |
+MESH_BOUNDS | :heavy_check_mark: | 37543632 | 176768 | 0 | 0 |
+MATERIAL_SORT | :heavy_check_mark: | 37720400 | 5904 | 0 | 0 |
+LIGHTMAP_HEADERS | :heavy_check_mark: | 37726304 | 24 | 1 | 0 |
+LIGHTMAP_DATA_DXT5 | :x: | 55552120 | 0 | 0 | 0 |
+CM_GRID | :heavy_check_mark: | 15850184 | 28 | 0 | 0 |
+CM_GRIDCELLS | :heavy_check_mark: | 15850296 | 46412 | 0 | 0 |
+CM_GEO_SETS | :heavy_check_mark: | 16462132 | 282712 | 0 | 0 |
+CM_GEO_SET_BOUNDS | :heavy_check_mark: | 15896708 | 565424 | 0 | 0 |
+CM_PRIMS | :heavy_check_mark: | 16806876 | 15508 | 0 | 0 |
+CM_PRIM_BOUNDS | :heavy_check_mark: | 16744844 | 62032 | 0 | 0 |
+CM_UNIQUE_CONTENTS | :heavy_check_mark: | 15850212 | 84 | 0 | 0 |
+CM_BRUSHES | :heavy_check_mark: | 117888 | 221504 | 0 | 0 |
+CM_BRUSH_SIDE_PLANE_OFFSETS | :heavy_check_mark: | 339392 | 17848 | 0 | 0 |
+CM_BRUSH_SIDE_PROPS | :heavy_check_mark: | 357240 | 100912 | 0 | 0 |
+CM_BRUSH_TEX_VECS | :heavy_check_mark: | 458152 | 1614592 | 0 | 0 |
+TRICOLL_BEVEL_STARTS | :heavy_check_mark: | 13588072 | 583900 | 0 | 0 |
+TRICOLL_BEVEL_INDICES | :heavy_check_mark: | 14171972 | 1186480 | 0 | 0 |
+LIGHTMAP_DATA_SKY | :heavy_check_mark: | 37726328 | 17825792 | 0 | 0 |
+CSM_AABB_NODES | :heavy_check_mark: | 5026408 | 118688 | 0 | 0 |
+CSM_OBJ_REFS | :heavy_check_mark: | 5145096 | 12066 | 0 | 0 |
+LIGHTPROBES | :heavy_check_mark: | 71745548 | 1924704 | 0 | 0 |
+STATIC_PROP_LIGHTPROBE_INDEX | :heavy_check_mark: | 73670252 | 97920 | 0 | 0 |
+LIGHTPROBE_TREE | :heavy_check_mark: | 70815044 | 190504 | 0 | 0 |
+LIGHTPROBE_REFS | :heavy_check_mark: | 71005548 | 740000 | 0 | 0 |
+LIGHTMAP_DATA_REAL_TIME_LIGHTS | :heavy_check_mark: | 55552120 | 8912896 | 0 | 0 |
+CELL_BSP_NODES | :heavy_check_mark: | 2073992 | 1224 | 0 | 0 |
+CELLS | :heavy_check_mark: | 2075216 | 416 | 0 | 0 |
+PORTALS | :heavy_check_mark: | 2075632 | 6516 | 0 | 0 |
+PORTAL_VERTS | :heavy_check_mark: | 2082148 | 6756 | 0 | 0 |
+PORTAL_EDGES | :heavy_check_mark: | 2088904 | 1568 | 0 | 0 |
+PORTAL_VERT_EDGES | :heavy_check_mark: | 2090472 | 9008 | 0 | 0 |
+PORTAL_VERT_REFS | :heavy_check_mark: | 2099480 | 2488 | 0 | 0 |
+PORTAL_EDGE_REFS | :heavy_check_mark: | 2101968 | 2488 | 0 | 0 |
+PORTAL_EDGE_ISECT_EDGE | :heavy_check_mark: | 2104456 | 6992 | 0 | 0 |
+PORTAL_EDGE_ISECT_AT_VERT | :heavy_check_mark: | 2111448 | 6992 | 0 | 0 |
+PORTAL_EDGE_ISECT_HEADER | :heavy_check_mark: | 2118440 | 3136 | 0 | 0 |
+OCCLUSION_MESH_VERTS | :heavy_check_mark: | 2121576 | 5328 | 0 | 0 |
+OCCLUSION_MESH_INDICES | :heavy_check_mark: | 2126904 | 5268 | 0 | 0 |
+CELL_AABB_NODES | :heavy_check_mark: | 2132172 | 541184 | 0 | 0 |
+OBJ_REFS | :heavy_check_mark: | 2673356 | 67700 | 0 | 0 |
+OBJ_REF_BOUNDS | :heavy_check_mark: | 2741056 | 1083200 | 0 | 0 |
+LEVEL_INFO | :heavy_check_mark: | 3824256 | 28 | 0 | 0 |
+SHADOW_MESH_OPAQUE_VERTS | :heavy_check_mark: | 3824284 | 725472 | 0 | 0 |
+SHADOW_MESH_ALPHA_VERTS | :heavy_check_mark: | 4549756 | 5020 | 0 | 0 |
+SHADOW_MESH_INDICES | :heavy_check_mark: | 4554776 | 471474 | 0 | 0 |
+SHADOW_MESH_MESHES | :heavy_check_mark: | 5026252 | 156 | 0 | 0 |
 </details>
+
