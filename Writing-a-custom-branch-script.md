@@ -95,13 +95,13 @@ SPECIAL_LUMP_CLASSES = {"ENTITIES": shared.Entities,
                         "PAKFILE": shared.PakFile}
 ```
 
-If you compare [`bsp_tool/branches/valve/orange_box.py`](https://github.com/snake-biscuits/bsp_tool/blob/master/bsp_tool/branches/valve/orange_box.py) you'll see I've left a lot out here, but even this basic batch script is enough to load some of a bsp  
+If you compare [`bsp_tool/branches/valve/orange_box.py`](https://github.com/snake-biscuits/bsp_tool/blob/master/bsp_tool/branches/valve/orange_box.py) you'll see I've left a lot out here, but this basic batch script is a great start for translating any .bsp variant  
 
 At the top we have the bsp format version, mostly as a note  
 Next comes the `LUMP` enums, these list each lump in the order they appear in the bsp header  
 
 > If you don't list a lump it won't be imported  
-> List `UNKNOWN_23` & `UNUNSED_63` in LUMP to save their contents as `RAW_LUMPNAME` (unless they're empty)
+> Listing `UNKNOWN_23` & `UNUNSED_63` in LUMP will save their contents as `RAW_LUMPNAME` (unless they're empty)
 
 Attached to this we have `lump_header_address`, this connects each LUMP entry to the offset .bsp where it's header begins
 Then comes the lump classes, these translate most lumps into python objects (more on them later)  
