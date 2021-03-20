@@ -61,7 +61,7 @@ Now that we know a branch script is needed to load a specific .bsp variant, why 
 Well, bsp_tool doesn't cover a lot of formats, and those it does aren't mapped completely either!  
 
 But with branch scripts you can develop a rough map of a particular format while copying definitions from other scripts  
-[`valve/vindictus.py`](https://github.com/snake-biscuits/bsp_tool/blob/master/bsp_tool/branches/valve/vindictus.py) for example, imports `valve.orange_box` and copies most of the format  
+[`nexon/vindictus.py`](https://github.com/snake-biscuits/bsp_tool/blob/master/bsp_tool/branches/nexon/vindictus.py) for example, imports `valve.orange_box` and copies most of the format  
 This saves a lot of code!  Especially since they only differ on the format of a handful of lumps and share a .bsp version
 
 
