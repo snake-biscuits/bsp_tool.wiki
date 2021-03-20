@@ -6,7 +6,7 @@ To narrow down the exact format of a bsp file `load_bsp` looks at some key infor
 
 ### Developer variants
 First, `load_bsp` tries to determine the developer behind the chosen .bsp  
-If the file extension is `.d3dbsp`, it's a Call of Duty 2 or later `D3DBsp`  
+If the file extension is `.d3dbsp`, it's a Call of Duty 2 or 4 `D3DBsp`  
 Other bsps use the `.bsp` extension (Call of Duty 1 included)  
 The developer is identified from the "file-magic", the first four bytes of any .bsp are:
   - `b"IBSP"` for `IdTechBsp`   Id Software 
