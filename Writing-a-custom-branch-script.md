@@ -195,7 +195,3 @@ methods = [areaportals_of_area]
 
 These methods are attached when the `Bsp` is initialised
 The only requirements for these functions is that the first argument be `bsp`, since as a method the `Bsp` will pass itself to the function
-
-## Closing notes
-Uh, yeah, that's how you make your own branch script to interpret a `.bsp` file with python  
-If there's any changes I can make to explain this clearer (I'm sure there are), let me know **what** and I'll revisit this guide for you
