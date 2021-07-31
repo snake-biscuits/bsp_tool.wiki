@@ -123,14 +123,14 @@ Light documentation for each attribute is also given here by the comments
 Note the type hints for the lightmap are commented out, but still present  
 Python doesn't allow for writing type hints that point into an object, only top level hints  
 
-#### __slots__
+#### `__slots__`
 `base.Struct` uses `__slots__` to define top level attributes  
 A more basic `base.Struct` subclass could use `__slots__` like the `_mapping` attribute of a `base.MappedArray`
 
-#### _format
+#### `_format`
 As with `base.MappedArray`, the `_format` attribute holds a format string for the Python `struct` module
 
-#### _arrays
+#### `_arrays`
 The `_arrays` attribute is what really separates a `Struct` from a `MappedArray`  
 
 When a new `base.Struct` is created, a tuple is assembled from `_format`, and is sorted out into `__slots__`
