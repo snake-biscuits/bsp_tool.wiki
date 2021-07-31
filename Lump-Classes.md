@@ -35,8 +35,8 @@ The most basic Lump Class maps a single C object to a python object
 class UnsignedShorts(int):
     _format = "H"
 ```
-`bsp_tool.branches.shared` holds a few helpful BasicLumpClasses
-These are listed in `branch_script.BASIC_LUMP_CLASSES`
+`bsp_tool.branches.shared` holds a few helpful BasicLumpClasses  
+When a `Bsp` is created, it will look for BasicLumpClasses in `branch_script.BASIC_LUMP_CLASSES`
 ```python
 # paraphrased from branches.id_software.quake
 from . import shared
@@ -160,6 +160,11 @@ By mapping "index" to `None`, `base.MappedArray.__init__` acts as if `lightmap.i
 and hands it a single value from the tuple  
 
 This fourth way of mapping allows for creating mappings where an attribute like `lightmap.index` as exist on the same layer as more complex mappings  
+
+
+## Special LumpClasses (TODO)
+
+### GameLumps (TODO)
 
 
 ## Closing Notes
