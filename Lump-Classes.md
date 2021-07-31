@@ -5,13 +5,13 @@ They adapt between raw_bytes & python objects
 `bsp_tool` uses the built-in [struct](https://docs.python.org/3/library/struct.html) module to read bytes  
 every LumpClass has a `_format` attribute, defining a format string for `struct.unpack`  
 
-`struct` uses the following selection of characters (and others) to identify a c struct  
-numbers can be placed before any char to act as a count of a given type  
-e.g. `struct.unpack("12s", b"Hello World\0") -> ("Hello World",)`  
+The `struct` module uses the following strings to identify c struct formats  
+A count can be placed before any character in sequence  
+e.g. `struct.unpack("2c16s", b"\x01\x02Hello World\0\0\0\0\0") -> (1, 2, "Hello World")`  
 
 | char | C type | python type | size |
 | :--: | :----- | :----------- | :--: |
-| c | char | `List[bytes]  [b"\x00", b"\x01"]` | 1 |
+| c | char | `int` | 1 |
 | b | signed char | `int` | 1 |
 | B | unsigned char | `int` | 1 |
 | ? | _Bool | `bool` | 1 |
@@ -26,18 +26,47 @@ e.g. `struct.unpack("12s", b"Hello World\0") -> ("Hello World",)`
 | e | float16 / half float | `float` | 2 |
 | f | float | `float` | 4 |
 | d | double | `float` | 8 |
-| s | char[] | `bytes  b"\x00\x01"` | 1 |
+| s | char[] | `bytes  b"\x01\x02\x03ABC"` | 1 |
 
-## Examples
+
+## Basic LumpCLasses
 The most basic Lump Class maps a single C object to a python object  
 ```python
-class Index(int):
-    """C short int -> Python int"""
-    _format = "H"  # unsigned short
+class UnsignedShorts(int):
+    _format = "H"
 ```
-These map the only entry in the tuple `struct.unpack` returns to the classes base type (in this case: `int`).  
+`bsp_tool.branches.shared` holds a few helpful BasicLumpClasses
+These are listed in `branch_script.BASIC_LUMP_CLASSES`
+```python
+# paraphrased from branches.id_software.quake
+from . import shared
 
-The next simplest Lump Class are `bsp_tool.branches.base.MappedArray` subclasses:
+class Edge(list):  # LUMP 12
+    _format = "2H"  # List[int]
+
+BASIC_LUMP_CLASSES = {"EDGES": Edge, "SURFEDGES": shared.Shorts}
+```
+
+> IdTechBsp & D3DBsp (Infinity Ward) do not have lump versions
+
+For ValveBsp / RespawnBsp:
+```python
+# branches.valve.orange_box
+from . import shared
+
+# {"LUMP_NAME": {version: LumpClass}}
+BASIC_LUMP_CLASSES = {"DISPLACEMENT_TRIS":         {0: shared.UnsignedShorts},
+                      "LEAF_FACES":                {0: shared.UnsignedShorts},
+                      "SURFEDGES":                 {0: shared.Ints},
+                      "TEXTURE_DATA_STRING_TABLE": {0: shared.UnsignedShorts}}
+```
+
+
+## LumpClasses
+Most lump classes are more complex than this, and are made up of multiple structs of the same type  
+These are mapped with subclasses of either `base.MappedArray` or `base.Struct`
+
+### MappedArray
 ```python
 # bsp_tool/branches/developer/branch_script.py
 from .. import base
@@ -53,72 +82,90 @@ class Vertex(base.MappedArray):
 `MappedArray` takes the tuple from `struct.unpack(MappedArray._format, raw_lump_bytes)` and maps each entry to a name in `_mapping`
 it also has a method named `.flat()`, which returns it's contents to `tuple` form for writing  
 
-The `base.Struct` class is similar, but more advanced:  
+### Struct  
+Here is the most complex `base.Struct` LumpClass in bsp_tool:
 ```python
 # bsp_tool/branches/id_software/quake3.py
 from .. import base
 
 class Face(base.Struct):  # LUMP 13
-    texture: int  # index into Texture lump
-    effect: int  # index into Effect lump; -1 for no effect
-    type: int  # polygon, patch, mesh, billboard (env_sprite)
-    first_vertex: int  # index into Vertex lump
-    num_vertices: int  # number of Vertices after first_vertex in this face
-    first_mesh_vertex: int  # index into MeshVertex lump
-    num_mesh_vertices: int  # number of MeshVertices after first_mesh_vertex in this face
-    # lightmap.index: int  # which of the 3 lightmap textures to use
-    # lightmap.top_left: List[int]  # approximate top-left corner of visible lightmap segment
-    # lightmap.size: List[int]  # size of visible lightmap segment
-    # lightmap.origin: List[float]  # world space lightmap origin
+    texture: int                          # index into Texture lump
+    effect: int                           # index into Effect lump; -1 for no effect
+    type: int                             # polygon, patch, mesh, billboard (env_sprite)
+    first_vertex: int                     # index into Vertex lump
+    num_vertices: int                     # number of Vertices after first_vertex in this face
+    first_mesh_vertex: int                # index into MeshVertex lump
+    num_mesh_vertices: int                # number of MeshVertices after first_mesh_vertex in this face
+    # lightmap.index: int                 # which lightmap texture to use
+    # lightmap.top_left: List[int]        # approximate top-left corner of visible lightmap segment
+    # lightmap.size: List[int]            # size of visible lightmap segment
+    # lightmap.origin: List[float]        # world space lightmap origin
     # lightmap.vector: List[List[float]]  # lightmap texture projection vectors
-    normal: List[float]
-    size: List[float]  # texture patch dimensions
+    normal: List[float]                   # surface normal
+    size: List[float]                     # texture patch dimensions
+
     __slots__ = ["texture", "effect", "type", "first_vertex", "num_vertices",
                  "first_mesh_vertex", "num_mesh_vertices", "lightmap", "normal", "size"]
+
     _format = "12i12f2i"
+
     _arrays = {"lightmap": {"index": None, "top_left": [*"xy"], "size": ["width", "height"],
                             "origin": [*"xyz"], "vector": {"s": [*"xyz"], "t": [*"xyz"]}},
                "normal": [*"xyz"], "size": ["width", "height"]}
 ```
-As you can see, this definition is far more complex  
-`base.Struct` uses `__slots__` to define top level  attributes  
-A more basic `base.Struct` subclass could use `__slots__` like the `_mapping` attribute of a `base.MappedArray`
-New here is the `_arrays` attribute.  This attribute maps attributes named in `__slots__` to `base.MappedArray` children
+As you can see, this definition is far more complex, so let's break it down
 
-Let's take a closer look at the `"lightmap"` attribute in `_arrays`:  
+#### Type Hints  
+At the top, we have a block of type hints  
+These are entirely optional, but make it much easier to decipher the `_format` string  
+Light documentation for each attribute is also given here by the comments  
+
+Note the type hints for the lightmap are commented out, but still present  
+Python doesn't allow for writing type hints that point into an object, only top level hints  
+
+#### __slots__
+`base.Struct` uses `__slots__` to define top level attributes  
+A more basic `base.Struct` subclass could use `__slots__` like the `_mapping` attribute of a `base.MappedArray`
+
+#### _format
+As with `base.MappedArray`, the `_format` attribute holds a format string for the Python `struct` module
+
+#### _arrays
+The `_arrays` attribute is what really separates a `Struct` from a `MappedArray`  
+
+When a new `base.Struct` is created, a tuple is assembled from `_format`, and is sorted out into `__slots__`
+if an attribute in `__slots__` has a corresponding entry in `_arrays`, a `MappedArray` is created from the "sub-mapping"
+
+Sub-mappings come in four varieties:
+ 1. Integer  
+    `{"attr": 2}` gives 2 entries from the tuple to attr as a list
+ 2. List
+    `{"attr": [*"xy"]}` or `{"attr": ["x", "y"]}` creates `attr.x` & `attr.y`
+ 3. Dict
+    `{"attr": {"a": 2, "b": 2}}` goes a layer deeper, creating another mapping inside itself
+
+To explain the fourth kind of sub-mapping, let's take a closer look at `quake3.Face._arrays["lightmap"]`:  
 ```python
-{
- "lightmap": {"index": None,
-              "top_left": [*"xy"],
-              "size": ["width", "height"],
-              "origin": [*"xyz"],
-              "vector": {"s": [*"xyz"], "t": [*"xyz"]}
-              }
-}
+"lightmap": {"index": None,                             # int                # which lightmap texture to use
+             "top_left": [*"xy"],                       # List[int]          # approximate top-left corner of visible lightmap segment
+             "size": ["width", "height"],               # List[int]          # size of visible lightmap segment
+             "origin": [*"xyz"],                        # List[float]        # world space lightmap origin
+             "vector": {"s": [*"xyz"], "t": [*"xyz"]}}  # List[List[float]]  # lightmap texture projection vectors
 ```
 
-> `lightmap.index: int  # which of the 3 lightmap textures to use`  
+`"index": None`  
+Since `_arrays["lightmap"]` is a dict, there is no way with the 3 kinds of mapping to give only one value to `lightmap.index`  
+(`"index": 1` would create a list, so the value would end up stored at `lightmap.index[0]`, which isn't intuitive)  
+By mapping "index" to `None`, `base.MappedArray.__init__` acts as if `lightmap.index` has no deeper mapping,  
+and hands it a single value from the tuple  
 
-First, the most obscure edge case.  Since lightmap has multiple entries with their own complex mappings, it uses a dict mapping.
-However `Face.lightmap.index` has not children, being an integer, so `{"index": None}` tells `MappedArray.__init__()` to only collect one value and assign it to `Face.lightmap.index`, rather than creating another `MappedArray`
+This fourth way of mapping allows for creating mappings where an attribute like `lightmap.index` as exist on the same layer as more complex mappings  
 
-> `lightmap.top_left: List[int]  # approximate top-left corner of visible lightmap segment`  
-> `lightmap.size: List[int]  # size of visible lightmap segment`  
-> `lightmap.origin: List[float]  # world space lightmap origin`  
 
-`top_left`, `size` & `origin` are fairly simple `MappedArray` subclasses, mapping a series of ints / floats to names
+## Closing Notes
+While these mappings can be very complex, we hope you can see how useful the systems behind them are  
+These base classes are designed to keep the amount of code needed to define a LumpClass to a minimum  
+(a C implementation would easily take up as much space as the type hints!)
 
-```python
-top_left -> top_left.x, top_left.y
-size -> size.width, size.height
-origin -> origin.x, origin.y, origin.z
-``` 
-> `lightmap.vector: List[List[float]]  # lightmap texture projection vectors`  
-
-And finally, `Face.lightmap.vector` has another dictionary, indicating many nested `MappedArray`  
-Creating `Face.lightmap.vector.s` & `Face.lightmap.vector.t`, each mapping 3 floats to `*"xyz"`  
-
-It's worth noting that since type hints can't be directly given for nested attributes, these hints are given as comments  
-
-These base classes are designed to keeping the amount of code needed to define a well abstracted object to a minimum
-If you think you have a more elegant solution / improvement, be sure to open an issue or pull request.
+However, these LumpClasses also serve as documentation!
+If you believe you have a new solution to mapping LumpClasses that is more intuitive, don't hestitate to point it out in a GitHub Issue!
