@@ -1,13 +1,17 @@
-Lump Classes are defined in branch scripts.  
-They adapt between raw_bytes & python objects
+> This page mostly exists to explain `branches/base.py`  
+> As well as the tools it lays out as the foundation of branch scripts
 
-## Struct
-`bsp_tool` uses the built-in [struct](https://docs.python.org/3/library/struct.html) module to read bytes  
-every LumpClass has a `_format` attribute, defining a format string for `struct.unpack`  
+# Basic Definition
+Lump Classes are translators between the bytes of raw lumps & python objects  
+The LumpClasses for a given engine branch are laid out in a branch script, where they are assigned their lumps
 
-The `struct` module uses the following strings to identify c struct formats  
-A count can be placed before any character in sequence  
-e.g. `struct.unpack("2c16s", b"\x01\x02Hello World\0\0\0\0\0") -> (1, 2, "Hello World")`  
+## python `struct` module
+`bsp_tool` uses the built-in [struct](https://docs.python.org/3/library/struct.html) module at it's core  
+every LumpClass has a `_format` attribute which directly defines a format string for `struct.unpack`  
+
+The `struct` module uses the following strings to identify C structs (very abstractly)  
+A count can be placed before any character in sequence to communicate that it occurs multiple times  
+e.g. `struct.unpack("2c16s", b"\x01\x02Hello World\0\0\0\0\0") ~> (1, 2, b"Hello World")`  
 
 | char | C type | python type | size |
 | :--: | :----- | :----------- | :--: |
@@ -29,7 +33,7 @@ e.g. `struct.unpack("2c16s", b"\x01\x02Hello World\0\0\0\0\0") -> (1, 2, "Hello 
 | s | char[] | `bytes  b"\x01\x02\x03ABC"` | 1 |
 
 
-## Basic LumpCLasses
+## Basic LumpClasses
 The most basic Lump Class maps a single C object to a python object  
 ```python
 class UnsignedShorts(int):
@@ -161,10 +165,55 @@ and hands it a single value from the tuple
 
 This fourth way of mapping allows for creating mappings where an attribute like `lightmap.index` as exist on the same layer as more complex mappings  
 
+### Additional Features
+ * MappedArrays can be initialised with any `_mapping` & `_format`, without defining a subclass
+   - e.g. `MappedArray(0, [1, 2], 3.456, _mapping={"a": None, "b": 2, "c": None], _format="i2Hf")`
+ * Both MappedArray & Struct can be initialised in 3 ways
+   - standard __init__ `SomeStruct(0, [1, 2], 3.456)` `Vertex(z=1)`
+   - `.from_bytes(_bytes)` uses `struct.unpack(_bytes, self._format)` to initialise from binary
+   - `.from_tuple(_tuple)` takes a tuple like `struct.iter_unpack(RAW_LUMP, self._format)` might generate
+     * NOTE: this is more complicated than `Struct(*_tuple)`, as `__init__`'s args reflect the top-level of the mapping
+     * `Vertex(*_tuple)` would work, as it's essentially flat (any MappedArray where `_mapping` is a list is the same)'
+  * `.from_bytes(...)` & `.from_tuple(...)` have inverses in `.as_bytes()` & `.flat()`
+  * PLANNED: `.as_cpp()` class methods for easier converting to C++ struct definitions (easier to read, though long)
+
 
 ## Special LumpClasses (TODO)
+SpecialLumpClasses take all of the bytes in a lump and converts them into an object that abstracts the lump into something more approachable.  
+They should only be used in cases where the lump is too complex for BASIC_LUMP_CLASSES or a LumpClass to translate to a python object.  
+
+All SpecialLumpClasses should have a `to_bytes` method to recreate themselves in bytes for saving changes
+Most current SpecialLumpClasses don't have nice __init__ methods, separate from `.from_bytes` methods  
+This means importing is the priority, over creating a new SpecialLump object  
+However future versions should move towards allowing users to populate their own lumps
+
+> NOTE: SpecialLumpClasses do not have `_format` attrs, due to their complexity  
+> Instead, most use the built-in `io` module to treat their bytes as a file, and seek around to internal offsets
 
 ### GameLumps (TODO)
+GameLumps originated with Source, but carries on to many of it's "children"  
+The Titanfall Engine is one of the more widely known children of Source (though the apple fell far from the tree, closer to CoD)  
+
+GameLumps contain smaller sub-lumps, making them a sort of .bsp within a .bsp  
+Some major classes handle the GameLump structure, so lumps within the GameLump can be mapped somewhat directly  
+All sub-lumps encountered so far have been SpecialLumpClasses, so if you're mapping a sub-lump, make sure you use a SpecialLumpClass
+
+The most common sub-lump is `sprp` (all game lumps have 4 character names)
+`sprp` holds static props, often in a series of sub-lumps
+```c++
+// psuedocode: Source Engine SPRP
+struct SPRP {
+    int    num_model_names;
+    char   model_names[128][num_model_names];
+    int    num_leaves;
+    short  leaves[num_leaves];
+    int    num_props;
+    // then one of the following, based on the version in the GameLump header for 'sprp':
+    StaticPropv4  props[num_props];
+    StaticPropv5  props[num_props];
+    StaticPropv6  props[num_props];
+};
+```
 
 
 ## Closing Notes
