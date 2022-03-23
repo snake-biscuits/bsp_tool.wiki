@@ -36,11 +36,6 @@ Loading pl_upward.bsp (VBSP version 20)...
 Loaded  pl_upward.bsp
 <ValveBsp pl_upward.bsp at 0x000001FB329F7640>
 
->>> bsp_tool.load_bsp("tests/maps/test_bigbox.bsp", branch="Quake3")
-Loading test_bigbox.bsp (IBSP version 46)...
-Loaded  test_bigbox.bsp
-<IdTechBsp test_bigbox.bsp at 0x000001FB329F78E0>
-
 >>> bsp_tool.load_bsp("tests/maps/test2.bsp")
 Loading test2.bsp (VBSP version 20)...
 Loaded  test2.bsp
@@ -80,9 +75,12 @@ class LUMP(enum.Enum):
     AREAS = 20
     PAKFILE = 40
 
-lump_header_address = {LUMP_ID: (8 + i * 16) for i, LUMP_ID in enumerate(LUMP)}
 
-# classes for each lump, in alphabetical order: [1 / 64] + shared.Entities & PakFile
+class LumpHeader(base.MappedArray):
+    _mapping = [“offset”, “length”, “version”, “fourCC”]
+    _format = “4I”
+
+# classes for each lump, in alphabetical order:
 class Area(base.Struct):  # LUMP 20
     num_area_portals: int   # number of AreaPortals after first_area_portal in this Area
     first_area_portal: int  # index of first AreaPortal
