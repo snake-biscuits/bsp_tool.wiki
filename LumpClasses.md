@@ -2,10 +2,13 @@
 > As well as the tools it lays out as the foundation of branch scripts
 
 # Basic Definition
+
 Lump Classes are translators between the bytes of raw lumps & python objects  
 The LumpClasses for a given engine branch are laid out in a branch script, where they are assigned their lumps
 
+
 ## python `struct` module
+
 `bsp_tool` uses the built-in [struct](https://docs.python.org/3/library/struct.html) module at it's core  
 every LumpClass has a `_format` attribute which directly defines a format string for `struct.unpack`  
 
@@ -33,7 +36,9 @@ e.g. `struct.unpack("2c16s", b"\x01\x02Hello World\0\0\0\0\0") ~> (1, 2, b"Hello
 | s | char[] | `bytes  b"\x01\x02\x03ABC"` | 1 |
 
 
+
 ## Basic LumpClasses
+
 The most basic Lump Class maps a single C object to a python object  
 ```python
 class UnsignedShorts(int):
@@ -42,16 +47,13 @@ class UnsignedShorts(int):
 `bsp_tool.branches.shared` holds a few helpful BasicLumpClasses  
 When a `Bsp` is created, it will look for BasicLumpClasses in `branch_script.BASIC_LUMP_CLASSES`
 ```python
-# paraphrased from branches.id_software.quake
-from . import shared
+class Shorts(int):
+    _format = "h"
 
-class Edge(list):  # LUMP 12
-    _format = "2H"  # List[int]
-
-BASIC_LUMP_CLASSES = {"EDGES": Edge, "SURFEDGES": shared.Shorts}
+# {"LUMP_NAME": LumpClass}
+# quake based .bsp DO NOT have versioned lumps
+BASIC_LUMP_CLASSES = {"SURFEDGES": Shorts}
 ```
-
-> IdTechBsp & D3DBsp (Infinity Ward) do not have lump versions
 
 For ValveBsp / RespawnBsp:
 ```python
@@ -59,6 +61,7 @@ For ValveBsp / RespawnBsp:
 from . import shared
 
 # {"LUMP_NAME": {version: LumpClass}}
+# source based .bsp DO have versioned lumps
 BASIC_LUMP_CLASSES = {"DISPLACEMENT_TRIS":         {0: shared.UnsignedShorts},
                       "LEAF_FACES":                {0: shared.UnsignedShorts},
                       "SURFEDGES":                 {0: shared.Ints},
@@ -66,11 +69,32 @@ BASIC_LUMP_CLASSES = {"DISPLACEMENT_TRIS":         {0: shared.UnsignedShorts},
 ```
 
 
+
 ## LumpClasses
-Most lump classes are more complex than this, and are made up of multiple structs of the same type  
-These are mapped with subclasses of either `base.MappedArray` or `base.Struct`
+
+Most lump classes are more complex than this, and are made up of multiple types  
+These are commonly mapped with subclasses of either `base.MappedArray` or `base.Struct`  
+
+However LumpClasses can use any baseclass, but `bsp_tool` expects a few methods
+
+```python
+# taken from branches.id_software.quake
+class Edge(list):  # LUMP 12
+    _format = "2H"  # List[int]
+
+    def flat(self) -> List[int]:
+        """return contents as a iterable for `struct.pack(self._format, *self.flat())`"""
+        return self
+
+    @classmethod
+    def from_tuple(cls, _tuple) -> List[int]:
+        """alternate __init__; takes `_tuple` from `struct.iter_unpack(self._format, lump_bytes)`"""
+        return cls(_tuple)
+```
+
 
 ### MappedArray
+
 ```python
 # bsp_tool/branches/developer/branch_script.py
 from .. import base
@@ -119,7 +143,9 @@ class Face(base.Struct):  # LUMP 13
 ```
 As you can see, this definition is far more complex, so let's break it down
 
+
 #### Type Hints  
+
 At the top, we have a block of type hints  
 These are entirely optional, but make it much easier to decipher the `_format` string  
 Light documentation for each attribute is also given here by the comments  
@@ -127,14 +153,20 @@ Light documentation for each attribute is also given here by the comments
 Note the type hints for the lightmap are commented out, but still present  
 Python doesn't allow for writing type hints that point into an object, only top level hints  
 
+
 #### `__slots__`
+
 `base.Struct` uses `__slots__` to define top level attributes  
 A more basic `base.Struct` subclass could use `__slots__` like the `_mapping` attribute of a `base.MappedArray`
 
+
 #### `_format`
+
 As with `base.MappedArray`, the `_format` attribute holds a format string for the Python `struct` module
 
+
 #### `_arrays`
+
 The `_arrays` attribute is what really separates a `Struct` from a `MappedArray`  
 
 When a new `base.Struct` is created, a tuple is assembled from `_format`, and is sorted out into `__slots__`
@@ -165,7 +197,10 @@ and hands it a single value from the tuple
 
 This fourth way of mapping allows for creating mappings where an attribute like `lightmap.index` as exist on the same layer as more complex mappings  
 
+
+
 ### Additional Features
+
  * MappedArrays can be initialised with any `_mapping` & `_format`, without defining a subclass
    - e.g. `MappedArray(0, [1, 2], 3.456, _mapping={"a": None, "b": 2, "c": None], _format="i2Hf")`
  * Both MappedArray & Struct can be initialised in 3 ways
@@ -178,7 +213,9 @@ This fourth way of mapping allows for creating mappings where an attribute like 
   * PLANNED: `.as_cpp()` class methods for easier converting to C++ struct definitions (easier to read, though long)
 
 
+
 ## Special LumpClasses (TODO)
+
 SpecialLumpClasses take all of the bytes in a lump and converts them into an object that abstracts the lump into something more approachable.  
 They should only be used in cases where the lump is too complex for BASIC_LUMP_CLASSES or a LumpClass to translate to a python object.  
 
@@ -190,7 +227,10 @@ However future versions should move towards allowing users to populate their own
 > NOTE: SpecialLumpClasses do not have `_format` attrs, due to their complexity  
 > Instead, most use the built-in `io` module to treat their bytes as a file, and seek around to internal offsets
 
+
+
 ### GameLumps (TODO)
+
 GameLumps originated with Source, but carries on to many of it's "children"  
 The Titanfall Engine is one of the more widely known children of Source (though the apple fell far from the tree, closer to CoD)  
 
@@ -216,7 +256,9 @@ struct SPRP {
 ```
 
 
+
 ## Closing Notes
+
 While these mappings can be very complex, we hope you can see how useful the systems behind them are  
 These base classes are designed to keep the amount of code needed to define a LumpClass to a minimum  
 (a C implementation would easily take up as much space as the type hints!)
