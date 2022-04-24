@@ -189,20 +189,21 @@ To explain the fourth kind of sub-mapping, let's take a closer look at `quake3.F
              "vector": {"s": [*"xyz"], "t": [*"xyz"]}}  # List[List[float]]  # lightmap texture projection vectors
 ```
 
-`"index": None`  
+ 4. `"index": None`  
 Since `_arrays["lightmap"]` is a dict, there is no way with the 3 kinds of mapping to give only one value to `lightmap.index`  
 (`"index": 1` would create a list, so the value would end up stored at `lightmap.index[0]`, which isn't intuitive)  
 By mapping "index" to `None`, `base.MappedArray.__init__` acts as if `lightmap.index` has no deeper mapping,  
 and hands it a single value from the tuple  
 
-This fourth way of mapping allows for creating mappings where an attribute like `lightmap.index` as exist on the same layer as more complex mappings  
+This fourth way of mapping allows for creating mappings where an attribute like `lightmap.index` can exist on the same layer as more complex mappings  
 
 
 
 ### Additional Features
 
  * MappedArrays can be initialised with any `_mapping` & `_format`, without defining a subclass
-   - e.g. `MappedArray(0, [1, 2], 3.456, _mapping={"a": None, "b": 2, "c": None], _format="i2Hf")`
+   - e.g. `MappedArray(0, [1, 2], 3.456, _mapping={"a": None, "b": 2, "c": None}, _format="i2Hf")`
+     note how "a" & "c" must still be named in this form to express the order & names of all attrs in the mapping
  * Both MappedArray & Struct can be initialised in 3 ways
    - standard __init__ `SomeStruct(0, [1, 2], 3.456)` `Vertex(z=1)`
    - `.from_bytes(_bytes)` uses `struct.unpack(_bytes, self._format)` to initialise from binary
