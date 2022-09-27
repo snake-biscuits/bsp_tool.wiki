@@ -9,10 +9,11 @@ First, `load_bsp` tries to determine the developer behind the chosen .bsp
 If the file extension is `.d3dbsp`, it's a Call of Duty 2 or 4 `D3DBsp`  
 Other bsps use the `.bsp` extension (Call of Duty 1 included)  
 The developer is identified from the "file-magic", the first four bytes of any .bsp are:
-  - `b"IBSP"` for `IdTechBsp`   Id Software 
-  - `b"IBSP"` for `D3DBsp`      Infinity Ward
-  - `b"rBSP"` for `RespawnBsp`  Respawn
-  - `b"VBSP"` for `ValveBsp`    Valve
+  - `b"IBSP"` for `IdTechBsp`        Id Software 
+  - `b"IBSP"` for `InfinityWardBsp`  Infinity Ward
+  - `b"RBSP"` for `RavenBsp`         Raven Software
+  - `b"rBSP"` for `RespawnBsp`       Respawn Entertainment
+  - `b"VBSP"` for `ValveBsp`         Valve Software
 
 Most of the major differences between each developer's format are the number of lumps & bsp header  
 They also use some lumps which are unique to each developer's Quake based engine  
