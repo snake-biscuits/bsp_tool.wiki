@@ -122,10 +122,10 @@ The lump class in the example is a subclass of [`bsp_tool.branches.base.Struct`]
 
 The definition usually has 3 parts:
 ```python
-class LumpClass(base.struct):
-    __slots__ = ["unknown", "flags"]
-    _format = "5i"
-    _arrays = {"unknown": [*"abcd"]}
+class LumpClass(base.Struct):
+    __slots__ = ["origin", "unknown", "flags"]
+    _format = "3f3i"
+    _arrays = {"origin": [*"xyz"], "unknown": 2}
 ```
 
 `__slots__` names the main attributes of the LumpClass  
@@ -137,11 +137,9 @@ For the most complex use of arrays (so far), see: [`branches.id_software.quake3.
 So the above example would turn the C struct:
 ```C
 struct LumpClass {
-    int unknown_a;
-    int unknown_b;
-    int unknown_c;
-    int unknown_d;
-    int flags;
+    struct { float x, y, z; } origin;
+    int  unknown[2];
+    int  flags;
 }
 ```
 into:
