@@ -144,10 +144,11 @@ struct LumpClass {
 ```
 into:
 ```python
-LumpClass.unknown.a
-LumpClass.unknown.b
-LumpClass.unknown.c
-LumpClass.unknown.d
+LumpClass.origin.x
+LumpClass.origin.y
+LumpClass.origin.z
+LumpClass.unknown[0]
+LumpClass.unknown[1]
 LumpClass.flags
 ```
 Lump classes don't have to be subclasses of `base.Struct` though, the only requirement is the `_format` attribute  
