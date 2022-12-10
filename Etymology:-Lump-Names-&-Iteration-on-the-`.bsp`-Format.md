@@ -37,7 +37,8 @@ The following lump are all tied to textures & loading them in-memory:
    Source faces already used triangles occasionally, but only to fix up T-Junctions  
    Titanfall Engine maps skew much more mesh based with each iteration, Apex Legends even splits VIS with static props
 
-> NOTE: `TEXTURE_INFO` has been around since Quake
+> NOTE: `TEXTURE_INFO` has been around since Quake  
+> NOTE: `MIP_TEXTURES` in GoldSrc don't pack textures, they just give texture names to index the `.wad`
 
 
 
